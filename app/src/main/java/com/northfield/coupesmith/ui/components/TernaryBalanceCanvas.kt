@@ -100,7 +100,7 @@ fun TernaryBalanceCanvas(
             BalanceZone.TART_SHARP -> MaterialTheme.colorScheme.tertiary
             BalanceZone.SWEET_RICH -> MaterialTheme.colorScheme.primary
             BalanceZone.BOOZY_SPIRIT_FORWARD -> MaterialTheme.colorScheme.primary
-            BalanceZone.EMPTY -> MaterialTheme.colorScheme.outline
+            BalanceZone.EMPTY -> MaterialTheme.colorScheme.onSurfaceVariant
         },
         label = "zoneColor",
     )
@@ -184,17 +184,19 @@ fun TernaryBalanceCanvas(
             Canvas(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(188.dp)
+                    .height(204.dp)
                     .testTag("canvas_ternary_balance")
                     .semantics { contentDescription = canvasDesc }
                     .pointerInput(Unit) {
                         detectTapGestures { tap ->
                             val triWidth = size.width * 0.60f
-                            val topY = 24f
-                            val bottomY = size.height - 24f
-                            val vTop = Offset(triWidth * 0.50f, topY) // Acid
-                            val vLeft = Offset(24f, bottomY) // Brix
-                            val vRight = Offset(triWidth - 16f, bottomY) // Dilution
+                            val padV = 24.dp.toPx()
+                            val padH = 12.dp.toPx()
+                            val topY = padV
+                            val bottomY = size.height - padV
+                            val vTop = Offset(triWidth * 0.50f, topY)
+                            val vLeft = Offset(padH, bottomY)
+                            val vRight = Offset(triWidth - padH, bottomY)
                             val bary = barycentric(tap, vTop, vLeft, vRight)
                             if (bary != null) {
                                 haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
@@ -206,11 +208,17 @@ fun TernaryBalanceCanvas(
                 val leftWidth = size.width * 0.60f
                 val rightStart = size.width * 0.64f
                 val rightWidth = size.width - rightStart
+                val padV = 24.dp.toPx()
+                val padH = 12.dp.toPx()
+
+                val acidMeasure = textMeasurer.measure(labelAcid, labelStyle)
+                val brixMeasure = textMeasurer.measure(labelBrix, labelStyle)
+                val dilMeasure = textMeasurer.measure(labelDilution, labelStyle)
 
                 // Ternary Triangle vertices: Top = Acid, Bottom-Left = Brix, Bottom-Right = Dilution
-                val vTop = Offset(leftWidth * 0.50f, 26f)
-                val vLeft = Offset(28f, size.height - 26f)
-                val vRight = Offset(leftWidth - 16f, size.height - 26f)
+                val vTop = Offset(leftWidth * 0.50f, padV)
+                val vLeft = Offset(padH, size.height - padV)
+                val vRight = Offset(leftWidth - padH, size.height - padV)
 
                 val trianglePath = Path().apply {
                     moveTo(vTop.x, vTop.y)
@@ -263,24 +271,24 @@ fun TernaryBalanceCanvas(
                     style = Stroke(width = 2.5f, join = StrokeJoin.Round),
                 )
 
-                // Vertex labels
+                // Vertex labels positioned cleanly with measured text bounds
                 drawText(
-                    textMeasurer = textMeasurer,
-                    text = labelAcid,
-                    style = labelStyle,
-                    topLeft = Offset((vTop.x - 24f).coerceAtLeast(4f), 2f),
+                    textResult = acidMeasure,
+                    topLeft = Offset((vTop.x - acidMeasure.size.width / 2f).coerceAtLeast(2f), 2.dp.toPx()),
                 )
                 drawText(
-                    textMeasurer = textMeasurer,
-                    text = labelBrix,
-                    style = labelStyle,
-                    topLeft = Offset(4f, size.height - 20f),
+                    textResult = brixMeasure,
+                    topLeft = Offset(
+                        2.dp.toPx(),
+                        (size.height - brixMeasure.size.height - 2.dp.toPx()).coerceAtLeast(0f),
+                    ),
                 )
                 drawText(
-                    textMeasurer = textMeasurer,
-                    text = labelDilution,
-                    style = labelStyle,
-                    topLeft = Offset((vRight.x - 42f).coerceAtLeast(leftWidth * 0.52f), size.height - 20f),
+                    textResult = dilMeasure,
+                    topLeft = Offset(
+                        (vRight.x - dilMeasure.size.width).coerceAtLeast(leftWidth * 0.48f),
+                        (size.height - dilMeasure.size.height - 2.dp.toPx()).coerceAtLeast(0f),
+                    ),
                 )
 
                 // Live cocktail equilibrium puck

@@ -1,6 +1,8 @@
 package com.northfield.coupesmith
 
 import android.content.Intent
+import android.net.Uri
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -55,12 +57,32 @@ class MainActivity : ComponentActivity() {
                 }
             }
 
-            Intent.ACTION_SEND -> {
-                val shared = intent.getStringExtra(Intent.EXTRA_TEXT)
-                if (!shared.isNullOrBlank()) {
-                    viewModel.handleIncomingSharedText(shared)
-                }
-            }
+            Intent.ACTION_SEND -> handleSendIntent(intent)
         }
     }
+
+    private fun handleSendIntent(intent: Intent) {
+        val sharedText = intent.getStringExtra(Intent.EXTRA_TEXT)
+        if (!sharedText.isNullOrBlank()) {
+            viewModel.handleIncomingSharedText(sharedText)
+            return
+        }
+        val streamUri: Uri? = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+            intent.getParcelableExtra(Intent.EXTRA_STREAM, Uri::class.java)
+        } else {
+            @Suppress("DEPRECATION")
+            intent.getParcelableExtra(Intent.EXTRA_STREAM)
+        }
+        val content = streamUri?.let { readBoundedUriText(it) }
+        if (!content.isNullOrBlank()) {
+            viewModel.handleIncomingSharedText(content)
+        }
+    }
+
+    private fun readBoundedUriText(uri: Uri): String? = runCatching {
+        contentResolver.openInputStream(uri)?.use { stream ->
+            val bytes = stream.readBytes()
+            if (bytes.size <= 64 * 1024) bytes.toString(Charsets.UTF_8) else null
+        }
+    }.getOrNull()
 }

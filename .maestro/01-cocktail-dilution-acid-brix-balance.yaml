@@ -1,0 +1,29 @@
+appId: com.northfield.coupesmith
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "txt_active_spec_name"
+- assertVisible:
+    id: "canvas_ternary_balance"
+- assertVisible:
+    id: "txt_balance_zone"
+- tapOn:
+    id: "chip_tech_STIRRED"
+- tapOn:
+    id: "btn_inc_lime_juice"
+- tapOn:
+    id: "btn_dock_inspector"
+- assertVisible:
+    id: "btn_close_sheet"
+- takeScreenshot: "01-thermo-inspector-deck"
+- tapOn:
+    id: "btn_close_sheet"
+- tapOn:
+    id: "btn_open_share_import"
+- tapOn:
+    id: "btn_fill_sample_import"
+- tapOn:
+    id: "btn_commit_import"
+- assertVisible: "Lab Paper Plane"
+- takeScreenshot: "01-cocktail-dilution-acid-brix-balance"

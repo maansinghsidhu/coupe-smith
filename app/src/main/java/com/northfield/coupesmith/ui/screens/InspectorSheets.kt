@@ -88,6 +88,7 @@ fun CoupesmithInspectorSheet(
 
     ModalBottomSheet(
         onDismissRequest = onDismiss,
+        modifier = Modifier.semantics { testTagsAsResourceId = true },
     ) {
         Column(
             modifier = Modifier
@@ -228,6 +229,7 @@ private fun SpecBookSheetContent(
             },
             modifier = Modifier
                 .fillMaxWidth()
+                .heightIn(min = 48.dp)
                 .border(1.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(12.dp))
                 .testTag("spec_item_${spec.id}"),
         ) {
@@ -303,7 +305,11 @@ private fun ThermoMatrixSheetContent(state: CoupesmithUiState) {
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
                 ) {
-                    Text(label, style = MaterialTheme.typography.bodyMedium)
+                    Text(
+                        text = label,
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.weight(1f),
+                    )
                     Text(
                         valText,
                         style = TabularMetricStyle.copy(fontSize = MaterialTheme.typography.bodyMedium.fontSize),
@@ -476,9 +482,13 @@ private fun ProAiHubSheetContent(
     ) {
         OutlinedButton(
             onClick = {
-                photoPickerLauncher.launch(
-                    PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
-                )
+                if (!state.isProActive) {
+                    onOpenPaywall()
+                } else {
+                    photoPickerLauncher.launch(
+                        PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly),
+                    )
+                }
             },
             modifier = Modifier
                 .weight(1f)
@@ -657,7 +667,7 @@ private fun PaywallSheetContent(
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-                Column {
+                Column(modifier = Modifier.weight(1f)) {
                     Text(stringResource(titleRes), style = MaterialTheme.typography.titleMedium)
                     if (isHighlighted) {
                         Text(

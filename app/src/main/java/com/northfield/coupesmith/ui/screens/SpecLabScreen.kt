@@ -224,6 +224,9 @@ fun SpecLabScreen(
                 Text(
                     text = stringResource(R.string.section_ingredients),
                     style = MaterialTheme.typography.titleMedium,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton(
@@ -288,6 +291,11 @@ fun SpecLabScreen(
                                 singleLine = true,
                                 modifier = Modifier.weight(1f),
                             )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
                             OutlinedTextField(
                                 value = newIngBrix,
                                 onValueChange = { newIngBrix = it },
@@ -304,6 +312,7 @@ fun SpecLabScreen(
                             )
                         }
                         Button(
+                            enabled = newIngName.isNotBlank(),
                             onClick = {
                                 onAddIngredient(
                                     newIngName,
