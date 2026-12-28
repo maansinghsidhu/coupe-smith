@@ -236,8 +236,13 @@ internal object SeedClassicSpecs {
             ingredients = listOf(
                 seedIng("of1" to "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 60.0, bourbon),
                 seedIng("of2" to "demerara_syrup", "2:1 Demerara Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, demerara),
-                seedIng("of3" to "angostura_bitters", "Angostura Bitters",
-                    IngredientCategory.BITTERS_MODIFIER, 2.0, ango),
+                seedIng(
+                    "of3" to "angostura_bitters",
+                    "Angostura Bitters",
+                    IngredientCategory.BITTERS_MODIFIER,
+                    2.0,
+                    ango,
+                ),
             ),
         ),
         CocktailSpec(
@@ -272,8 +277,13 @@ internal object SeedClassicSpecs {
             isZeroProof = false,
             ingredients = listOf(
                 seedIng("pa1" to "blanco_tequila", "Blanco Tequila", IngredientCategory.SPIRIT, 50.0, tequila),
-                seedIng("pa2" to "grapefruit_juice", "Ruby Grapefruit Juice",
-                    IngredientCategory.CITRUS_ACID, 45.0, grapefruit),
+                seedIng(
+                    "pa2" to "grapefruit_juice",
+                    "Ruby Grapefruit Juice",
+                    IngredientCategory.CITRUS_ACID,
+                    45.0,
+                    grapefruit,
+                ),
                 seedIng("pa3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
                 seedIng("pa4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 12.0, simple),
                 seedIng("pa5" to "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
@@ -289,8 +299,13 @@ internal object SeedClassicSpecs {
             isZeroProof = false,
             ingredients = listOf(
                 seedIng("dm1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 62.5, gin),
-                seedIng("dm2" to "dry_vermouth", "Dry French Vermouth",
-                    IngredientCategory.FORTIFIED_WINE, 12.5, dryVermouth),
+                seedIng(
+                    "dm2" to "dry_vermouth",
+                    "Dry French Vermouth",
+                    IngredientCategory.FORTIFIED_WINE,
+                    12.5,
+                    dryVermouth,
+                ),
             ),
         ),
         CocktailSpec(
@@ -304,8 +319,13 @@ internal object SeedClassicSpecs {
             ingredients = listOf(
                 seedIng("em1" to "vodka", "Grain Vodka", IngredientCategory.SPIRIT, 50.0, vodka),
                 seedIng("em2" to "coffee_liqueur", "Craft Coffee Liqueur", IngredientCategory.LIQUEUR, 22.5, coffeeLiq),
-                seedIng("em3" to "espresso", "Double Ristretto Espresso",
-                    IngredientCategory.VERJUS_ZERO_PROOF, 30.0, espresso),
+                seedIng(
+                    "em3" to "espresso",
+                    "Double Ristretto Espresso",
+                    IngredientCategory.VERJUS_ZERO_PROOF,
+                    30.0,
+                    espresso,
+                ),
                 seedIng("em4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
             ),
         ),
@@ -319,8 +339,13 @@ internal object SeedClassicSpecs {
             isZeroProof = false,
             ingredients = listOf(
                 seedIng("hm1" to "white_rum", "White Rum", IngredientCategory.SPIRIT, 60.0, whiteRum),
-                seedIng("hm2" to "grapefruit_juice", "Ruby Grapefruit Juice",
-                    IngredientCategory.CITRUS_ACID, 22.5, grapefruit),
+                seedIng(
+                    "hm2" to "grapefruit_juice",
+                    "Ruby Grapefruit Juice",
+                    IngredientCategory.CITRUS_ACID,
+                    22.5,
+                    grapefruit,
+                ),
                 seedIng("hm3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 20.0, lime),
                 seedIng("hm4" to "maraschino", "Maraschino Liqueur", IngredientCategory.LIQUEUR, 15.0, maraschino),
                 seedIng("hm5" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),

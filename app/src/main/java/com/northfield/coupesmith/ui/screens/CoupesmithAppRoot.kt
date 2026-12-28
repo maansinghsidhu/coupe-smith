@@ -18,8 +18,8 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.AutoAwesome
-import androidx.compose.material.icons.outlined.MenuBook
 import androidx.compose.material.icons.outlined.Settings
 import androidx.compose.material.icons.outlined.UploadFile
 import androidx.compose.material3.CircularProgressIndicator
@@ -300,7 +300,10 @@ private fun CoupesmithTopDeck(
                         .heightIn(min = 48.dp)
                         .testTag("btn_open_spec_book"),
                 ) {
-                    Icon(Icons.Outlined.MenuBook, contentDescription = stringResource(R.string.cd_open_spec_book))
+                    Icon(
+                        Icons.AutoMirrored.Outlined.MenuBook,
+                        contentDescription = stringResource(R.string.cd_open_spec_book),
+                    )
                 }
                 IconButton(
                     onClick = onOpenProHub,

@@ -51,7 +51,7 @@ object BatchScalerEngine {
         val finalBrix = if (totalBatchMl > 0.0) (totalSugarUnits / totalBatchMl) * 100.0 else 0.0
 
         // Empirical ethanol + sugar freezing point depression approximation (C)
-        val estimatedFreezeC = -(finalAbv * 0.44 + finalBrix * 0.12)
+        val estimatedFreezeC = -(finalAbv * 0.58 + finalAbv * finalAbv * 0.004 + finalBrix * 0.15)
         val pourability = when {
             estimatedFreezeC <= -18.0 -> FreezerPourability.FREEZER_SILKY_POUR
             estimatedFreezeC <= -10.5 -> FreezerPourability.SLUSHY_CHILL_RISK

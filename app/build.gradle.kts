@@ -144,6 +144,8 @@ spotless {
                 "ktlint_standard_multiline-expression-wrapping" to "disabled",
                 "ktlint_standard_string-template-indent" to "disabled",
                 "ktlint_standard_indent" to "disabled",
+                "ktlint_standard_class-signature" to "disabled",
+                "ktlint_standard_wrapping" to "disabled",
                 "ktlint_standard_trailing-comma-on-call-site" to "disabled",
                 "ktlint_standard_trailing-comma-on-declaration-site" to "disabled",
                 "max_line_length" to "120",
