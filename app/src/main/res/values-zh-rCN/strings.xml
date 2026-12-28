@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">编辑调酒学实验室</string>
+    <string name="subtitle_pro_edition">专业酒吧与热力学实验室</string>
+
+    <string name="tab_spec_lab">配方实验室</string>
+    <string name="tab_bar_matrix">酒吧矩阵</string>
+    <string name="tab_batch_prep">批量备料</string>
+
+    <string name="shortcut_acid_brix_short">酸度糖度实验室</string>
+    <string name="shortcut_acid_brix_long">打开酸度-糖度与稀释实验室</string>
+    <string name="shortcut_bar_matcher_short">酒吧匹配器</string>
+    <string name="shortcut_bar_matcher_long">打开家庭酒吧酒瓶匹配器</string>
+    <string name="shortcut_batch_scaler_short">批量换算器</string>
+    <string name="shortcut_batch_scaler_long">打开批量与超级糖浆换算器</string>
+
+    <string name="cd_open_spec_book">打开配方手册</string>
+    <string name="cd_open_pro_hub">打开 AI 酒架扫描仪与同步</string>
+    <string name="cd_open_settings">打开设置</string>
+    <string name="cd_import_spec">导入或分享配方</string>
+    <string name="cd_decrease_ml">减少 %1$s 容量</string>
+    <string name="cd_increase_ml">增加 %1$s 容量</string>
+    <string name="cd_decrease_servings">减少批量份数</string>
+    <string name="cd_increase_servings">增加批量份数</string>
+    <string name="cd_bottle_in_stock">%1$s 有货</string>
+    <string name="cd_bottle_out_of_stock">%1$s 缺货</string>
+    <string name="cd_ternary_canvas">三元平衡图: %1$s, 酒精度 %2$.1f%%, 稀释率 %3$.1f%%</string>
+
+    <string name="loading_lab">正在校准酒吧台账…</string>
+    <string name="empty_spec_title">未加载鸡尾酒配方</string>
+    <string name="action_create_first_spec">创建第一个配方</string>
+    <string name="action_switch_spec">切换配方</string>
+    <string name="action_matrix_detail">检查器</string>
+    <string name="action_inspect_deck">检查器面板</string>
+    <string name="action_upgrade_pro">解锁 Pro 版</string>
+    <string name="action_add">添加</string>
+    <string name="action_new">新建</string>
+    <string name="action_close">关闭</string>
+
+    <string name="ternary_plot_title">酸度 · 糖度 · 稀释平衡</string>
+    <string name="canvas_vertex_acid">酸度</string>
+    <string name="canvas_vertex_brix">糖度</string>
+    <string name="canvas_vertex_dilution">稀释</string>
+    <string name="zone_balanced_crisp">平衡清爽</string>
+    <string name="zone_tart_sharp">酸爽 / 酸度主导</string>
+    <string name="zone_sweet_rich">香甜 / 浓郁糖度</string>
+    <string name="zone_boozy_spirit">烈酒主导搅拌</string>
+    <string name="zone_zero_proof_crisp">无酒精植物清爽</string>
+    <string name="zone_empty">空酒杯</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% 无酒精</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% ZP</string>
+
+    <string name="metric_dilution">稀释率</string>
+    <string name="metric_brix">最终糖度</string>
+    <string name="metric_acid">滴定酸度</string>
+    <string name="metric_serve_vol">出品容量</string>
+
+    <string name="label_technique">制作技法与冰块物理学</string>
+    <string name="tech_shaken">摇酒 (Shaken)</string>
+    <string name="tech_stirred">调酒 (Stirred)</string>
+    <string name="tech_built">直调 (Built)</string>
+    <string name="tech_batched">批量 (Batched)</string>
+    <string name="label_ice_wetness">融水系数</string>
+
+    <string name="section_ingredients">配方台账</string>
+    <string name="field_ingredient_name">原料名称</string>
+    <string name="field_ml">毫升 (mL)</string>
+    <string name="field_abv" formatted="false">酒精度 %</string>
+    <string name="field_brix">糖度</string>
+    <string name="field_ta" formatted="false">酸度 %</string>
+    <string name="action_save_ingredient">保存原料</string>
+    <string name="action_save_version_pro">保存 v%1$d (Pro)</string>
+    <string name="action_clone_spec">克隆配方</string>
+    <string name="action_new_zero_proof">新建无酒精配方</string>
+
+    <string name="bar_summary_title">拥有藏酒 %1$d 瓶 · 可立即制作 %2$d 杯</string>
+    <string name="bar_summary_subtitle">在下方切换酒瓶或扫描您的后吧酒架。</string>
+    <string name="action_scan_shelf">扫描酒架</string>
+    <string name="field_search_bar">搜索鸡尾酒或酒瓶</string>
+    <string name="filter_all_specs">所有配方</string>
+    <string name="filter_zero_proof_only">仅无酒精</string>
+    <string name="action_add_bottle">添加酒瓶</string>
+    <string name="field_bottle_name">酒瓶名称</string>
+    <string name="action_save_bottle">保存到酒柜</string>
+    <string name="section_make_now">可立即制作 (%1$d)</string>
+    <string name="empty_make_now_title">暂无匹配的配方</string>
+    <string name="empty_make_now_body">请在下方添加更多酒瓶或重置搜索筛选条件。</string>
+    <string name="action_reset_filters">重置筛选</string>
+    <string name="action_load_lab">在实验室加载</string>
+    <string name="section_one_bottle_away">差一瓶即可制作</string>
+    <string name="unlock_bottle_title">添加 %1$s (+%2$d 杯)</string>
+    <string name="action_stock_it">加入库存</string>
+    <string name="section_backbar_inventory">后吧库存</string>
+    <string name="label_zero_proof_ingredient">无酒精植物提取物 / 风味调制剂</string>
+
+    <string name="batch_header_title">批量与冰箱门换算器</string>
+    <string name="label_servings">出品份数</string>
+    <string name="action_fit_750ml">适配 750 毫升</string>
+    <string name="label_include_predilution">包含瓶装/冷冻批量预稀释水</string>
+    <string name="label_predilution_water">预稀释水</string>
+    <string name="freezer_silky">冰箱冷冻安全 (-18°C 丝滑倾倒)</string>
+    <string name="freezer_slushy">边缘冰沙状 (-18°C 可能变稠；请在 3°C 冷藏)</string>
+    <string name="freezer_fridge_only">仅限冷藏 (3°C — 在 -18°C 会完全冻结)</string>
+    <string name="action_log_batch">记录批量</string>
+    <string name="action_share_card">分享卡片</string>
+    <string name="action_export_csv">导出 CSV</string>
+    <string name="action_export_pdf">PDF 手册</string>
+    <string name="action_export_pdf_pro">PDF 手册 (Pro)</string>
+
+    <string name="super_juice_title">超级糖浆与酸橘汁酸度调整器</string>
+    <string name="citrus_lime">青柠</string>
+    <string name="citrus_lemon">柠檬</string>
+    <string name="citrus_grapefruit">西柚</string>
+    <string name="citrus_verjus">酸提子汁 (Verjus)</string>
+    <string name="label_peel_grams">果皮 / 基底重量 (克)</string>
+    <string name="label_target_ta">目标滴定酸度</string>
+
+    <string name="sheet_spec_book_title">经典与无酒精配方手册</string>
+    <string name="field_custom_spec_name">新配方标题</string>
+    <string name="sheet_thermo_title">热力学矩阵</string>
+    <string name="thermo_pre_vol">预稀释容量</string>
+    <string name="thermo_pre_abv">预稀释酒精度</string>
+    <string name="thermo_dilution_water">融冰稀释水</string>
+    <string name="thermo_post_abv">稀释后酒精度</string>
+    <string name="thermo_brix_acid">糖酸比</string>
+    <string name="thermo_serve_temp">目标出品温度</string>
+    <string name="thermo_pour_cost">预估倒酒成本</string>
+
+    <string name="rebalance_tart">偏酸风味：添加 +5 毫升 1:1 糖浆或稍微增加搅拌稀释。</string>
+    <string name="rebalance_sweet">偏甜风味：添加 +5 毫升柑橘汁/酸提子汁或延长摇酒稀释。</string>
+    <string name="rebalance_boozy" formatted="false">烈酒主导搅拌区：目标在 -4°C 左右达到 24–26% 的稀释率。</string>
+    <string name="rebalance_zero_proof">无酒精植物平衡：清爽的酒石酸/柠檬酸口感。</string>
+    <string name="rebalance_balanced">处于经典的甜-酸-稀释平衡区间内。</string>
+    <string name="rebalance_empty">请添加原料以计算热力学平衡。</string>
+
+    <string name="sheet_share_import_title">分享面板配方导入器</string>
+    <string name="sheet_share_import_hint">粘贴鸡尾酒文本（例如 45 ml 琴酒）或 Coupesmith JSON 即可轻松导入。</string>
+    <string name="field_paste_spec">鸡尾酒文本或 JSON 配方</string>
+    <string name="action_sample_spec">示例</string>
+    <string name="action_import_spec">导入配方</string>
+    <string name="action_share_active_spec">分享当前配方卡片</string>
+
+    <string name="sheet_pro_hub_title">AI 后吧扫描仪与云端同步</string>
+    <string name="pro_status_unlocked">Pro 已激活 — Gemini AI、同步与 PDF 已解锁</string>
+    <string name="pro_status_locked">Pro 功能 — 升级或启用预览以进行测试</string>
+    <string name="field_shelf_hint">酒架酒瓶提示（使用照片时可选）</string>
+    <string name="action_pick_photo">选择照片</string>
+    <string name="action_analyze_shelf">分析酒架</string>
+    <string name="ai_specs_added">已添加配方: %1$s</string>
+    <string name="section_cloud_sync_title">多设备酒吧同步</string>
+    <string name="cloud_sync_meta">租户 %1$s · Firestore 数据库 %2$s</string>
+    <string name="action_google_signin">谷歌登录</string>
+    <string name="action_sign_out">退出登录</string>
+    <string name="action_sync_now">立即同步</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">解锁 Gemini 2.5 Flash 酒瓶酒架扫描、多设备 Firestore 酒吧同步、品牌定制 PDF 菜单手册以及无限配方版本管理。</string>
+    <string name="plan_monthly">Pro 月度订阅</string>
+    <string name="plan_yearly">Pro 年度订阅</string>
+    <string name="plan_lifetime">永久买断</string>
+    <string name="plan_best_value" formatted="false">超值首选 · 省 48%</string>
+    <string name="action_restore_purchases">恢复购买</string>
+    <string name="billing_pending">Google Play 购买确认中。</string>
+    <string name="billing_verified">Coupesmith Pro 已解锁。</string>
+    <string name="billing_restored">已恢复生效的 Google Play Pro 购买。</string>
+    <string name="billing_nothing_to_restore">在此账号上未找到之前的 Pro 购买记录。</string>
+    <string name="billing_unavailable">离线状态下不可用 Google Play 计费。</string>
+    <string name="billing_canceled">购买已取消。</string>
+    <string name="label_pro_preview_toggle">离线 / QA Pro 预览</string>
+    <string name="desc_pro_preview_toggle">在离线或无 Google Play 环境下测试时，本地预览 Pro 工作流。</string>
+
+    <string name="sheet_settings_title">实验室偏好设置</string>
+    <string name="setting_oz_units">显示英制单位 (oz)</string>
+    <string name="setting_oz_units_desc">在毫升 (mL) 和盎司 (fl oz) 之间切换原料与批量读数。</string>
+    <string name="setting_dynamic_color">Material You 动态取色</string>
+    <string name="setting_dynamic_color_desc">使用壁纸颜色覆盖编辑油墨配色方案。</string>
+    <string name="privacy_footer_note" formatted="false">100% 离线可用核心计算器。无广告，无追踪器。可选云同步使用独立租户存储。</string>
+</resources>

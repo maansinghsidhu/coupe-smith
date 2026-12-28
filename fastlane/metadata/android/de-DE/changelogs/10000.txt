@@ -1,0 +1,6 @@
+Erste kommerzielle Version von Coupesmith v1.0.0:
+- Interaktives Säure-Brix-Verdünnungs-Gleichgewichtsdiagramm & Coupe-Füllstand
+- Offline-Rezeptbibliothek mit Heimbar-Flaschen-Matcher
+- Chargen- & Gefrierschrank-Skalierer + Super-Juice-Säure-Regler
+- Android-Teilen-Blatt & App-Verknüpfungen
+- Optionaler Pro KI-Regalscanner, Cloud-Sync & PDF-Menüexport

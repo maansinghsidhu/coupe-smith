@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">REDAKTIONELLES MIXOLOGY-LABOR</string>
+    <string name="subtitle_pro_edition">PROFI-BAR- &amp; THERMODYNAMIK-LABOR</string>
+
+    <string name="tab_spec_lab">Rezept-Labor</string>
+    <string name="tab_bar_matrix">Bar-Matrix</string>
+    <string name="tab_batch_prep">Chargen-Vorbereitung</string>
+
+    <string name="shortcut_acid_brix_short">Säure-Brix-Labor</string>
+    <string name="shortcut_acid_brix_long">Säure-Brix- &amp; Verdünnungslabor öffnen</string>
+    <string name="shortcut_bar_matcher_short">Bar-Matcher</string>
+    <string name="shortcut_bar_matcher_long">Heimbar-Flaschen-Matcher öffnen</string>
+    <string name="shortcut_batch_scaler_short">Chargen-Skalierer</string>
+    <string name="shortcut_batch_scaler_long">Chargen- &amp; Super-Juice-Skalierer öffnen</string>
+
+    <string name="cd_open_spec_book">Rezeptbuch öffnen</string>
+    <string name="cd_open_pro_hub">KI-Regalscanner &amp; Synchronisierung öffnen</string>
+    <string name="cd_open_settings">Einstellungen öffnen</string>
+    <string name="cd_import_spec">Rezept importieren oder teilen</string>
+    <string name="cd_decrease_ml">%1$s-Volumen verringern</string>
+    <string name="cd_increase_ml">%1$s-Volumen erhöhen</string>
+    <string name="cd_decrease_servings">Chargen-Portionen verringern</string>
+    <string name="cd_increase_servings">Chargen-Portionen erhöhen</string>
+    <string name="cd_bottle_in_stock">%1$s vorrätig</string>
+    <string name="cd_bottle_out_of_stock">%1$s nicht vorrätig</string>
+    <string name="cd_ternary_canvas">Ternäres Gleichgewichtsdiagramm: %1$s, %2$.1f%% Vol.-%3$.1f%% Verdünnung</string>
+
+    <string name="loading_lab">Bar-Register wird kalibriert…</string>
+    <string name="empty_spec_title">Keine Cocktail-Rezepte geladen</string>
+    <string name="action_create_first_spec">Erstes Rezept erstellen</string>
+    <string name="action_switch_spec">Rezept wechseln</string>
+    <string name="action_matrix_detail">Inspektor</string>
+    <string name="action_inspect_deck">Inspektoren-Deck</string>
+    <string name="action_upgrade_pro">Pro freischalten</string>
+    <string name="action_add">Hinzufügen</string>
+    <string name="action_new">Neu</string>
+    <string name="action_close">Schließen</string>
+
+    <string name="ternary_plot_title">Säure · Brix · Verdünnungs-Gleichgewicht</string>
+    <string name="canvas_vertex_acid">SÄURE</string>
+    <string name="canvas_vertex_brix">BRIX</string>
+    <string name="canvas_vertex_dilution">VERDÜNNUNG</string>
+    <string name="zone_balanced_crisp">Ausgewogen &amp; Frisch</string>
+    <string name="zone_tart_sharp">Säuerlich / Säurebetont</string>
+    <string name="zone_sweet_rich">Süß / Reichhaltig Brix</string>
+    <string name="zone_boozy_spirit">Spirituosenbetont gerührt</string>
+    <string name="zone_zero_proof_crisp">Alkoholfrei botanisch frisch</string>
+    <string name="zone_empty">Leeres Glas</string>
+    <string name="badge_zero_proof_abv" formatted="false">0,0 % ALKOHOLFREI</string>
+    <string name="badge_zero_proof_short" formatted="false">0,0 % AF</string>
+
+    <string name="metric_dilution">Verdünnung</string>
+    <string name="metric_brix">Finaler Brix</string>
+    <string name="metric_acid">Titrierbare Säure</string>
+    <string name="metric_serve_vol">Serviervolumen</string>
+
+    <string name="label_technique">Technik &amp; Eistechnologie</string>
+    <string name="tech_shaken">Geschüttelt</string>
+    <string name="tech_stirred">Gerührt</string>
+    <string name="tech_built">Gebaut</string>
+    <string name="tech_batched">Vorbereitet (Batch)</string>
+    <string name="label_ice_wetness">Eisschmelz-Faktor</string>
+
+    <string name="section_ingredients">Formel-Register</string>
+    <string name="field_ingredient_name">Zutatename</string>
+    <string name="field_ml">ml</string>
+    <string name="field_abv" formatted="false">Vol.-%</string>
+    <string name="field_brix">Brix</string>
+    <string name="field_ta" formatted="false">Säure %</string>
+    <string name="action_save_ingredient">Zutat speichern</string>
+    <string name="action_save_version_pro">v%1$d speichern (Pro)</string>
+    <string name="action_clone_spec">Rezept klonen</string>
+    <string name="action_new_zero_proof">Neues alkoholfreies Rezept</string>
+
+    <string name="bar_summary_title">%1$d Flaschen auf Lager · %2$d jetzt zubereitbar</string>
+    <string name="bar_summary_subtitle">Flaschen unten umschalten oder Barregal scannen.</string>
+    <string name="action_scan_shelf">Regal scannen</string>
+    <string name="field_search_bar">Cocktails oder Flaschen suchen</string>
+    <string name="filter_all_specs">Alle Rezepte</string>
+    <string name="filter_zero_proof_only">Nur Alkoholfrei</string>
+    <string name="action_add_bottle">Flasche hinzufügen</string>
+    <string name="field_bottle_name">Flaschenname</string>
+    <string name="action_save_bottle">In Bar speichern</string>
+    <string name="section_make_now">Jetzt zubereitbar (%1$d)</string>
+    <string name="empty_make_now_title">Keine passenden Rezepte im Moment</string>
+    <string name="empty_make_now_body">Lager mehr Flaschen ein oder setze den Suchfilter zurück.</string>
+    <string name="action_reset_filters">Filter zurücksetzen</string>
+    <string name="action_load_lab">Im Labor laden</string>
+    <string name="section_one_bottle_away">1 Flasche entfernt</string>
+    <string name="unlock_bottle_title">%1$s hinzufügen (+%2$d Drinks)</string>
+    <string name="action_stock_it">Einlagern</string>
+    <string name="section_backbar_inventory">Barregal-Inventar</string>
+    <string name="label_zero_proof_ingredient">Alkoholfreies Botanikal / Modifier</string>
+
+    <string name="batch_header_title">Chargen- &amp; Gefrierschrank-Skalierer</string>
+    <string name="label_servings">Portionen</string>
+    <string name="action_fit_750ml">750-ml-Flasche anpassen</string>
+    <string name="label_include_predilution">Vor-Verdünnungswasser für Flaschen-/Gefrierschrank-Batch einbeziehen</string>
+    <string name="label_predilution_water">Vor-Verdünnungswasser</string>
+    <string name="freezer_silky">Gefrierschranksicher (-18 °C seidenweicher Ausguss)</string>
+    <string name="freezer_slushy">Grenzwertig slushy (-18 °C dickflüssig; bei 3 °C kühlen)</string>
+    <string name="freezer_fridge_only">Nur Kühlschrank (3 °C — gefriert bei -18 °C fest)</string>
+    <string name="action_log_batch">Charge protokollieren</string>
+    <string name="action_share_card">Karte teilen</string>
+    <string name="action_export_csv">CSV exportieren</string>
+    <string name="action_export_pdf">PDF-Broschüre</string>
+    <string name="action_export_pdf_pro">PDF-Broschüre (Pro)</string>
+
+    <string name="super_juice_title">Super-Juice- &amp; Verjus-Säure-Regler</string>
+    <string name="citrus_lime">Limette</string>
+    <string name="citrus_lemon">Zitrone</string>
+    <string name="citrus_grapefruit">Grapefruit</string>
+    <string name="citrus_verjus">Verjus-Frische</string>
+    <string name="label_peel_grams">Schalen- / Basismasse (g)</string>
+    <string name="label_target_ta">Ziel-Titriersäure</string>
+
+    <string name="sheet_spec_book_title">Craft- &amp; Alkoholfrei-Rezeptbuch</string>
+    <string name="field_custom_spec_name">Neuer Rezepttitel</string>
+    <string name="sheet_thermo_title">Thermodynamische Matrix</string>
+    <string name="thermo_pre_vol">Vor-Verdünnungs-Volumen</string>
+    <string name="thermo_pre_abv">Vor-Verdünnungs-Vol.-%</string>
+    <string name="thermo_dilution_water">Eisschmelz-Wasser</string>
+    <string name="thermo_post_abv">Nach-Verdünnungs-Vol.-%</string>
+    <string name="thermo_brix_acid">Brix-zu-Säure-Verhältnis</string>
+    <string name="thermo_serve_temp">Ziel-Serviertemperatur</string>
+    <string name="thermo_pour_cost">Geschätzter Wareneinsatz</string>
+
+    <string name="rebalance_tart">Säuerliches Profil: +5 ml 1:1 Sirup hinzufügen oder Rührverdünnung leicht erhöhen.</string>
+    <string name="rebalance_sweet">Reichhaltiges Profil: +5 ml Zitrus/Verjus hinzufügen oder Schüttelverdünnung verlängern.</string>
+    <string name="rebalance_boozy" formatted="false">Spirituosenbetonter Rührbereich: Ziel 24–26 % Verdünnung bei ca. -4 °C.</string>
+    <string name="rebalance_zero_proof">Alkoholfreies botanisches Gleichgewicht: knackiger weinsaurer/citronensaurer Kick.</string>
+    <string name="rebalance_balanced">Im klassischen Süß-Säure-Verdünnungs-Gleichgewichtsbereich.</string>
+    <string name="rebalance_empty">Zutaten hinzufügen, um das thermodynamische Gleichgewicht zu berechnen.</string>
+
+    <string name="sheet_share_import_title">Teilen-Blatt Rezept-Import</string>
+    <string name="sheet_share_import_hint">Cocktail-Text (z. B. 45 ml Gin) oder Coupesmith-JSON einfügen, um sauber zu importieren.</string>
+    <string name="field_paste_spec">Cocktail-Text oder JSON-Rezept</string>
+    <string name="action_sample_spec">Beispiel</string>
+    <string name="action_import_spec">Rezept importieren</string>
+    <string name="action_share_active_spec">Aktive Rezeptkarte teilen</string>
+
+    <string name="sheet_pro_hub_title">KI-Regalscanner &amp; Cloud-Sync</string>
+    <string name="pro_status_unlocked">Pro aktiv — Gemini KI, Sync &amp; PDF freigeschaltet</string>
+    <string name="pro_status_locked">Pro-Funktion — Upgraden oder Vorschau aktivieren zum Testen</string>
+    <string name="field_shelf_hint">Regal-Flaschenhinweis (optional mit Foto)</string>
+    <string name="action_pick_photo">Foto auswählen</string>
+    <string name="action_analyze_shelf">Regal analysieren</string>
+    <string name="ai_specs_added">Hinzugefügte Rezepte: %1$s</string>
+    <string name="section_cloud_sync_title">Geräteübergreifende Bar-Synchronisierung</string>
+    <string name="cloud_sync_meta">Mandant %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">Mit Google anmelden</string>
+    <string name="action_sign_out">Abmelden</string>
+    <string name="action_sync_now">Jetzt synchronisieren</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Schalte Gemini 2.5 Flash Flaschenregal-Scanner, geräteübergreifende Firestore-Barsynchronisierung, gebrandete PDF-Vorbereitungsbroschüren und unbegrenzte Rezeptversionierung frei.</string>
+    <string name="plan_monthly">Monatliches Pro</string>
+    <string name="plan_yearly">Jährliches Pro</string>
+    <string name="plan_lifetime">Lebenslanger Freischaltcode</string>
+    <string name="plan_best_value" formatted="false">BESTER WERT · 48 % SPAREN</string>
+    <string name="action_restore_purchases">Käufe wiederherstellen</string>
+    <string name="billing_pending">Kauf wartet auf Bestätigung in Google Play.</string>
+    <string name="billing_verified">Coupesmith Pro freigeschaltet.</string>
+    <string name="billing_restored">Aktiver Google Play Pro-Kauf wiederhergestellt.</string>
+    <string name="billing_nothing_to_restore">Kein früherer Pro-Kauf auf diesem Konto gefunden.</string>
+    <string name="billing_unavailable">Google Play Billing ist offline nicht verfügbar.</string>
+    <string name="billing_canceled">Kauf abgebrochen.</string>
+    <string name="label_pro_preview_toggle">Offline- / QA-Pro-Vorschau</string>
+    <string name="desc_pro_preview_toggle">Pro-Workflows offline oder beim Testen ohne Google Play lokal in der Vorschau testen.</string>
+
+    <string name="sheet_settings_title">Labor-Einstellungen</string>
+    <string name="setting_oz_units">Imperiale Einheiten anzeigen (oz)</string>
+    <string name="setting_oz_units_desc">Zutaten- &amp; Chargenanzeige zwischen ml und fl oz umschalten.</string>
+    <string name="setting_dynamic_color">Material You Dynamische Farbe</string>
+    <string name="setting_dynamic_color_desc">Editorial-Ink-Palette mit Hintergrundbildfarben überschreiben.</string>
+    <string name="privacy_footer_note" formatted="false">100 % offline fähiger Kernrechner. Keine Werbung, keine Tracker. Optionaler Cloud-Sync nutzt isolierten Mandantenspeicher.</string>
+</resources>

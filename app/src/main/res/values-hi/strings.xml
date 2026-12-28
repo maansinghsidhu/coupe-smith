@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">एडिशनल मिक्सोलॉजी लैब</string>
+    <string name="subtitle_pro_edition">प्रो बार और थर्मोडायनामिक्स लैब</string>
+
+    <string name="tab_spec_lab">स्पेक लैब</string>
+    <string name="tab_bar_matrix">बार मैट्रिक्स</string>
+    <string name="tab_batch_prep">बैच प्रेप</string>
+
+    <string name="shortcut_acid_brix_short">एसिड-ब्रिक्स लैब</string>
+    <string name="shortcut_acid_brix_long">एसिड-ब्रिक्स और डाइल्यूशन लैब खोलें</string>
+    <string name="shortcut_bar_matcher_short">बार मैचर</string>
+    <string name="shortcut_bar_matcher_long">होम-बार बॉटल मैचर खोलें</string>
+    <string name="shortcut_batch_scaler_short">बैच स्केलर</string>
+    <string name="shortcut_batch_scaler_long">बैच और सुपर-जूस स्केलर खोलें</string>
+
+    <string name="cd_open_spec_book">स्पेक बुक खोलें</string>
+    <string name="cd_open_pro_hub">एआई शेल्फ स्कैनर और सिंक खोलें</string>
+    <string name="cd_open_settings">सेटिंग्स खोलें</string>
+    <string name="cd_import_spec">स्पेक आयात या साझा करें</string>
+    <string name="cd_decrease_ml">%1$s वॉल्यूम घटाएं</string>
+    <string name="cd_increase_ml">%1$s वॉल्यूम बढ़ाएं</string>
+    <string name="cd_decrease_servings">बैच सर्विंग्स घटाएं</string>
+    <string name="cd_increase_servings">बैच सर्विंग्स बढ़ाएं</string>
+    <string name="cd_bottle_in_stock">%1$s स्टॉक में है</string>
+    <string name="cd_bottle_out_of_stock">%1$s स्टॉक में नहीं है</string>
+    <string name="cd_ternary_canvas">टर्नरी बैलेंस प्लॉट: %1$s, %2$.1f%% ABV, %3$.1f%% डाइल्यूशन</string>
+
+    <string name="loading_lab">बार लेजर कैलिब्रेट हो रहा है…</string>
+    <string name="empty_spec_title">कोई कॉकटेल स्पेक लोड नहीं है</string>
+    <string name="action_create_first_spec">पहला स्पेक बनाएं</string>
+    <string name="action_switch_spec">स्पेक बदलें</string>
+    <string name="action_matrix_detail">इंस्पेक्टर</string>
+    <string name="action_inspect_deck">इंस्पेक्टर डेक</string>
+    <string name="action_upgrade_pro">प्रो अनलॉक करें</string>
+    <string name="action_add">जोड़ें</string>
+    <string name="action_new">नया</string>
+    <string name="action_close">बंद करें</string>
+
+    <string name="ternary_plot_title">एसिड · ब्रिक्स · डाइल्यूशन संतुलन</string>
+    <string name="canvas_vertex_acid">एसिड</string>
+    <string name="canvas_vertex_brix">ब्रिक्स</string>
+    <string name="canvas_vertex_dilution">डाइल्यूशन</string>
+    <string name="zone_balanced_crisp">संतुलित और क्रिस्प</string>
+    <string name="zone_tart_sharp">खट्टा / एसिड-फ़ॉरवर्ड</string>
+    <string name="zone_sweet_rich">मीठा / रिच ब्रिक्स</string>
+    <string name="zone_boozy_spirit">स्पिरिट-फ़ॉरवर्ड स्टिर्ड</string>
+    <string name="zone_zero_proof_crisp">जीरो-प्रूफ बॉटनिकल क्रिस्प</string>
+    <string name="zone_empty">खाली गिलास</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% जीरो-प्रूफ</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% ZP</string>
+
+    <string name="metric_dilution">डाइल्यूशन</string>
+    <string name="metric_brix">अंतिम ब्रिक्स</string>
+    <string name="metric_acid">टाइट्रेटेबल एसिड</string>
+    <string name="metric_serve_vol">सर्व वॉल्यूम</string>
+
+    <string name="label_technique">तकनीक और आइस फिजिक्स</string>
+    <string name="tech_shaken">शेक किया हुआ</string>
+    <string name="tech_stirred">स्टिर किया हुआ</string>
+    <string name="tech_built">बिल्ट</string>
+    <string name="tech_batched">बैच्ड</string>
+    <string name="label_ice_wetness">बर्फ पिघलने का कारक</string>
+
+    <string name="section_ingredients">फॉर्मूला लेजर</string>
+    <string name="field_ingredient_name">सामग्री का नाम</string>
+    <string name="field_ml">मिलीलीटर</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">ब्रिक्स</string>
+    <string name="field_ta" formatted="false">एसिड %</string>
+    <string name="action_save_ingredient">सामग्री सहेजें</string>
+    <string name="action_save_version_pro">v%1$d सहेजें (प्रो)</string>
+    <string name="action_clone_spec">स्पेक क्लोन करें</string>
+    <string name="action_new_zero_proof">नया जीरो-प्रूफ स्पेक</string>
+
+    <string name="bar_summary_title">%1$d बोतलें स्टॉक में · %2$d अभी बनाई जा सकती हैं</string>
+    <string name="bar_summary_subtitle">नीचे बोतलें टॉगल करें या अपनी बैकबार शेल्फ स्कैन करें।</string>
+    <string name="action_scan_shelf">शेल्फ स्कैन करें</string>
+    <string name="field_search_bar">कॉकटेल या बोतलें खोजें</string>
+    <string name="filter_all_specs">सभी स्पेक</string>
+    <string name="filter_zero_proof_only">केवल जीरो-प्रूफ</string>
+    <string name="action_add_bottle">बोतल जोड़ें</string>
+    <string name="field_bottle_name">बोतल का नाम</string>
+    <string name="action_save_bottle">बार में सहेजें</string>
+    <string name="section_make_now">अभी बनाएं (%1$d)</string>
+    <string name="empty_make_now_title">अभी कोई मेल खाने वाला स्पेक नहीं है</string>
+    <string name="empty_make_now_body">नीचे और बोतलें स्टॉक करें या अपना सक्रिय खोज फ़िल्टर रीसेट करें।</string>
+    <string name="action_reset_filters">फ़िल्टर रीसेट करें</string>
+    <string name="action_load_lab">लैब में लोड करें</string>
+    <string name="section_one_bottle_away">1 बोतल दूर</string>
+    <string name="unlock_bottle_title">%1$s जोड़ें (+%2$d ड्रिंक्स)</string>
+    <string name="action_stock_it">स्टॉक करें</string>
+    <string name="section_backbar_inventory">बैकबार इन्वेंटरी</string>
+    <string name="label_zero_proof_ingredient">जीरो-प्रूफ बॉटनिकल / मॉडिफायर</string>
+
+    <string name="batch_header_title">बैच और फ्रीजर-डोर स्केलर</string>
+    <string name="label_servings">सर्विंग्स</string>
+    <string name="action_fit_750ml">750 मिलीलीटर फिट करें</string>
+    <string name="label_include_predilution">बोतल/फ्रीजर बैच के लिए प्री-डाइल्यूशन पानी शामिल करें</string>
+    <string name="label_predilution_water">प्री-डाइल्यूशन पानी</string>
+    <string name="freezer_silky">फ्रीजर-डोर सेफ (-18°C सिल्क पोर)</string>
+    <string name="freezer_slushy">बॉर्डरलाइन स्लश (-18°C गाढ़ा हो सकता है; 3°C पर ठंडा करें)</string>
+    <string name="freezer_fridge_only">केवल फ्रिज (3°C — -18°C पर ठोस जम जाता है)</string>
+    <string name="action_log_batch">बैच लॉग करें</string>
+    <string name="action_share_card">कार्ड साझा करें</string>
+    <string name="action_export_csv">CSV निर्यात करें</string>
+    <string name="action_export_pdf">PDF बुकलेट</string>
+    <string name="action_export_pdf_pro">PDF बुकलेट (प्रो)</string>
+
+    <string name="super_juice_title">सुपर-जूस और वर्जुस एसिड एडजस्टर</string>
+    <string name="citrus_lime">लाइम</string>
+    <string name="citrus_lemon">लेमन</string>
+    <string name="citrus_grapefruit">ग्रेपफ्रूट</string>
+    <string name="citrus_verjus">वर्जुस लिफ्ट</string>
+    <string name="label_peel_grams">छिलका / बेस वजन (ग्राम)</string>
+    <string name="label_target_ta">लक्षित टाइट्रेटेबल एसिड</string>
+
+    <string name="sheet_spec_book_title">क्राफ्ट और जीरो-प्रूफ स्पेक बुक</string>
+    <string name="field_custom_spec_name">नया स्पेक शीर्षक</string>
+    <string name="sheet_thermo_title">थर्मोडायनामिक मैट्रिक्स</string>
+    <string name="thermo_pre_vol">प्री-डाइल्यूशन वॉल्यूम</string>
+    <string name="thermo_pre_abv">प्री-डाइल्यूशन ABV</string>
+    <string name="thermo_dilution_water">बर्फ डाइल्यूशन पानी</string>
+    <string name="thermo_post_abv">पोस्ट-डाइल्यूशन ABV</string>
+    <string name="thermo_brix_acid">ब्रिक्स-टू-एसिड अनुपात</string>
+    <string name="thermo_serve_temp">लक्षित सर्व तापमान</string>
+    <string name="thermo_pour_cost">अनुमानित पोर लागत</string>
+
+    <string name="rebalance_tart">खट्टा प्रोफ़ाइल: +5 मिलीलीटर 1:1 सिरप जोड़ें या स्टिर डाइल्यूशन थोड़ा बढ़ाएं।</string>
+    <string name="rebalance_sweet">रिच प्रोफ़ाइल: +5 मिलीलीटर खट्टा/वर्जुस जोड़ें या शेक डाइल्यूशन बढ़ाएं।</string>
+    <string name="rebalance_boozy" formatted="false">स्पिरिट-फ़ॉरवर्ड स्टिर्ड ज़ोन: -4°C के आसपास 24–26% डाइल्यूशन का लक्ष्य रखें।</string>
+    <string name="rebalance_zero_proof">जीरो-प्रूफ बॉटनिकल संतुलन: क्रिस्प टार्टरिक/सिट्रिक स्नैप।</string>
+    <string name="rebalance_balanced">क्लासिक मीठे-खट्टे-डाइल्यूशन संतुलन दायरे के भीतर।</string>
+    <string name="rebalance_empty">थर्मोडायनामिक संतुलन की गणना करने के लिए सामग्रियां जोड़ें।</string>
+
+    <string name="sheet_share_import_title">शेयर शीट स्पेक आयातक</string>
+    <string name="sheet_share_import_hint">आसानी से आयात करने के लिए कॉकटेल टेक्स्ट (उदा. 45 मिली जिन) या Coupesmith JSON पेस्ट करें।</string>
+    <string name="field_paste_spec">कॉकटेल टेक्स्ट या JSON स्पेक</string>
+    <string name="action_sample_spec">नमूना</string>
+    <string name="action_import_spec">स्पेक आयात करें</string>
+    <string name="action_share_active_spec">सक्रिय स्पेक कार्ड साझा करें</string>
+
+    <string name="sheet_pro_hub_title">एआई बैकबार स्कैनर और क्लाउड सिंक</string>
+    <string name="pro_status_unlocked">प्रो सक्रिय — जेमिनी एआई, सिंक और पीडीएफ अनलॉक</string>
+    <string name="pro_status_locked">प्रो फ़ीचर — परीक्षण के लिए अपग्रेड करें या पूर्वावलोकन सक्षम करें</string>
+    <string name="field_shelf_hint">शेल्फ बोतल संकेत (फोटो के साथ वैकल्पिक)</string>
+    <string name="action_pick_photo">फोटो चुनें</string>
+    <string name="action_analyze_shelf">शेल्फ का विश्लेषण करें</string>
+    <string name="ai_specs_added">जोड़े गए स्पेक: %1$s</string>
+    <string name="section_cloud_sync_title">मल्टी-डिवाइस बार सिंक</string>
+    <string name="cloud_sync_meta">टेनेंट %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">गूगल साइन-इन</string>
+    <string name="action_sign_out">साइन आउट</string>
+    <string name="action_sync_now">अभी सिंक करें</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">जेमिनी 2.5 फ्लैश बोतल-शेल्फ स्कैनिंग, मल्टी-डिवाइस Firestore बार सिंक, ब्रांडेड पीडीएफ प्रेप बुकलेट और असीमित स्पेक वर्शनिंग अनलॉक करें।</string>
+    <string name="plan_monthly">मासिक प्रो</string>
+    <string name="plan_yearly">वार्षिक प्रो</string>
+    <string name="plan_lifetime">आजीवन अनलॉक</string>
+    <string name="plan_best_value" formatted="false">सर्वोत्तम मूल्य · 48% बचाएं</string>
+    <string name="action_restore_purchases">खरीद पुनर्स्थापित करें</string>
+    <string name="billing_pending">Google Play में खरीद की पुष्टि लंबित है।</string>
+    <string name="billing_verified">Coupesmith Pro अनलॉक हो गया।</string>
+    <string name="billing_restored">सक्रिय Google Play प्रो खरीद पुनर्स्थापित की गई।</string>
+    <string name="billing_nothing_to_restore">इस खाते पर कोई पिछड़ी प्रो खरीद नहीं मिली।</string>
+    <string name="billing_unavailable">Google Play बिलिंग ऑफ़लाइन अनुपलब्ध है।</string>
+    <string name="billing_canceled">खरीद रद्द कर दी गई।</string>
+    <string name="label_pro_preview_toggle">ऑफ़लाइन / QA प्रो पूर्वावलोकन</string>
+    <string name="desc_pro_preview_toggle">ऑफ़लाइन होने पर या Google Play के बिना परीक्षण करते समय स्थानीय रूप से प्रो वर्कफ़्लो का पूर्वावलोकन करें।</string>
+
+    <string name="sheet_settings_title">लैब प्राथमिकताएं</string>
+    <string name="setting_oz_units">इम्पीरियल (oz) प्रदर्शित करें</string>
+    <string name="setting_oz_units_desc">मिलीलीटर और तरल औंस (fl oz) के बीच सामग्री और बैच रीडआउट स्विच करें।</string>
+    <string name="setting_dynamic_color">मटेरियल यू डायनेमिक कलर</string>
+    <string name="setting_dynamic_color_desc">वॉलपेपर रंगों के साथ एडिटोरियल इंक पैलेट को ओवरराइड करें।</string>
+    <string name="privacy_footer_note" formatted="false">100% ऑफ़लाइन-सक्षम कोर कैलकुलेटर। शून्य विज्ञापन, शून्य ट्रैकर्स। वैकल्पिक क्लाउड सिंक आइसोलेटेड टेनेंट स्टोरेज का उपयोग करता है।</string>
+</resources>

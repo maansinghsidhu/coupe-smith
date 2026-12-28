@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">LABORATORIO DI MIXOLOGY EDITORIALE</string>
+    <string name="subtitle_pro_edition">LABORATORIO PRO BAR &amp; TERMODINAMICA</string>
+
+    <string name="tab_spec_lab">Laboratorio Ricette</string>
+    <string name="tab_bar_matrix">Matrice Bar</string>
+    <string name="tab_batch_prep">Preparazione Lotti</string>
+
+    <string name="shortcut_acid_brix_short">Lab Acido-Brix</string>
+    <string name="shortcut_acid_brix_long">Apri Laboratorio Acido-Brix &amp; Diluizione</string>
+    <string name="shortcut_bar_matcher_short">Bar Matcher</string>
+    <string name="shortcut_bar_matcher_long">Apri Abbinamento Bottiglie Home-Bar</string>
+    <string name="shortcut_batch_scaler_short">Bilanciatore Lotti</string>
+    <string name="shortcut_batch_scaler_long">Apri Bilanciatore Lotti &amp; Super-Juice</string>
+
+    <string name="cd_open_spec_book">Apri Libro Ricette</string>
+    <string name="cd_open_pro_hub">Apri Scanner Scaffale IA &amp; Sincronizzazione</string>
+    <string name="cd_open_settings">Apri Impostazioni</string>
+    <string name="cd_import_spec">Importa o condividi ricetta</string>
+    <string name="cd_decrease_ml">Diminuisci volume %1$s</string>
+    <string name="cd_increase_ml">Aumenta volume %1$s</string>
+    <string name="cd_decrease_servings">Diminuisci porzioni lotto</string>
+    <string name="cd_increase_servings">Aumenta porzioni lotto</string>
+    <string name="cd_bottle_in_stock">%1$s in stock</string>
+    <string name="cd_bottle_out_of_stock">%1$s esaurito</string>
+    <string name="cd_ternary_canvas">Grafico di equilibrio ternario: %1$s, %2$.1f%% ABV, %3$.1f%% diluizione</string>
+
+    <string name="loading_lab">Calibrazione registro bar…</string>
+    <string name="empty_spec_title">Nessuna ricetta cocktail caricata</string>
+    <string name="action_create_first_spec">Crea prima ricetta</string>
+    <string name="action_switch_spec">Cambia ricetta</string>
+    <string name="action_matrix_detail">Ispettore</string>
+    <string name="action_inspect_deck">Pannello Ispettore</string>
+    <string name="action_upgrade_pro">Sblocca Pro</string>
+    <string name="action_add">Aggiungi</string>
+    <string name="action_new">Nuovo</string>
+    <string name="action_close">Chiudi</string>
+
+    <string name="ternary_plot_title">Equilibrio Acido · Brix · Diluizione</string>
+    <string name="canvas_vertex_acid">ACIDO</string>
+    <string name="canvas_vertex_brix">BRIX</string>
+    <string name="canvas_vertex_dilution">DILUIZIONE</string>
+    <string name="zone_balanced_crisp">Bilanciato &amp; Fresco</string>
+    <string name="zone_tart_sharp">Aspro / A base acida</string>
+    <string name="zone_sweet_rich">Dolce / Brix ricco</string>
+    <string name="zone_boozy_spirit">Mescito alcolico strutturato</string>
+    <string name="zone_zero_proof_crisp">Botanico analcolico fresco</string>
+    <string name="zone_empty">Bicchiere vuoto</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% ANALCOLICO</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% AN</string>
+
+    <string name="metric_dilution">Diluizione</string>
+    <string name="metric_brix">Brix Finale</string>
+    <string name="metric_acid">Acido Titolabile</string>
+    <string name="metric_serve_vol">Vol. Servizio</string>
+
+    <string name="label_technique">Tecnica &amp; Fisica del Ghiaccio</string>
+    <string name="tech_shaken">Shakerato</string>
+    <string name="tech_stirred">Miscelato</string>
+    <string name="tech_built">Costruito</string>
+    <string name="tech_batched">In Lotto</string>
+    <string name="label_ice_wetness">Fattore di Scioglimento Ghiaccio</string>
+
+    <string name="section_ingredients">Registro Formule</string>
+    <string name="field_ingredient_name">Nome ingrediente</string>
+    <string name="field_ml">ml</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">Brix</string>
+    <string name="field_ta" formatted="false">Acido %</string>
+    <string name="action_save_ingredient">Salva ingrediente</string>
+    <string name="action_save_version_pro">Salva v%1$d (Pro)</string>
+    <string name="action_clone_spec">Clona ricetta</string>
+    <string name="action_new_zero_proof">Nuova ricetta analcolica</string>
+
+    <string name="bar_summary_title">%1$d bottiglie in stock · %2$d realizzabili ora</string>
+    <string name="bar_summary_subtitle">Attiva le bottiglie sotto o scansiona il tuo scaffale bar.</string>
+    <string name="action_scan_shelf">Scansiona Scaffale</string>
+    <string name="field_search_bar">Cerca cocktail o bottiglie</string>
+    <string name="filter_all_specs">Tutte le Ricette</string>
+    <string name="filter_zero_proof_only">Solo Analcolici</string>
+    <string name="action_add_bottle">Aggiungi Bottiglia</string>
+    <string name="field_bottle_name">Nome bottiglia</string>
+    <string name="action_save_bottle">Salva nel Bar</string>
+    <string name="section_make_now">Realizzabili Ora (%1$d)</string>
+    <string name="empty_make_now_title">Nessuna ricetta corrispondente al momento</string>
+    <string name="empty_make_now_body">Aggiungi altre bottiglie sotto o ripristina il filtro di ricerca attivo.</string>
+    <string name="action_reset_filters">Ripristina Filtri</string>
+    <string name="action_load_lab">Carica nel Lab</string>
+    <string name="section_one_bottle_away">A 1 Bottiglia di Distanza</string>
+    <string name="unlock_bottle_title">Aggiungi %1$s (+%2$d drink)</string>
+    <string name="action_stock_it">Rifornisci</string>
+    <string name="section_backbar_inventory">Inventario Scaffale Bar</string>
+    <string name="label_zero_proof_ingredient">Botanico Analcolico / Modificatore</string>
+
+    <string name="batch_header_title">Bilanciatore Lotti &amp; Sportello Freezer</string>
+    <string name="label_servings">Porzioni</string>
+    <string name="action_fit_750ml">Adatta a 750 ml</string>
+    <string name="label_include_predilution">Includi acqua di prediluizione per lotto in bottiglia/freezer</string>
+    <string name="label_predilution_water">Acqua di Prediluizione</string>
+    <string name="freezer_silky">Sicuro per freezer (-18 °C versamento vellutato)</string>
+    <string name="freezer_slushy">Granita limite (-18 °C densità elevata; raffreddare a 3 °C)</string>
+    <string name="freezer_fridge_only">Solo Frigo (3 °C — si congela solido a -18 °C)</string>
+    <string name="action_log_batch">Registra Lotto</string>
+    <string name="action_share_card">Condividi Scheda</string>
+    <string name="action_export_csv">Esporta CSV</string>
+    <string name="action_export_pdf">Opuscolo PDF</string>
+    <string name="action_export_pdf_pro">Opuscolo PDF (Pro)</string>
+
+    <string name="super_juice_title">Regolatore Acidità Super-Juice &amp; Verjus</string>
+    <string name="citrus_lime">Lime</string>
+    <string name="citrus_lemon">Limone</string>
+    <string name="citrus_grapefruit">Pompelmo</string>
+    <string name="citrus_verjus">Tono Verjus</string>
+    <string name="label_peel_grams">Peso Scorze / Base (g)</string>
+    <string name="label_target_ta">Acidità Titolabile Obiettivo</string>
+
+    <string name="sheet_spec_book_title">Libro Ricette Craft &amp; Analcoliche</string>
+    <string name="field_custom_spec_name">Titolo nuova ricetta</string>
+    <string name="sheet_thermo_title">Matrice Termodinamica</string>
+    <string name="thermo_pre_vol">Volume Pre-Diluizione</string>
+    <string name="thermo_pre_abv">ABV Pre-Diluizione</string>
+    <string name="thermo_dilution_water">Acqua Diluizione Ghiaccio</string>
+    <string name="thermo_post_abv">ABV Post-Diluizione</string>
+    <string name="thermo_brix_acid">Rapporto Brix-Acido</string>
+    <string name="thermo_serve_temp">Temperatura di Servizio Obiettivo</string>
+    <string name="thermo_pour_cost">Costo Stimato Ingredienti</string>
+
+    <string name="rebalance_tart">Profilo aspro: aggiungi +5 ml di sciroppo 1:1 o aumenta leggermente la diluizione da miscelazione.</string>
+    <string name="rebalance_sweet">Profilo ricco: aggiungi +5 ml di agrumi/verjus o prolunga la diluizione da shaker.</string>
+    <string name="rebalance_boozy" formatted="false">Zona miscelati alcolici strutturati: obiettivo 24–26% diluizione a circa -4 °C.</string>
+    <string name="rebalance_zero_proof">Equilibrio botanico analcolico: nota fresca tartarica/citrica tagliente.</string>
+    <string name="rebalance_balanced">Entro l\'intervallo di equilibrio classico dolce-aspro-diluito.</string>
+    <string name="rebalance_empty">Aggiungi ingredienti per calcolare l\'equilibrio termodinamico.</string>
+
+    <string name="sheet_share_import_title">Importatore Ricette da Condivisione</string>
+    <string name="sheet_share_import_hint">Incolla il testo del cocktail (es. 45 ml Gin) o JSON Coupesmith per importare pulito.</string>
+    <string name="field_paste_spec">Testo cocktail o specifica JSON</string>
+    <string name="action_sample_spec">Esempio</string>
+    <string name="action_import_spec">Importa Ricetta</string>
+    <string name="action_share_active_spec">Condividi Scheda Ricetta Attiva</string>
+
+    <string name="sheet_pro_hub_title">Scanner Scaffale IA &amp; Sync Cloud</string>
+    <string name="pro_status_unlocked">Pro Attivo — Gemini IA, Sync &amp; PDF Sbloccati</string>
+    <string name="pro_status_locked">Funzione Pro — Aggiorna o abilita Anteprima per testare</string>
+    <string name="field_shelf_hint">Suggerimento bottiglia scaffale (opzionale con foto)</string>
+    <string name="action_pick_photo">Scegli Foto</string>
+    <string name="action_analyze_shelf">Analizza Scaffale</string>
+    <string name="ai_specs_added">Ricette Aggiunte: %1$s</string>
+    <string name="section_cloud_sync_title">Sincronizzazione Bar Multi-Dispositivo</string>
+    <string name="cloud_sync_meta">Tenant %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">Accesso Google</string>
+    <string name="action_sign_out">Disconnetti</string>
+    <string name="action_sync_now">Sincronizza Ora</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Sblocca lo scanner scaffale bottiglie Gemini 2.5 Flash, la sincronizzazione bar Firestore multi-dispositivo, gli opuscoli PDF brandizzati per la preparazione e la versione illimitata delle ricette.</string>
+    <string name="plan_monthly">Pro Mensile</string>
+    <string name="plan_yearly">Pro Annuale</string>
+    <string name="plan_lifetime">Sblocco a Vita</string>
+    <string name="plan_best_value" formatted="false">MAGGIOR VALORE · RISPARMIA 48%</string>
+    <string name="action_restore_purchases">Ripristina Acquisti</string>
+    <string name="billing_pending">Acquisto in attesa di conferma su Google Play.</string>
+    <string name="billing_verified">Coupesmith Pro sbloccato.</string>
+    <string name="billing_restored">Acquisto Pro Google Play attivo ripristinato.</string>
+    <string name="billing_nothing_to_restore">Nessun acquisto Pro precedente trovato su questo account.</string>
+    <string name="billing_unavailable">Google Play Billing non è disponibile offline.</string>
+    <string name="billing_canceled">Acquisto annullato.</string>
+    <string name="label_pro_preview_toggle">Anteprima Pro Offline / QA</string>
+    <string name="desc_pro_preview_toggle">Visualizza in anteprima i flussi Pro offline o durante i test senza Google Play.</string>
+
+    <string name="sheet_settings_title">Impostazioni Laboratorio</string>
+    <string name="setting_oz_units">Mostra Unità Imperiali (oz)</string>
+    <string name="setting_oz_units_desc">Passa la visualizzazione di ingredienti e lotti tra ml e fl oz.</string>
+    <string name="setting_dynamic_color">Colore Dinamico Material You</string>
+    <string name="setting_dynamic_color_desc">Sovrascrivi la tavolozza Editorial Ink con i colori dello sfondo.</string>
+    <string name="privacy_footer_note" formatted="false">Calcolatore principale utilizzabile al 100% offline. Zero pubblicità, zero tracker. La sincronizzazione cloud facoltativa utilizza uno spazio tenant isolato.</string>
+</resources>

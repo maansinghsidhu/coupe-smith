@@ -1,0 +1,6 @@
+Rilis komersial awal Coupesmith v1.0.0:
+- Plot Keseimbangan Ternari Asam-Brix-Pengenceran Interaktif & pengukur pengisian coupe
+- Pustaka resep kerajinan & tanpa-alkohol offline dengan Pencocok Botol Bar-Rumahan
+- Penskala pengenceran batch & pintu-freezer + penyesuaian asam Super-Juice
+- Pengimpor resep Lembar Bagikan Android & Pintasan Aplikasi
+- Pemindai foto rak AI Pro opsional, sinkronisasi cloud, dan ekspor menu PDF

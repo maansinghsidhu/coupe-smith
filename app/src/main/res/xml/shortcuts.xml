@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_lab"
+        android:shortcutId="acid_brix_lab"
+        android:shortcutLongLabel="@string/shortcut_acid_brix_long"
+        android:shortcutShortLabel="@string/shortcut_acid_brix_short">
+        <intent
+            android:action="com.northfield.coupesmith.ACTION_OPEN_TAB"
+            android:targetClass="com.northfield.coupesmith.MainActivity"
+            android:targetPackage="com.northfield.coupesmith">
+            <extra
+                android:name="extra_tab"
+                android:value="SPEC_LAB" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_bar"
+        android:shortcutId="bar_matcher"
+        android:shortcutLongLabel="@string/shortcut_bar_matcher_long"
+        android:shortcutShortLabel="@string/shortcut_bar_matcher_short">
+        <intent
+            android:action="com.northfield.coupesmith.ACTION_OPEN_TAB"
+            android:targetClass="com.northfield.coupesmith.MainActivity"
+            android:targetPackage="com.northfield.coupesmith">
+            <extra
+                android:name="extra_tab"
+                android:value="BAR_MATRIX" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_batch"
+        android:shortcutId="batch_scaler"
+        android:shortcutLongLabel="@string/shortcut_batch_scaler_long"
+        android:shortcutShortLabel="@string/shortcut_batch_scaler_short">
+        <intent
+            android:action="com.northfield.coupesmith.ACTION_OPEN_TAB"
+            android:targetClass="com.northfield.coupesmith.MainActivity"
+            android:targetPackage="com.northfield.coupesmith">
+            <extra
+                android:name="extra_tab"
+                android:value="BATCH_PREP" />
+        </intent>
+    </shortcut>
+</shortcuts>

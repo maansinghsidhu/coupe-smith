@@ -1,0 +1,19 @@
+Balancieren Sie Craft-Cocktails und alkoholfreie botanische Drinks mit präziser Getränkephysik — komplett offline, ohne Werbung und ohne Registrierungszwang.
+
+Coupesmith kombiniert ein interaktives Säure-Brix-Verdünnungs-Gleichgewichtsdiagramm mit einem sofortigen Heimbar-Flaschen-Matcher und Chargen-Skalierer für Bartender und Hobby-Mixologen.
+
+HAUPTFUNKTIONEN (100 % KOSTENLOS & OFFLINE)
+• Säure · Brix · Verdünnungs-Labor: Echtzeit-Vor-Verdünnungs-Vol.-%, vorhergesagte Eisschmelz-Verdünnung nach Technik (Geschüttelt, Gerührt, Gebaut, Batch), Nach-Verdünnungs-Vol.-%, titrierbare Säure % und Brix-Konzentration.
+• Interaktives Ternäres Gleichgewichtsdiagramm: Visuelle Süß-Säure-Spirituosen-Gleichgewichtsanzeige mit animierter Coupe-Flüssigkeitsfüllstandsanzeige.
+• Alkoholfrei & Verjus: Spezielle 0,0 % Vol.-% Berechnungen für Botanicals, Shrubs und Säure-Brix.
+• Heimbar-Flaschen-Matcher: Verwalten Sie Vorräte an Spirituosen, Modifiziermitteln, Zitrusfrüchten, Sirupen und alkoholfreien Flaschen für 'Jetzt zubereitbar'-Rezepte und '1 Flasche entfernt'-Vorschläge.
+• Chargen- & Gefrierschrank-Skalierer: Skalieren Sie Rezepte auf 4–200 Portionen oder eine 750-ml-Flasche mit exaktem Vor-Verdünnungswasser und -18 °C Gefrierschrank-Ausgusstests.
+• Super-Juice-Säure-Regler: Berechnen Sie exakte Zitronen-, Äpfelsäure- und Weinsäuregewichte für Limette, Zitrone, Grapefruit und Verjus.
+• Android-Teilen-Blatt & Verknüpfungen: Importieren Sie Cocktail-Texte oder JSON direkt in Coupesmith.
+
+COUPESMITH PRO (OPTIONAL)
+• KI-Regalscanner: Flaschen per Foto-Erkennung identifizieren und Rezepte via Gemini generieren.
+• Cloud-Sync: Optionaler Google-Login zum Synchronisieren des Bar-Inventars.
+• Gebrandete PDF-Broschüren: Druckfertige Vorbereitungs-Specs exportieren.
+
+Datenschutz hat Priorität: Keine Werbung, keine Tracker, keine sensiblen Berechtigungen.

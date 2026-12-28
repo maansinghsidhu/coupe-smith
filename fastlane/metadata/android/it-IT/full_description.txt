@@ -1,0 +1,19 @@
+Bilancia cocktail artigianali e drink botanici analcolici con la fisica delle bevande di precisione — completamente offline, senza pubblicità e senza registrazione obbligatoria.
+
+Coupesmith unisce un grafico di equilibrio acido-brix-diluizione interattivo a un abbinamento istantaneo di bottiglie per home-bar e a un bilanciatore di lotti per bartender e mixologist.
+
+FUNZIONI PRINCIPALI (100% GRATIS E OFFLINE)
+• Lab Equilibrio Acido · Brix · Diluizione: ABV pre-diluizione in tempo reale, diluizione stimata per tecnica (Shakerato, Miscelato, Costruito, In Lotto), ABV post-diluizione, % di acido titolabile e concentrazione Brix.
+• Grafico di Equilibrio Ternario Interattivo: Indicatore visivo di equilibrio dolce/aspro/alcolico abbinato a un livello di liquido animato nella coppa.
+• Parità Analcolica & Verjus: Calcoli dedicati 0.0% ABV per botanici, shrub e acido-brix.
+• Bar Matcher Bottiglie: Traccia spiriti, modificatori, agrumi, sciroppi e bottiglie analcoliche per vedere le ricette realizzabili ora e suggerimenti a 1 bottiglia di distanza.
+• Bilanciatore Lotti & Freezer: Scala qualsiasi ricetta da 4 a 200 porzioni o a una bottiglia da 750 ml con acqua di prediluizione esatta e controlli di versabilità a -18 °C.
+• Regolatore Acidità Super-Juice: Calcola pesi esatti di acido citrico, malico e tartarico per lime, limone, pompelmo e verjus.
+• Condivisione Android & Scorciatoie: Importa testo di cocktail o JSON direttamente in Coupesmith.
+
+COUPESMITH PRO (AGGIORNAMENTO FACOLTATIVO)
+• Scanner Scaffale IA: Scatta o scegli una foto dello scaffale per rilevare bottiglie e generare ricette tramite Gemini.
+• Sincronizzazione Cloud Multi-Dispositivo: Accesso Google facoltativo.
+• Opuscoli PDF Brandizzati: Esporta schede di preparazione pronte per la stampa.
+
+Privacy al primo posto: Nessuna pubblicità, nessun tracker, nessuna autorizzazione sensibile.

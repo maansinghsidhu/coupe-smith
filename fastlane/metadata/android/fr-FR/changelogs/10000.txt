@@ -1,0 +1,6 @@
+Première version commerciale de Coupesmith v1.0.0 :
+- Graphique d'équilibre ternaire Acide-Brix-Dilution et jauge de remplissage
+- Bibliothèque de recettes hors-ligne avec sélecteur de bouteilles de bar
+- Masseur de dilution pour lots et congélateur + ajusteur de super-jus
+- Importateur de recettes par partage et raccourcis Android
+- Scanner Pro par IA, synchronisation cloud et exportation PDF optionnels

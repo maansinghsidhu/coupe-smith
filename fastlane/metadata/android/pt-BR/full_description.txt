@@ -1,0 +1,19 @@
+Equilibre coquetéis artesanais e bebidas botânicas zero-álcool com física de bebidas de precisão — 100% offline, sem anúncios e sem cadastro obrigatório.
+
+O Coupesmith combina um gráfico interativo de equilíbrio Ácido-Brix-Diluição com um buscador instantâneo de garrafas para bar em casa e um escalonador de lotes criado para bartenders e mixólogos caseiros.
+
+PRINCIPAIS RECURSOS (100% GRÁTIS E OFFLINE)
+• Lab de Equilíbrio Ácido · Brix · Diluição: ABV pré-diluição em tempo real, diluição estimada por gelo por técnica (Batido, Mexido, Montado, Em Lote), ABV pós-diluição, % de ácido titulável e concentração Brix.
+• Gráfico Ternario Interativo: Medidor visual de equilíbrio doce/ácido/alcoólico junto com indicador animado de preenchimento de líquido na taça.
+• Paridade Zero-Álcool e Verjus: Cálculos dedicados de equilíbrio botânico, shrub e tartárico/cítrico a 0.0% ABV.
+• Buscador de Garrafas: Acompanhe destilados, modificadores, cítricos, xaropes e garrafas zero-álcool para ver receitas preparables e sugestões a 1 garrafa de distância.
+• Escalonador de Lotes e Freezer: Escale qualquer receita de 4 a 200 porções ou uma garrafa de 750 mL com volume exato de água de prediluição e verificações a -18°C.
+• Ajustador Ácido de Super-Suco: Calcule pesos exatos de ácido cítrico, málico e tartárico para limão tahiti, siciliano, toronja e verjus fortificado.
+• Compartilhamento e Atalhos: Compartilhe texto ou JSON de coquetéis diretamente no Coupesmith, ou exporte cartões de receitas e registros CSV.
+
+COUPESMITH PRO (ATUALIZAÇÃO OPCIONAL)
+• Scanner IA de Prateleiras: Tire ou selecione uma foto de prateleira para detectar garrafas e gerar receitas alcoólicas e zero-álcool via Gemini.
+• Sincronização Cloud Multi-Dispositivo: Login opcional com Google para sincronizar seu inventário e livro de receitas.
+• Folhetos PDF de Cardápio: Exporte receitas prontas para impressão com rendimentos de lotes e custos de dose.
+
+Privacidade em primeiro lugar: Sem anúncios, sem rastreadores, zero permissões sensíveis.

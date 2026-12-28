@@ -1,0 +1,1 @@
+Calculadora offline de diluição, ABV e ácido-Brix com buscador de garrafas.

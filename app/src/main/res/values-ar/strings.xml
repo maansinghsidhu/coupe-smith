@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">مختبر المزج التحريري</string>
+    <string name="subtitle_pro_edition">مختبر البار الاحترافي والديناميكا الحرارية</string>
+
+    <string name="tab_spec_lab">مختبر الوصفات</string>
+    <string name="tab_bar_matrix">مصفوفة البار</string>
+    <string name="tab_batch_prep">تحضير الدفعات</string>
+
+    <string name="shortcut_acid_brix_short">مختبر الحموضة والبريكس</string>
+    <string name="shortcut_acid_brix_long">فتح مختبر الحموضة والبريكس والتخفيف</string>
+    <string name="shortcut_bar_matcher_short">مطابق البار</string>
+    <string name="shortcut_bar_matcher_long">فتح مطابق زجاجات بار المنزل</string>
+    <string name="shortcut_batch_scaler_short">مقياس الدفعات</string>
+    <string name="shortcut_batch_scaler_long">فتح مقياس الدفعات والعصائر المركزة</string>
+
+    <string name="cd_open_spec_book">فتح كتاب الوصفات</string>
+    <string name="cd_open_pro_hub">فتح ماسح أرفف الذكاء الاصطناعي والمزامنة</string>
+    <string name="cd_open_settings">فتح الإعدادات</string>
+    <string name="cd_import_spec">استيراد أو مشاركة الوصفة</string>
+    <string name="cd_decrease_ml">تقليل حجم %1$s</string>
+    <string name="cd_increase_ml">زيادة حجم %1$s</string>
+    <string name="cd_decrease_servings">تقليل حصص الدفعة</string>
+    <string name="cd_increase_servings">زيادة حصص الدفعة</string>
+    <string name="cd_bottle_in_stock">%1$s متوفر في المخزون</string>
+    <string name="cd_bottle_out_of_stock">%1$s غير متوفر في المخزون</string>
+    <string name="cd_ternary_canvas">رسم بياني ثلاثي للتوازن: %1$s، %2$.1f%% نسبة الكحول، %3$.1f%% تخفيف</string>
+
+    <string name="loading_lab">جاري معايرة سجل البار…</string>
+    <string name="empty_spec_title">لا توجد وصفات كوكتيل محملة</string>
+    <string name="action_create_first_spec">إنشاء الوصفة الأولى</string>
+    <string name="action_switch_spec">تبديل الوصفة</string>
+    <string name="action_matrix_detail">المفتش</string>
+    <string name="action_inspect_deck">منصة الفحص</string>
+    <string name="action_upgrade_pro">فتح النسخة الاحترافية</string>
+    <string name="action_add">إضافة</string>
+    <string name="action_new">جديد</string>
+    <string name="action_close">إغلاق</string>
+
+    <string name="ternary_plot_title">توازن الحموضة · البريكس · التخفيف</string>
+    <string name="canvas_vertex_acid">الحموضة</string>
+    <string name="canvas_vertex_brix">البريكس</string>
+    <string name="canvas_vertex_dilution">التخفيف</string>
+    <string name="zone_balanced_crisp">متوازن ومنعش</string>
+    <string name="zone_tart_sharp">لاذع / يغلب عليه الحموضة</string>
+    <string name="zone_sweet_rich">حلو / بريكس غني</string>
+    <string name="zone_boozy_spirit">يغلب عليه الكحول والمزج</string>
+    <string name="zone_zero_proof_crisp">نباتي منعش بدون كحول</string>
+    <string name="zone_empty">كأس فارغ</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% بدون كحول</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% ZP</string>
+
+    <string name="metric_dilution">التخفيف</string>
+    <string name="metric_brix">البريكس النهائي</string>
+    <string name="metric_acid">الحموضة القابلة للمعايير</string>
+    <string name="metric_serve_vol">حجم التقديم</string>
+
+    <string name="label_technique">التقنية وخصائص الثلج</string>
+    <string name="tech_shaken">مخضوض</string>
+    <string name="tech_stirred">ممزوج</string>
+    <string name="tech_built">مُعد</string>
+    <string name="tech_batched">مُدوفع</string>
+    <string name="label_ice_wetness">عامل ذوبان الثلج</string>
+
+    <string name="section_ingredients">سجل الصيغة</string>
+    <string name="field_ingredient_name">اسم المكون</string>
+    <string name="field_ml">مللتر</string>
+    <string name="field_abv" formatted="false">نسبة الكحول %</string>
+    <string name="field_brix">البريكس</string>
+    <string name="field_ta" formatted="false">الحموضة %</string>
+    <string name="action_save_ingredient">حفظ المكون</string>
+    <string name="action_save_version_pro">حفظ الإصدار %1$d (برو)</string>
+    <string name="action_clone_spec">استنساخ الوصفة</string>
+    <string name="action_new_zero_proof">وصفة جديدة بدون كحول</string>
+
+    <string name="bar_summary_title">%1$d زجاجة متوفرة · %2$d يمكن صنعها الآن</string>
+    <string name="bar_summary_subtitle">قم بتبديل الزجاجات أدناه أو مسح أرفف البار الخاصة بك.</string>
+    <string name="action_scan_shelf">مسح الرف</string>
+    <string name="field_search_bar">البحث عن الكوكتيلات أو الزجاجات</string>
+    <string name="filter_all_specs">جميع الوصفات</string>
+    <string name="filter_zero_proof_only">بدون كحول فقط</string>
+    <string name="action_add_bottle">إضافة زجاجة</string>
+    <string name="field_bottle_name">اسم الزجاجة</string>
+    <string name="action_save_bottle">حفظ في البار</string>
+    <string name="section_make_now">اصنع الآن (%1$d)</string>
+    <string name="empty_make_now_title">لا توجد وصفات مطابقة في الوقت الحالي</string>
+    <string name="empty_make_now_body">قم بتوفير المزيد من الزجاجات أدناه أو إعادة تعيين عامل تصفية البحث النشط.</string>
+    <string name="action_reset_filters">إعادة تعيين المرشحات</string>
+    <string name="action_load_lab">تحميل في المختبر</string>
+    <string name="section_one_bottle_away">تفصلك زجاجة واحدة</string>
+    <string name="unlock_bottle_title">إضافة %1$s (+%2$d مشروبات)</string>
+    <string name="action_stock_it">توفيرها</string>
+    <string name="section_backbar_inventory">مخزون البار الخلفي</string>
+    <string name="label_zero_proof_ingredient">نباتي بدون كحول / مُعدّل</string>
+
+    <string name="batch_header_title">مقياس الدفعات وباب الفريزر</string>
+    <string name="label_servings">الحصص</string>
+    <string name="action_fit_750ml">تناسب 750 مللتر</string>
+    <string name="label_include_predilution">تضمين مياه التخفيف المسبق لدَفعة الزجاجة/الفريزر</string>
+    <string name="label_predilution_water">مياه التخفيف المسبق</string>
+    <string name="freezer_silky">آمن لباب الفريزر (انسياب حريري -18°C)</string>
+    <string name="freezer_slushy">ثلجي حدّي (-18°C قد يثخن؛ يبرّد عند 3°C)</string>
+    <string name="freezer_fridge_only">الثلاجة فقط (3°C — يتجمد تماماً عند -18°C)</string>
+    <string name="action_log_batch">تسجيل الدفعة</string>
+    <string name="action_share_card">مشاركة البطاقة</string>
+    <string name="action_export_csv">تصدير CSV</string>
+    <string name="action_export_pdf">كتيب PDF</string>
+    <string name="action_export_pdf_pro">كتيب PDF (برو)</string>
+
+    <string name="super_juice_title">معدل حموضة العصير الفائق والفرجو</string>
+    <string name="citrus_lime">لايم</string>
+    <string name="citrus_lemon">ليمون</string>
+    <string name="citrus_grapefruit">جريب فروت</string>
+    <string name="citrus_verjus">مستخلص الفرجو</string>
+    <string name="label_peel_grams">القشر / الوزن الأساسي (جم)</string>
+    <string name="label_target_ta">الحموضة المستهدفة</string>
+
+    <string name="sheet_spec_book_title">كتاب وصفات الحرفيين وبدون كحول</string>
+    <string name="field_custom_spec_name">عنوان الوصفة الجديدة</string>
+    <string name="sheet_thermo_title">مصفوفة الديناميكا الحرارية</string>
+    <string name="thermo_pre_vol">حجم ما قبل التخفيف</string>
+    <string name="thermo_pre_abv">نسبة الكحول ما قبل التخفيف</string>
+    <string name="thermo_dilution_water">مياه تخفيف الثلج</string>
+    <string name="thermo_post_abv">نسبة الكحول ما بعد التخفيف</string>
+    <string name="thermo_brix_acid">نسبة البريكس إلى الحموضة</string>
+    <string name="thermo_serve_temp">درجة حرارة التقديم المستهدفة</string>
+    <string name="thermo_pour_cost">تكلفة الصب المقدرة</string>
+
+    <string name="rebalance_tart">مظهر لاذع: أضف +5 مللتر شراب 1:1 أو زِد تخفيف الخض قليلاً.</string>
+    <string name="rebalance_sweet">مظهر غني: أضف +5 مللتر حمضيات/فرجو أو أطِل تخفيف الخض.</string>
+    <string name="rebalance_boozy" formatted="false">منطقة المشروبات الروحية الممزوجة: استهدف تخفيف بنسبة 24–26% حول -4°C.</string>
+    <string name="rebalance_zero_proof">توازن النباتات بدون كحول: قرمشة طارترية/ستريكية منعشة.</string>
+    <string name="rebalance_balanced">ضمن نطاق التوازن الكلاسيكي بين الحلاوة والحموضة والتخفيف.</string>
+    <string name="rebalance_empty">أضف مكونات لحساب توازن الديناميكا الحرارية.</string>
+
+    <string name="sheet_share_import_title">مستورد وصفات ورقة المشاركة</string>
+    <string name="sheet_share_import_hint">الصق نص الكوكتيل (مثل 45 مل جين) أو كود Coupesmith JSON للاستيراد بشكل نظيف.</string>
+    <string name="field_paste_spec">نص الكوكتيل أو وصفة JSON</string>
+    <string name="action_sample_spec">عينة</string>
+    <string name="action_import_spec">استيراد الوصفة</string>
+    <string name="action_share_active_spec">مشاركة بطاقة الوصفة النشطة</string>
+
+    <string name="sheet_pro_hub_title">ماسح أرفف البار بالذكاء الاصطناعي والمزامنة السحابية</string>
+    <string name="pro_status_unlocked">النسخة الاحترافية نشطة — تم فتح جمني الذكي والمزامنة وPDF</string>
+    <string name="pro_status_locked">ميزة احترافية — قم بالترقية أو تفعيل المعاينة للاختبار</string>
+    <string name="field_shelf_hint">تلميح زجاجة الرف (اختياري مع الصورة)</string>
+    <string name="action_pick_photo">اختيار صورة</string>
+    <string name="action_analyze_shelf">تحليل الرف</string>
+    <string name="ai_specs_added">الوصفات المضافة: %1$s</string>
+    <string name="section_cloud_sync_title">مزامنة البار عبر الأجهزة المتعددة</string>
+    <string name="cloud_sync_meta">المستأجر %1$s · قاعدة بيانات Firestore %2$s</string>
+    <string name="action_google_signin">تسجيل الدخول بقوقل</string>
+    <string name="action_sign_out">تسجيل الخروج</string>
+    <string name="action_sync_now">مزامنة الآن</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">افتح مسح أرفف الزجاجات بذكاء Gemini 2.5 Flash، ومزامنة بار Firestore عبر الأجهزة، وكتيبات قوائم التحضير برعاية PDF، وعدد غير محدود من إصدارات الوصفات.</string>
+    <string name="plan_monthly">برو شهري</string>
+    <string name="plan_yearly">برو سنوي</string>
+    <string name="plan_lifetime">فتح مدى الحياة</string>
+    <string name="plan_best_value" formatted="false">أفضل قيمة · توفير 48%</string>
+    <string name="action_restore_purchases">استعادة المشتريات</string>
+    <string name="billing_pending">عملية الشراء في انتظار التأكيد في Google Play.</string>
+    <string name="billing_verified">تم فتح Coupesmith Pro.</string>
+    <string name="billing_restored">تمت استعادة شراء النسخة الاحترافية النشطة من Google Play.</string>
+    <string name="billing_nothing_to_restore">لم يتم العثور على مشتريات سابقة للنسخة الاحترافية على هذا الحساب.</string>
+    <string name="billing_unavailable">نظام الدفع في Google Play غير متوفر بدون اتصال بالإنترنت.</string>
+    <string name="billing_canceled">تم إلغاء الشراء.</string>
+    <string name="label_pro_preview_toggle">معاينة Pro بدون إنترنت / QA</string>
+    <string name="desc_pro_preview_toggle">معاينة مهام Pro محلياً عند انقطاع الاتصال أو الاختبار بدون Google Play.</string>
+
+    <string name="sheet_settings_title">تفضيلات المختبر</string>
+    <string name="setting_oz_units">عرض الوحدات الإمبراطورية (oz)</string>
+    <string name="setting_oz_units_desc">تبديل قراءات المكونات والدفعات بين المللتر وأونصة السوائل.</string>
+    <string name="setting_dynamic_color">الألوان الديناميكية Material You</string>
+    <string name="setting_dynamic_color_desc">تجاوز لوحة ألوان الحبر التحريري بألوان الخلفية.</string>
+    <string name="privacy_footer_note" formatted="false">حاسبة أساسية تعمل بدون إنترنت 100%. بدون إعلانات، وبدون متتبعات. تستخدم المزامنة السحابية الاختيارية تخزين مستأجر معزول.</string>
+</resources>
