@@ -12,8 +12,16 @@ appId: com.northfield.coupesmith
     id: "btn_plan_coupesmith_pro_yearly"
 - assertVisible:
     id: "btn_plan_coupesmith_pro_lifetime"
+- scrollUntilVisible:
+    element:
+      id: "switch_pro_preview"
+    direction: DOWN
 - tapOn:
     id: "switch_pro_preview"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_sheet"
+    direction: DOWN
 - tapOn:
     id: "btn_close_sheet"
 - tapOn:
@@ -28,8 +36,16 @@ appId: com.northfield.coupesmith
     timeout: 10000
 - assertVisible:
     id: "card_ai_scan_result"
+- scrollUntilVisible:
+    element:
+      id: "btn_cloud_sync_now"
+    direction: DOWN
 - tapOn:
     id: "btn_cloud_sync_now"
 - takeScreenshot: "03-pro-shelf-photo-ai-and-spec-sync"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_sheet"
+    direction: DOWN
 - tapOn:
     id: "btn_close_sheet"

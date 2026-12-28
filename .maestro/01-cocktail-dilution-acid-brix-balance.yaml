@@ -10,6 +10,9 @@ appId: com.northfield.coupesmith
     id: "txt_balance_zone"
 - tapOn:
     id: "chip_tech_STIRRED"
+- swipe:
+    start: "8%, 72%"
+    end: "8%, 32%"
 - tapOn:
     id: "btn_inc_lime_juice"
 - tapOn:
