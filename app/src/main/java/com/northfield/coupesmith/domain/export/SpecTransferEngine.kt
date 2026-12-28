@@ -159,23 +159,25 @@ object SpecTransferEngine {
             json.decodeFromString<SharedSpecPayload>(trimmed).spec
         }.recoverCatching {
             json.decodeFromString<CocktailSpec>(trimmed)
-        }.getOrNull() ?: return null
-        if (decoded.ingredients.isEmpty()) return null
-
-        val safeIngredients = decoded.ingredients.take(MAX_INGREDIENTS).map { ing ->
-            ing.copy(
-                id = ing.id.ifBlank { UUID.randomUUID().toString() },
-                volumeMl = ing.volumeMl.coerceIn(0.5, 500.0),
-                abvPercent = ing.abvPercent.coerceIn(0.0, 100.0),
-                brix = ing.brix.coerceIn(0.0, 90.0),
-                titratableAcidPercent = ing.titratableAcidPercent.coerceIn(0.0, 20.0),
+        }.getOrNull()
+        return if (decoded == null || decoded.ingredients.isEmpty()) {
+            null
+        } else {
+            val safeIngredients = decoded.ingredients.take(MAX_INGREDIENTS).map { ing ->
+                ing.copy(
+                    id = ing.id.ifBlank { UUID.randomUUID().toString() },
+                    volumeMl = ing.volumeMl.coerceIn(0.5, 500.0),
+                    abvPercent = ing.abvPercent.coerceIn(0.0, 100.0),
+                    brix = ing.brix.coerceIn(0.0, 90.0),
+                    titratableAcidPercent = ing.titratableAcidPercent.coerceIn(0.0, 20.0),
+                )
+            }
+            decoded.copy(
+                id = UUID.randomUUID().toString(),
+                isCustom = true,
+                ingredients = safeIngredients,
             )
         }
-        return decoded.copy(
-            id = UUID.randomUUID().toString(),
-            isCustom = true,
-            ingredients = safeIngredients,
-        )
     }
 
     private fun parsePlainTextRecipe(text: String): SpecParseResult {

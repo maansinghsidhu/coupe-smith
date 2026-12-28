@@ -28,16 +28,16 @@ internal object SeedZeroProofSpecs {
             isZeroProof = true,
             ingredients = listOf(
                 seedIng(
-                    "vg1",
-                    "botanical_na_spirit",
+
+                    "vg1" to "botanical_na_spirit",
                     "Botanical Garden NA Spirit",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     50.0,
                     naBotanical,
                 ),
-                seedIng("vg2", "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 30.0, verjus),
-                seedIng("vg3", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 12.0, lime),
-                seedIng("vg4", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 16.0, simple),
+                seedIng("vg2" to "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 30.0, verjus),
+                seedIng("vg3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 12.0, lime),
+                seedIng("vg4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 16.0, simple),
             ),
         ),
         CocktailSpec(
@@ -50,17 +50,17 @@ internal object SeedZeroProofSpecs {
             isZeroProof = true,
             ingredients = listOf(
                 seedIng(
-                    "vs1",
-                    "botanical_na_spirit",
+
+                    "vs1" to "botanical_na_spirit",
                     "Botanical Garden NA Spirit",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     45.0,
                     naBotanical,
                 ),
-                seedIng("vs2", "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 35.0, verjus),
-                seedIng("vs3", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 10.0, lemon),
-                seedIng("vs4", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 14.0, simple),
-                seedIng("vs5", "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
+                seedIng("vs2" to "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 35.0, verjus),
+                seedIng("vs3" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 10.0, lemon),
+                seedIng("vs4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 14.0, simple),
+                seedIng("vs5" to "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
             ),
         ),
         CocktailSpec(
@@ -73,22 +73,22 @@ internal object SeedZeroProofSpecs {
             isZeroProof = true,
             ingredients = listOf(
                 seedIng(
-                    "pn1",
-                    "zero_proof_aperitif",
+
+                    "pn1" to "zero_proof_aperitif",
                     "Zero-Proof Bitter Aperitif",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     45.0,
                     naAperitif,
                 ),
                 seedIng(
-                    "pn2",
-                    "botanical_na_spirit",
+
+                    "pn2" to "botanical_na_spirit",
                     "Botanical Garden NA Spirit",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     30.0,
                     naBotanical,
                 ),
-                seedIng("pn3", "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 20.0, verjus),
+                seedIng("pn3" to "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 20.0, verjus),
             ),
         ),
         CocktailSpec(
@@ -101,22 +101,22 @@ internal object SeedZeroProofSpecs {
             isZeroProof = true,
             ingredients = listOf(
                 seedIng(
-                    "cs1",
-                    "botanical_na_spirit",
+
+                    "cs1" to "botanical_na_spirit",
                     "Botanical Garden NA Spirit",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     45.0,
                     naBotanical,
                 ),
                 seedIng(
-                    "cs2",
-                    "cherry_shrub",
+
+                    "cs2" to "cherry_shrub",
                     "Tart Cherry Shrub",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     30.0,
                     cherryShrub,
                 ),
-                seedIng("cs3", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 15.0, lemon),
+                seedIng("cs3" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 15.0, lemon),
             ),
         ),
         CocktailSpec(
@@ -128,10 +128,10 @@ internal object SeedZeroProofSpecs {
             notes = "Spicy cold-pressed ginger balanced by green verjus and lime.",
             isZeroProof = true,
             ingredients = listOf(
-                seedIng("gm1", "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 45.0, verjus),
-                seedIng("gm2", "ginger_syrup", "Pressed Ginger Syrup", IngredientCategory.SYRUP_SUGAR, 22.5, ginger),
-                seedIng("gm3", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
-                seedIng("gm4", "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 65.0, soda),
+                seedIng("gm1" to "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 45.0, verjus),
+                seedIng("gm2" to "ginger_syrup", "Pressed Ginger Syrup", IngredientCategory.SYRUP_SUGAR, 22.5, ginger),
+                seedIng("gm3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
+                seedIng("gm4" to "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 65.0, soda),
             ),
         ),
         CocktailSpec(
@@ -144,23 +144,23 @@ internal object SeedZeroProofSpecs {
             isZeroProof = true,
             ingredients = listOf(
                 seedIng(
-                    "gr1",
-                    "zero_proof_aperitif",
+
+                    "gr1" to "zero_proof_aperitif",
                     "Zero-Proof Bitter Aperitif",
                     IngredientCategory.VERJUS_ZERO_PROOF,
                     40.0,
                     naAperitif,
                 ),
                 seedIng(
-                    "gr2",
-                    "grapefruit_juice",
+
+                    "gr2" to "grapefruit_juice",
                     "Ruby Grapefruit Juice",
                     IngredientCategory.CITRUS_ACID,
                     35.0,
                     grapefruit,
                 ),
-                seedIng("gr3", "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 20.0, verjus),
-                seedIng("gr4", "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
+                seedIng("gr3" to "verjus_blanc", "Verjus Blanc", IngredientCategory.VERJUS_ZERO_PROOF, 20.0, verjus),
+                seedIng("gr4" to "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
             ),
         ),
     )

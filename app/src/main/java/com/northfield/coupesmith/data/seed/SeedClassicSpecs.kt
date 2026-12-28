@@ -44,9 +44,9 @@ internal object SeedClassicSpecs {
             notes = "Benchmark 8:3:2 balance — target ~10:1 Brix-to-Acid ratio after hard shake.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("d1", "white_rum", "White Rum", IngredientCategory.SPIRIT, 60.0, whiteRum),
-                seedIng("d2", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 22.5, lime),
-                seedIng("d3", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 17.5, simple),
+                seedIng("d1" to "white_rum", "White Rum", IngredientCategory.SPIRIT, 60.0, whiteRum),
+                seedIng("d2" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 22.5, lime),
+                seedIng("d3" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 17.5, simple),
             ),
         ),
         CocktailSpec(
@@ -58,11 +58,11 @@ internal object SeedClassicSpecs {
             notes = "Equal-parts Italian bitter classic; ideal for freezer-door batching with 24% water.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("n1", "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 30.0, gin),
-                seedIng("n2", "campari", "Campari", IngredientCategory.LIQUEUR, 30.0, campari),
+                seedIng("n1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 30.0, gin),
+                seedIng("n2" to "campari", "Campari", IngredientCategory.LIQUEUR, 30.0, campari),
                 seedIng(
-                    "n3",
-                    "sweet_vermouth",
+
+                    "n3" to "sweet_vermouth",
                     "Sweet Vermouth",
                     IngredientCategory.FORTIFIED_WINE,
                     30.0,
@@ -79,10 +79,16 @@ internal object SeedClassicSpecs {
             notes = "Balanced bourbon backbone against bright citric acid.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("w1", "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 60.0, bourbon),
-                seedIng("w2", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 25.0, lemon),
-                seedIng("w3", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 20.0, simple),
-                seedIng("w4", "angostura_bitters", "Angostura Bitters", IngredientCategory.BITTERS_MODIFIER, 2.0, ango),
+                seedIng("w1" to "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 60.0, bourbon),
+                seedIng("w2" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 25.0, lemon),
+                seedIng("w3" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 20.0, simple),
+                seedIng(
+                    "w4" to "angostura_bitters",
+                    "Angostura Bitters",
+                    IngredientCategory.BITTERS_MODIFIER,
+                    2.0,
+                    ango,
+                ),
             ),
         ),
         CocktailSpec(
@@ -94,9 +100,9 @@ internal object SeedClassicSpecs {
             notes = "Clean juniper lift with crisp lime acidity.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("g1", "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 60.0, gin),
-                seedIng("g2", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 22.5, lime),
-                seedIng("g3", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 18.0, simple),
+                seedIng("g1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 60.0, gin),
+                seedIng("g2" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 22.5, lime),
+                seedIng("g3" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 18.0, simple),
             ),
         ),
         CocktailSpec(
@@ -108,16 +114,21 @@ internal object SeedClassicSpecs {
             notes = "Silky stirred rye and vermouth; prime freezer-door batching spec.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("m1", "rye_whiskey", "100-Proof Rye Whiskey", IngredientCategory.SPIRIT, 60.0, rye),
+                seedIng("m1" to "rye_whiskey", "100-Proof Rye Whiskey", IngredientCategory.SPIRIT, 60.0, rye),
                 seedIng(
-                    "m2",
-                    "sweet_vermouth",
+                    "m2" to "sweet_vermouth",
                     "Sweet Vermouth",
                     IngredientCategory.FORTIFIED_WINE,
                     30.0,
                     sweetVermouth,
                 ),
-                seedIng("m3", "angostura_bitters", "Angostura Bitters", IngredientCategory.BITTERS_MODIFIER, 2.0, ango),
+                seedIng(
+                    "m3" to "angostura_bitters",
+                    "Angostura Bitters",
+                    IngredientCategory.BITTERS_MODIFIER,
+                    2.0,
+                    ango,
+                ),
             ),
         ),
         CocktailSpec(
@@ -129,11 +140,11 @@ internal object SeedClassicSpecs {
             notes = "Warming oak spice meets bitter gentian and vermouth.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("bv1", "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 45.0, bourbon),
-                seedIng("bv2", "campari", "Campari", IngredientCategory.LIQUEUR, 30.0, campari),
+                seedIng("bv1" to "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 45.0, bourbon),
+                seedIng("bv2" to "campari", "Campari", IngredientCategory.LIQUEUR, 30.0, campari),
                 seedIng(
-                    "bv3",
-                    "sweet_vermouth",
+
+                    "bv3" to "sweet_vermouth",
                     "Sweet Vermouth",
                     IngredientCategory.FORTIFIED_WINE,
                     30.0,
@@ -150,10 +161,10 @@ internal object SeedClassicSpecs {
             notes = "Bright blanco agave sharpened with Cointreau and lime.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("mg1", "blanco_tequila", "Blanco Tequila", IngredientCategory.SPIRIT, 55.0, tequila),
-                seedIng("mg2", "cointreau", "Cointreau", IngredientCategory.LIQUEUR, 22.5, cointreau),
-                seedIng("mg3", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 25.0, lime),
-                seedIng("mg4", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
+                seedIng("mg1" to "blanco_tequila", "Blanco Tequila", IngredientCategory.SPIRIT, 55.0, tequila),
+                seedIng("mg2" to "cointreau", "Cointreau", IngredientCategory.LIQUEUR, 22.5, cointreau),
+                seedIng("mg3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 25.0, lime),
+                seedIng("mg4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
             ),
         ),
         CocktailSpec(
@@ -165,10 +176,10 @@ internal object SeedClassicSpecs {
             notes = "Precision four-way equal parts: herbal, tart, nutty, juniper.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("lw1", "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 22.5, gin),
-                seedIng("lw2", "green_chartreuse", "Green Chartreuse", IngredientCategory.LIQUEUR, 22.5, chartreuse),
-                seedIng("lw3", "maraschino", "Maraschino Liqueur", IngredientCategory.LIQUEUR, 22.5, maraschino),
-                seedIng("lw4", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 22.5, lime),
+                seedIng("lw1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 22.5, gin),
+                seedIng("lw2" to "green_chartreuse", "Green Chartreuse", IngredientCategory.LIQUEUR, 22.5, chartreuse),
+                seedIng("lw3" to "maraschino", "Maraschino Liqueur", IngredientCategory.LIQUEUR, 22.5, maraschino),
+                seedIng("lw4" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 22.5, lime),
             ),
         ),
         CocktailSpec(
@@ -180,10 +191,10 @@ internal object SeedClassicSpecs {
             notes = "Bourbon, Aperol, Nonino, and lemon at crisp equilibrium.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("pp1", "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 22.5, bourbon),
-                seedIng("pp2", "aperol", "Aperol", IngredientCategory.LIQUEUR, 22.5, aperol),
-                seedIng("pp3", "amaro_nonino", "Amaro Nonino", IngredientCategory.LIQUEUR, 22.5, nonino),
-                seedIng("pp4", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
+                seedIng("pp1" to "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 22.5, bourbon),
+                seedIng("pp2" to "aperol", "Aperol", IngredientCategory.LIQUEUR, 22.5, aperol),
+                seedIng("pp3" to "amaro_nonino", "Amaro Nonino", IngredientCategory.LIQUEUR, 22.5, nonino),
+                seedIng("pp4" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
             ),
         ),
         CocktailSpec(
@@ -195,9 +206,9 @@ internal object SeedClassicSpecs {
             notes = "Floral honey richness tempered with brisk lemon acid.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("bk1", "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 60.0, gin),
-                seedIng("bk2", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
-                seedIng("bk3", "honey_syrup", "2:1 Honey Syrup", IngredientCategory.SYRUP_SUGAR, 20.0, honey),
+                seedIng("bk1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 60.0, gin),
+                seedIng("bk2" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
+                seedIng("bk3" to "honey_syrup", "2:1 Honey Syrup", IngredientCategory.SYRUP_SUGAR, 20.0, honey),
             ),
         ),
         CocktailSpec(
@@ -209,9 +220,9 @@ internal object SeedClassicSpecs {
             notes = "Dry Cognac sour relying on orange liqueur for sweetness.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("sc1", "cognac", "VSOP Cognac", IngredientCategory.SPIRIT, 55.0, cognac),
-                seedIng("sc2", "cointreau", "Cointreau", IngredientCategory.LIQUEUR, 25.0, cointreau),
-                seedIng("sc3", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
+                seedIng("sc1" to "cognac", "VSOP Cognac", IngredientCategory.SPIRIT, 55.0, cognac),
+                seedIng("sc2" to "cointreau", "Cointreau", IngredientCategory.LIQUEUR, 25.0, cointreau),
+                seedIng("sc3" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
             ),
         ),
         CocktailSpec(
@@ -223,9 +234,9 @@ internal object SeedClassicSpecs {
             notes = "Velvety 2:1 demerara cushions 45% bourbon over a single clear cube.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("of1", "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 60.0, bourbon),
-                seedIng("of2", "demerara_syrup", "2:1 Demerara Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, demerara),
-                seedIng("of3", "angostura_bitters", "Angostura Bitters",
+                seedIng("of1" to "bourbon", "Straight Bourbon", IngredientCategory.SPIRIT, 60.0, bourbon),
+                seedIng("of2" to "demerara_syrup", "2:1 Demerara Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, demerara),
+                seedIng("of3" to "angostura_bitters", "Angostura Bitters",
                     IngredientCategory.BITTERS_MODIFIER, 2.0, ango),
             ),
         ),
@@ -238,11 +249,17 @@ internal object SeedClassicSpecs {
             notes = "Funky Jamaican rum and bitter Campari rounded by pineapple Brix.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("jb1", "jamaican_rum", "Aged Jamaican Rum", IngredientCategory.SPIRIT, 45.0, jamaicanRum),
-                seedIng("jb2", "campari", "Campari", IngredientCategory.LIQUEUR, 22.5, campari),
-                seedIng("jb3", "pineapple_juice", "Pineapple Juice", IngredientCategory.CITRUS_ACID, 45.0, pineapple),
-                seedIng("jb4", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
-                seedIng("jb5", "demerara_syrup", "2:1 Demerara Syrup", IngredientCategory.SYRUP_SUGAR, 10.0, demerara),
+                seedIng("jb1" to "jamaican_rum", "Aged Jamaican Rum", IngredientCategory.SPIRIT, 45.0, jamaicanRum),
+                seedIng("jb2" to "campari", "Campari", IngredientCategory.LIQUEUR, 22.5, campari),
+                seedIng("jb3" to "pineapple_juice", "Pineapple Juice", IngredientCategory.CITRUS_ACID, 45.0, pineapple),
+                seedIng("jb4" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
+                seedIng(
+                    "jb5" to "demerara_syrup",
+                    "2:1 Demerara Syrup",
+                    IngredientCategory.SYRUP_SUGAR,
+                    10.0,
+                    demerara,
+                ),
             ),
         ),
         CocktailSpec(
@@ -254,12 +271,12 @@ internal object SeedClassicSpecs {
             notes = "Bright grapefruit & lime lengthened with crisp soda.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("pa1", "blanco_tequila", "Blanco Tequila", IngredientCategory.SPIRIT, 50.0, tequila),
-                seedIng("pa2", "grapefruit_juice", "Ruby Grapefruit Juice",
+                seedIng("pa1" to "blanco_tequila", "Blanco Tequila", IngredientCategory.SPIRIT, 50.0, tequila),
+                seedIng("pa2" to "grapefruit_juice", "Ruby Grapefruit Juice",
                     IngredientCategory.CITRUS_ACID, 45.0, grapefruit),
-                seedIng("pa3", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
-                seedIng("pa4", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 12.0, simple),
-                seedIng("pa5", "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
+                seedIng("pa3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 15.0, lime),
+                seedIng("pa4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 12.0, simple),
+                seedIng("pa5" to "soda_water", "Chilled Club Soda", IngredientCategory.MIXER_CARBONATED, 60.0, soda),
             ),
         ),
         CocktailSpec(
@@ -271,8 +288,8 @@ internal object SeedClassicSpecs {
             notes = "High-proof stirred benchmark; silky at -18C freezer-door storage.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("dm1", "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 62.5, gin),
-                seedIng("dm2", "dry_vermouth", "Dry French Vermouth",
+                seedIng("dm1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 62.5, gin),
+                seedIng("dm2" to "dry_vermouth", "Dry French Vermouth",
                     IngredientCategory.FORTIFIED_WINE, 12.5, dryVermouth),
             ),
         ),
@@ -285,11 +302,11 @@ internal object SeedClassicSpecs {
             notes = "Hard shake creates stable crema foam; adjust syrup Brix to coffee roast.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("em1", "vodka", "Grain Vodka", IngredientCategory.SPIRIT, 50.0, vodka),
-                seedIng("em2", "coffee_liqueur", "Craft Coffee Liqueur", IngredientCategory.LIQUEUR, 22.5, coffeeLiq),
-                seedIng("em3", "espresso", "Double Ristretto Espresso",
+                seedIng("em1" to "vodka", "Grain Vodka", IngredientCategory.SPIRIT, 50.0, vodka),
+                seedIng("em2" to "coffee_liqueur", "Craft Coffee Liqueur", IngredientCategory.LIQUEUR, 22.5, coffeeLiq),
+                seedIng("em3" to "espresso", "Double Ristretto Espresso",
                     IngredientCategory.VERJUS_ZERO_PROOF, 30.0, espresso),
-                seedIng("em4", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
+                seedIng("em4" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
             ),
         ),
         CocktailSpec(
@@ -301,12 +318,12 @@ internal object SeedClassicSpecs {
             notes = "Dual-acid lime and ruby grapefruit smoothed by maraschino cherry pit.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("hm1", "white_rum", "White Rum", IngredientCategory.SPIRIT, 60.0, whiteRum),
-                seedIng("hm2", "grapefruit_juice", "Ruby Grapefruit Juice",
+                seedIng("hm1" to "white_rum", "White Rum", IngredientCategory.SPIRIT, 60.0, whiteRum),
+                seedIng("hm2" to "grapefruit_juice", "Ruby Grapefruit Juice",
                     IngredientCategory.CITRUS_ACID, 22.5, grapefruit),
-                seedIng("hm3", "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 20.0, lime),
-                seedIng("hm4", "maraschino", "Maraschino Liqueur", IngredientCategory.LIQUEUR, 15.0, maraschino),
-                seedIng("hm5", "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
+                seedIng("hm3" to "lime_juice", "Fresh Lime Juice", IngredientCategory.CITRUS_ACID, 20.0, lime),
+                seedIng("hm4" to "maraschino", "Maraschino Liqueur", IngredientCategory.LIQUEUR, 15.0, maraschino),
+                seedIng("hm5" to "simple_syrup", "1:1 Simple Syrup", IngredientCategory.SYRUP_SUGAR, 7.5, simple),
             ),
         ),
         CocktailSpec(
@@ -318,10 +335,10 @@ internal object SeedClassicSpecs {
             notes = "Bright citrus-aperitif equal parts with dry aromatic finish.",
             isZeroProof = false,
             ingredients = listOf(
-                seedIng("cr1", "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 22.5, gin),
-                seedIng("cr2", "cointreau", "Cointreau", IngredientCategory.LIQUEUR, 22.5, cointreau),
-                seedIng("cr3", "dry_vermouth", "Dry Vermouth", IngredientCategory.FORTIFIED_WINE, 22.5, dryVermouth),
-                seedIng("cr4", "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
+                seedIng("cr1" to "london_dry_gin", "London Dry Gin", IngredientCategory.SPIRIT, 22.5, gin),
+                seedIng("cr2" to "cointreau", "Cointreau", IngredientCategory.LIQUEUR, 22.5, cointreau),
+                seedIng("cr3" to "dry_vermouth", "Dry Vermouth", IngredientCategory.FORTIFIED_WINE, 22.5, dryVermouth),
+                seedIng("cr4" to "lemon_juice", "Fresh Lemon Juice", IngredientCategory.CITRUS_ACID, 22.5, lemon),
             ),
         ),
     )

@@ -141,21 +141,21 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
 
     private fun buildBillingFlowParams(plan: ProPlan): BillingFlowParams? {
         val details = productDetailsById[plan.productId]
-        if (!billingClient.isReady || details == null) return null
         val offerToken = if (plan.isSubscription) {
-            details.subscriptionOfferDetails?.firstOrNull()?.offerToken
+            details?.subscriptionOfferDetails?.firstOrNull()?.offerToken
         } else {
             null
         }
-        if (plan.isSubscription && offerToken.isNullOrBlank()) return null
-
-        val builder = BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(details)
-        if (!offerToken.isNullOrBlank()) {
-            builder.setOfferToken(offerToken)
+        val canLaunch = billingClient.isReady &&
+            details != null &&
+            (!plan.isSubscription || !offerToken.isNullOrBlank())
+        return if (!canLaunch || details == null) {
+            null
+        } else {
+            val builder = BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(details)
+            if (!offerToken.isNullOrBlank()) builder.setOfferToken(offerToken)
+            BillingFlowParams.newBuilder().setProductDetailsParamsList(listOf(builder.build())).build()
         }
-        return BillingFlowParams.newBuilder()
-            .setProductDetailsParamsList(listOf(builder.build()))
-            .build()
     }
 
     override fun onPurchasesUpdated(result: BillingResult, purchases: List<Purchase>?) {
@@ -236,14 +236,8 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
 
         purchases.forEach { purchase ->
             val matchedProducts = purchase.products.filter { it in validIds }
-            if (matchedProducts.isNotEmpty()) {
-                when (purchase.purchaseState) {
-                    Purchase.PurchaseState.PURCHASED -> {
-                        if (ensureAcknowledged(purchase)) activeIds.addAll(matchedProducts)
-                    }
-                    Purchase.PurchaseState.PENDING -> anyPending = true
-                    else -> Unit
-                }
+            if (matchedProducts.isNotEmpty() && processPurchaseState(purchase, matchedProducts, activeIds)) {
+                anyPending = true
             }
         }
 
@@ -262,6 +256,19 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
                 notice = nextNotice,
             )
         }
+    }
+
+    private suspend fun processPurchaseState(
+        purchase: Purchase,
+        matchedProducts: List<String>,
+        activeIds: MutableSet<String>,
+    ): Boolean = when (purchase.purchaseState) {
+        Purchase.PurchaseState.PURCHASED -> {
+            if (ensureAcknowledged(purchase)) activeIds.addAll(matchedProducts)
+            false
+        }
+        Purchase.PurchaseState.PENDING -> true
+        else -> false
     }
 
     private suspend fun ensureAcknowledged(purchase: Purchase): Boolean {
