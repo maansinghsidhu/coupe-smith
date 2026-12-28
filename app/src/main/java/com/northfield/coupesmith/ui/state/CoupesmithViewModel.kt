@@ -561,11 +561,16 @@ class CoupesmithViewModel @JvmOverloads constructor(
                 _uiState.update { it.copy(importFeedback = result.reason) }
             }
             is SpecParseResult.Success -> {
+                savedStateHandle["pending_import"] = ""
+                savedStateHandle["sheet_mode"] = InspectorSheetMode.NONE.name
+                savedStateHandle["active_tab"] = MatrixTab.SPEC_LAB.name
                 viewModelScope.launch {
                     repository.saveSpec(result.spec)
                     prefsRepo.setSelectedSpecId(result.spec.id)
                     _uiState.update {
                         it.copy(
+                            activeSpec = result.spec,
+                            activeThermo = CocktailThermodynamicsEngine.analyze(result.spec),
                             pendingImportText = "",
                             importFeedback = null,
                             sheetMode = InspectorSheetMode.NONE,

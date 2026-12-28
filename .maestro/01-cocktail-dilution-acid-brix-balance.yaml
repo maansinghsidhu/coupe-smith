@@ -28,5 +28,8 @@ appId: com.northfield.coupesmith
     id: "btn_fill_sample_import"
 - tapOn:
     id: "btn_commit_import"
+- extendedWaitUntil:
+    visible: "Lab Paper Plane"
+    timeout: 10000
 - assertVisible: "Lab Paper Plane"
 - takeScreenshot: "01-cocktail-dilution-acid-brix-balance"
