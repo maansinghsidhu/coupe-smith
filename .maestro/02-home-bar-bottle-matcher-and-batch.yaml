@@ -1,0 +1,30 @@
+appId: com.northfield.coupesmith
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "tab_BAR_MATRIX"
+- tapOn:
+    id: "tab_BAR_MATRIX"
+- assertVisible:
+    id: "list_bar_matrix"
+- tapOn:
+    id: "chip_filter_zero_proof"
+- assertVisible:
+    id: "card_make_now_spec_verjus_garden"
+- takeScreenshot: "02-bar-matcher-zero-proof"
+- tapOn:
+    id: "chip_filter_all"
+- tapOn:
+    id: "tab_BATCH_PREP"
+- assertVisible:
+    id: "list_batch_prep"
+- tapOn:
+    id: "btn_batch_inc"
+- tapOn:
+    id: "btn_fit_750ml"
+- assertVisible:
+    id: "txt_freezer_status"
+- tapOn:
+    id: "btn_save_batch"
+- takeScreenshot: "02-home-bar-bottle-matcher-and-batch"

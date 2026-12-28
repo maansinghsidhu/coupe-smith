@@ -144,13 +144,14 @@ object SpecTransferEngine {
 
     fun parseSharedInput(raw: String): SpecParseResult {
         val trimmed = raw.trim()
-        val jsonSpec = if (trimmed.startsWith("{")) decodeJsonSpec(trimmed) else null
         return when {
             trimmed.isEmpty() -> SpecParseResult.Error("Shared spec text is empty.")
             trimmed.toByteArray(Charsets.UTF_8).size > MAX_IMPORT_BYTES ->
                 SpecParseResult.Error("Shared payload exceeds 64 KB safety limit.")
-            jsonSpec != null -> SpecParseResult.Success(jsonSpec)
-            else -> parsePlainTextRecipe(trimmed)
+            else -> {
+                val jsonSpec = if (trimmed.startsWith("{")) decodeJsonSpec(trimmed) else null
+                if (jsonSpec != null) SpecParseResult.Success(jsonSpec) else parsePlainTextRecipe(trimmed)
+            }
         }
     }
 
@@ -166,14 +167,22 @@ object SpecTransferEngine {
             val safeIngredients = decoded.ingredients.take(MAX_INGREDIENTS).map { ing ->
                 ing.copy(
                     id = ing.id.ifBlank { UUID.randomUUID().toString() },
+                    name = ing.name.take(80).ifBlank { "Ingredient" },
                     volumeMl = ing.volumeMl.coerceIn(0.5, 500.0),
                     abvPercent = ing.abvPercent.coerceIn(0.0, 100.0),
                     brix = ing.brix.coerceIn(0.0, 90.0),
                     titratableAcidPercent = ing.titratableAcidPercent.coerceIn(0.0, 20.0),
+                    costPer750MlUsd = ing.costPer750MlUsd.coerceIn(0.0, 5000.0),
                 )
             }
             decoded.copy(
                 id = UUID.randomUUID().toString(),
+                name = decoded.name.take(80).ifBlank { "Imported Spec" },
+                styleTag = decoded.styleTag.take(40),
+                glassware = decoded.glassware.take(40),
+                notes = decoded.notes.take(240),
+                iceWetnessFactor = decoded.iceWetnessFactor.coerceIn(0.75, 1.25),
+                explicitWaterMl = decoded.explicitWaterMl.coerceIn(0.0, 500.0),
                 isCustom = true,
                 ingredients = safeIngredients,
             )

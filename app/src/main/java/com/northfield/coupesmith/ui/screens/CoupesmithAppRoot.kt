@@ -110,6 +110,7 @@ fun CoupesmithAppRoot(
             }
             context.startActivity(Intent.createChooser(shareIntent, context.getString(R.string.action_export_pdf)))
         }
+        viewModel.clearExportedPdf()
     }
 
     Scaffold(
@@ -404,7 +405,7 @@ private fun BottomInspectorDock(
                         state.activeThermo.finalAcidPercent,
                     ),
                     style = TabularMetricStyle.copy(fontSize = MaterialTheme.typography.labelMedium.fontSize),
-                    maxLines = 1,
+                    maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                 )
                 if (!state.isProActive) {

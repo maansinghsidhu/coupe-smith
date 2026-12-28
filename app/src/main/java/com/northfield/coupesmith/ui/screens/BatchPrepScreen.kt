@@ -224,7 +224,11 @@ fun BatchPrepScreen(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.SpaceBetween,
                             ) {
-                                Text(text = line.name, style = MaterialTheme.typography.bodyMedium)
+                                Text(
+                                    text = line.name,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    modifier = Modifier.weight(1f),
+                                )
                                 Text(
                                     text = if (preferOz) {
                                         String.format(Locale.US, "%.2f oz", line.batchOz)

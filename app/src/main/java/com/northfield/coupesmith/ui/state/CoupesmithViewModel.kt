@@ -4,6 +4,7 @@ import android.app.Activity
 import android.app.Application
 import android.graphics.Bitmap
 import androidx.lifecycle.AndroidViewModel
+import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.viewModelScope
 import com.northfield.coupesmith.data.CoupesmithRepository
 import com.northfield.coupesmith.data.ai.ShelfScanResult
@@ -103,7 +104,10 @@ data class CoupesmithUiState(
         get() = billing.hasPlayProEntitlement || prefs.proPreviewEnabled
 }
 
-class CoupesmithViewModel(application: Application) : AndroidViewModel(application) {
+class CoupesmithViewModel @JvmOverloads constructor(
+    application: Application,
+    private val savedStateHandle: SavedStateHandle = SavedStateHandle(),
+) : AndroidViewModel(application) {
 
     private val repository = CoupesmithRepository(application)
     private val prefsRepo = UserPreferencesRepository(application)
@@ -111,8 +115,22 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
     private val scannerRepo = ShelfScannerRepository(application)
     private val syncRepo = CloudSyncRepository(application)
 
-    private val _uiState = MutableStateFlow(CoupesmithUiState())
+    private val _uiState = MutableStateFlow(restoreInitialState())
     val uiState: StateFlow<CoupesmithUiState> = _uiState.asStateFlow()
+
+    private fun restoreInitialState(): CoupesmithUiState {
+        val tabName = savedStateHandle.get<String>("active_tab")
+        val sheetName = savedStateHandle.get<String>("sheet_mode")
+        return CoupesmithUiState(
+            activeTab = tabName?.let { runCatching { MatrixTab.valueOf(it) }.getOrNull() } ?: MatrixTab.SPEC_LAB,
+            sheetMode = sheetName?.let { runCatching { InspectorSheetMode.valueOf(it) }.getOrNull() }
+                ?: InspectorSheetMode.NONE,
+            zeroProofOnlyFilter = savedStateHandle.get<Boolean>("zp_filter") ?: false,
+            barSearchQuery = savedStateHandle.get<String>("bar_query") ?: "",
+            batchServings = savedStateHandle.get<Int>("batch_servings") ?: 8,
+            pendingImportText = savedStateHandle.get<String>("pending_import") ?: "",
+        )
+    }
 
     init {
         billingRepo.connectAndRefresh()
@@ -189,15 +207,22 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
     }
 
     fun selectTab(tab: MatrixTab) {
+        savedStateHandle["active_tab"] = tab.name
         _uiState.update { it.copy(activeTab = tab) }
     }
 
     fun openSheet(mode: InspectorSheetMode) {
+        savedStateHandle["sheet_mode"] = mode.name
         _uiState.update { it.copy(sheetMode = mode, importFeedback = null) }
     }
 
     fun closeSheet() {
+        savedStateHandle["sheet_mode"] = InspectorSheetMode.NONE.name
         _uiState.update { it.copy(sheetMode = InspectorSheetMode.NONE, importFeedback = null) }
+    }
+
+    fun clearExportedPdf() {
+        _uiState.update { it.copy(exportedPdfFile = null) }
     }
 
     fun dismissBanner() {
@@ -442,15 +467,18 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
     }
 
     fun setZeroProofOnlyFilter(onlyZeroProof: Boolean) {
+        savedStateHandle["zp_filter"] = onlyZeroProof
         _uiState.update { it.copy(zeroProofOnlyFilter = onlyZeroProof) }
     }
 
     fun setBarSearchQuery(query: String) {
+        savedStateHandle["bar_query"] = query
         _uiState.update { it.copy(barSearchQuery = query) }
     }
 
     fun setBatchServings(servings: Int) {
         val clamped = servings.coerceIn(1, 200)
+        savedStateHandle["batch_servings"] = clamped
         val spec = _uiState.value.activeSpec
         _uiState.update {
             it.copy(
@@ -511,6 +539,8 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
     }
 
     fun handleIncomingSharedText(sharedText: String) {
+        savedStateHandle["pending_import"] = sharedText
+        savedStateHandle["sheet_mode"] = InspectorSheetMode.SHARE_IMPORT.name
         _uiState.update {
             it.copy(
                 pendingImportText = sharedText,
@@ -521,6 +551,7 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
     }
 
     fun updatePendingImportText(text: String) {
+        savedStateHandle["pending_import"] = text
         _uiState.update { it.copy(pendingImportText = text, importFeedback = null) }
     }
 
@@ -530,11 +561,16 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
                 _uiState.update { it.copy(importFeedback = result.reason) }
             }
             is SpecParseResult.Success -> {
+                savedStateHandle["pending_import"] = ""
+                savedStateHandle["sheet_mode"] = InspectorSheetMode.NONE.name
+                savedStateHandle["active_tab"] = MatrixTab.SPEC_LAB.name
                 viewModelScope.launch {
                     repository.saveSpec(result.spec)
                     prefsRepo.setSelectedSpecId(result.spec.id)
                     _uiState.update {
                         it.copy(
+                            activeSpec = result.spec,
+                            activeThermo = CocktailThermodynamicsEngine.analyze(result.spec),
                             pendingImportText = "",
                             importFeedback = null,
                             sheetMode = InspectorSheetMode.NONE,

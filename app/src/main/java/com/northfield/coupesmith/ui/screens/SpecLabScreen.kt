@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.outlined.Add
@@ -33,6 +34,7 @@ import androidx.compose.material3.Slider
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
@@ -101,7 +103,13 @@ fun SpecLabScreen(
         return
     }
 
+    val listState = rememberLazyListState()
+    LaunchedEffect(spec.id) {
+        listState.scrollToItem(0)
+    }
+
     LazyColumn(
+        state = listState,
         modifier = modifier
             .fillMaxSize()
             .testTag("list_spec_lab"),
@@ -224,6 +232,9 @@ fun SpecLabScreen(
                 Text(
                     text = stringResource(R.string.section_ingredients),
                     style = MaterialTheme.typography.titleMedium,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f),
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedButton(
@@ -288,6 +299,11 @@ fun SpecLabScreen(
                                 singleLine = true,
                                 modifier = Modifier.weight(1f),
                             )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        ) {
                             OutlinedTextField(
                                 value = newIngBrix,
                                 onValueChange = { newIngBrix = it },
@@ -304,6 +320,7 @@ fun SpecLabScreen(
                             )
                         }
                         Button(
+                            enabled = newIngName.isNotBlank(),
                             onClick = {
                                 onAddIngredient(
                                     newIngName,

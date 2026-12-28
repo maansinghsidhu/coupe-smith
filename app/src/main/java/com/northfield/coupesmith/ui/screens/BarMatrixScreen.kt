@@ -204,6 +204,7 @@ fun BarMatrixScreen(
                             modifier = Modifier.fillMaxWidth(),
                         )
                         Button(
+                            enabled = newBottleName.isNotBlank(),
                             onClick = {
                                 val abv = newBottleAbv.toDoubleOrNull() ?: 40.0
                                 val cat = if (abv < 0.5) {
@@ -276,6 +277,7 @@ fun BarMatrixScreen(
                     color = MaterialTheme.colorScheme.surfaceContainerLow,
                     modifier = Modifier
                         .fillMaxWidth()
+                        .heightIn(min = 48.dp)
                         .border(1.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(12.dp))
                         .testTag("card_make_now_${match.spec.id}"),
                 ) {

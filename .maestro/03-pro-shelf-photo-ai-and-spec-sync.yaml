@@ -1,0 +1,51 @@
+appId: com.northfield.coupesmith
+---
+- launchApp:
+    clearState: true
+- assertVisible:
+    id: "btn_dock_upgrade"
+- tapOn:
+    id: "btn_dock_upgrade"
+- assertVisible:
+    id: "btn_plan_coupesmith_pro_monthly"
+- assertVisible:
+    id: "btn_plan_coupesmith_pro_yearly"
+- assertVisible:
+    id: "btn_plan_coupesmith_pro_lifetime"
+- scrollUntilVisible:
+    element:
+      id: "switch_pro_preview"
+    direction: DOWN
+- tapOn:
+    id: "switch_pro_preview"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_sheet"
+    direction: DOWN
+- tapOn:
+    id: "btn_close_sheet"
+- tapOn:
+    id: "btn_open_pro_hub"
+- assertVisible:
+    id: "txt_pro_hub_status"
+- tapOn:
+    id: "btn_run_ai_shelf_scan"
+- extendedWaitUntil:
+    visible:
+      id: "card_ai_scan_result"
+    timeout: 10000
+- assertVisible:
+    id: "card_ai_scan_result"
+- scrollUntilVisible:
+    element:
+      id: "btn_cloud_sync_now"
+    direction: DOWN
+- tapOn:
+    id: "btn_cloud_sync_now"
+- takeScreenshot: "03-pro-shelf-photo-ai-and-spec-sync"
+- scrollUntilVisible:
+    element:
+      id: "btn_close_sheet"
+    direction: DOWN
+- tapOn:
+    id: "btn_close_sheet"
