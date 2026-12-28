@@ -1,0 +1,6 @@
+Coupesmith v1.0.0 ilk ticari sürümü:
+- İnteraktif Asit-Brix-Seyreltme Üçlü Denge Grafiği & Coupe dolum göstergesi
+- Ev-Bar Şişe Eşleştiricili çevrimdışı craft & alkolsüz reçete kütüphanesi
+- Parti & buzluk seyreltme ölçekleyici + Süper-Juice asit ayarlayıcı
+- Android Paylaşım Sayfası reçete içe aktarıcısı & Uygulama Kısayolları
+- İsteğe bağlı Pro AI raf fotoğrafı tarayıcı, bulut senkronizasyonu ve PDF menü dışa aktarımı

@@ -1,0 +1,19 @@
+Balance craft cocktails and zero-proof botanical drinks with precision beverage physics — completely offline with zero ads and zero mandatory sign-up.
+
+Coupesmith combines an interactive Acid-Brix-Dilution balance plot with an instant home-bar bottle matcher and batch scaler built for craft bartenders and home mixologists.
+
+CORE LAB FEATURES (100% FREE & OFFLINE)
+• Acid · Brix · Dilution Balance Lab: Real-time pre-dilution ABV, predicted ice melt dilution by technique (Shaken, Stirred, Built, Batched), post-dilution ABV, titratable acid %, and Brix concentration.
+• Interactive Ternary Balance Plot: Visual sweet/tart/boozy equilibrium gauge paired with an animated coupe liquid fill indicator.
+• Zero-Proof & Verjus Parity: Dedicated 0.0% ABV botanical, shrub, and tartaric/citric balance calculations.
+• Home-Bar Bottle Matcher: Track owned spirits, modifiers, citrus, syrups, and NA bottles to see Make Now recipes plus 1-Bottle-Away suggestions.
+• Batch & Freezer-Door Scaler: Scale any spec to 4–200 servings or a 750 mL bottle with exact pre-dilution water volume and -18°C freezer pourability checks.
+• Super-Juice Acid Adjuster: Calculate exact citric, malic, and tartaric acid weights for lime, lemon, grapefruit, and fortified verjus.
+• Android Share Sheet & Shortcuts: Share cocktail text or JSON directly into Coupesmith, or export clean recipe cards and CSV ledgers.
+
+COUPESMITH PRO (OPTIONAL UPGRADE)
+• AI Backbar Shelf Scanner: Snap or pick a shelf photo to detect bottles and generate balanced alcoholic and zero-proof specs via Gemini.
+• Multi-Device Cloud Sync: Optional Google Sign-In to sync your bar inventory and custom spec book across devices.
+• Branded PDF Menu Booklets: Export print-ready prep specs with batch yields and pour costs.
+
+Privacy first: No ads, no trackers, no sensitive runtime permissions.

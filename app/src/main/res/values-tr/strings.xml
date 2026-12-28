@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">EDİTÖRYEL MİKOLOJİ LABORATUVARI</string>
+    <string name="subtitle_pro_edition">PRO BAR VE TERMODİNAMİK LABORATUVARI</string>
+
+    <string name="tab_spec_lab">Reçete Labı</string>
+    <string name="tab_bar_matrix">Bar Matrisi</string>
+    <string name="tab_batch_prep">Parti Hazırlığı</string>
+
+    <string name="shortcut_acid_brix_short">Asit-Brix Labı</string>
+    <string name="shortcut_acid_brix_long">Asit-Brix &amp; Seyreltme Laboratuvarını Aç</string>
+    <string name="shortcut_bar_matcher_short">Bar Eşleştirici</string>
+    <string name="shortcut_bar_matcher_long">Ev-Bar Şişe Eşleştiricisini Aç</string>
+    <string name="shortcut_batch_scaler_short">Parti Ölçer</string>
+    <string name="shortcut_batch_scaler_long">Parti &amp; Süper-Juice Ölçerini Aç</string>
+
+    <string name="cd_open_spec_book">Reçete Kitabını Aç</string>
+    <string name="cd_open_pro_hub">Yapay Zeka Raf Tarayıcı &amp; Senkronizasyonunu Aç</string>
+    <string name="cd_open_settings">Ayarları Aç</string>
+    <string name="cd_import_spec">Reçete İçe Aktar veya Paylaş</string>
+    <string name="cd_decrease_ml">%1$s hacmini azalt</string>
+    <string name="cd_increase_ml">%1$s hacmini artır</string>
+    <string name="cd_decrease_servings">Parti porsiyonlarını azalt</string>
+    <string name="cd_increase_servings">Parti porsiyonlarını artır</string>
+    <string name="cd_bottle_in_stock">%1$s stokta</string>
+    <string name="cd_bottle_out_of_stock">%1$s stokta yok</string>
+    <string name="cd_ternary_canvas">Üçlü denge grafiği: %1$s, %2$.1f%% ABV, %3$.1f%% seyreltme</string>
+
+    <string name="loading_lab">Bar defteri kalibre ediliyor…</string>
+    <string name="empty_spec_title">Yüklenmiş kokteyl reçetesi yok</string>
+    <string name="action_create_first_spec">İlk Reçeteyi Oluştur</string>
+    <string name="action_switch_spec">Reçete Değiştir</string>
+    <string name="action_matrix_detail">Denetçi</string>
+    <string name="action_inspect_deck">Denetçi Paneli</string>
+    <string name="action_upgrade_pro">Pro\'yu Etkinleştir</string>
+    <string name="action_add">Ekle</string>
+    <string name="action_new">Yeni</string>
+    <string name="action_close">Kapat</string>
+
+    <string name="ternary_plot_title">Asit · Brix · Seyreltme Dengesi</string>
+    <string name="canvas_vertex_acid">ASİT</string>
+    <string name="canvas_vertex_brix">BRİX</string>
+    <string name="canvas_vertex_dilution">SEYRELTME</string>
+    <string name="zone_balanced_crisp">Dengeli &amp; Ferah</string>
+    <string name="zone_tart_sharp">Ekşi / Asit Ağırlıklı</string>
+    <string name="zone_sweet_rich">Tatlı / Zengin Brix</string>
+    <string name="zone_boozy_spirit">Alkol Ağırlıklı Karıştırılmış</string>
+    <string name="zone_zero_proof_crisp">Alkolsüz Botanik Ferah</string>
+    <string name="zone_empty">Boş Bardak</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% ALKOLSÜZ</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% AS</string>
+
+    <string name="metric_dilution">Seyreltme</string>
+    <string name="metric_brix">Final Brix</string>
+    <string name="metric_acid">Titre Edilebilir Asit</string>
+    <string name="metric_serve_vol">Servis Hacmi</string>
+
+    <string name="label_technique">Teknik &amp; Buz Fiziği</string>
+    <string name="tech_shaken">Çalkalanmış</string>
+    <string name="tech_stirred">Karıştırılmış</string>
+    <string name="tech_built">Bardakta Hazırlanan</string>
+    <string name="tech_batched">Parti Halinde</string>
+    <string name="label_ice_wetness">Buz Erime Faktörü</string>
+
+    <string name="section_ingredients">Formül Defteri</string>
+    <string name="field_ingredient_name">Malzeme adı</string>
+    <string name="field_ml">ml</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">Brix</string>
+    <string name="field_ta" formatted="false">Asit %</string>
+    <string name="action_save_ingredient">Malzemeyi Kaydet</string>
+    <string name="action_save_version_pro">v%1$d sürümünü kaydet (Pro)</string>
+    <string name="action_clone_spec">Reçeteyi Klonla</string>
+    <string name="action_new_zero_proof">Yeni Alkolsüz Reçete</string>
+
+    <string name="bar_summary_title">%1$d şişe stokta · %2$d tanesi şimdi yapılabilir</string>
+    <string name="bar_summary_subtitle">Aşağıdan şişeleri seçin veya bar rafınızı tarayın.</string>
+    <string name="action_scan_shelf">Rafı Tara</string>
+    <string name="field_search_bar">Kokteyl veya şişe ara</string>
+    <string name="filter_all_specs">Tüm Reçeteler</string>
+    <string name="filter_zero_proof_only">Yalnızca Alkolsüz</string>
+    <string name="action_add_bottle">Şişe Ekle</string>
+    <string name="field_bottle_name">Şişe adı</string>
+    <string name="action_save_bottle">Bara Kaydet</string>
+    <string name="section_make_now">Şimdi Yapılabilir (%1$d)</string>
+    <string name="empty_make_now_title">Şu anda eşleşen reçete yok</string>
+    <string name="empty_make_now_body">Aşağıdan daha fazla şişe stoklayın veya arama filtrenizi sıfırlayın.</string>
+    <string name="action_reset_filters">Filtreleri Sıfırla</string>
+    <string name="action_load_lab">Lab\'da Yükle</string>
+    <string name="section_one_bottle_away">1 Şişe Eksik</string>
+    <string name="unlock_bottle_title">%1$s ekle (+%2$d içecek)</string>
+    <string name="action_stock_it">Stokla</string>
+    <string name="section_backbar_inventory">Arka Bar Envanteri</string>
+    <string name="label_zero_proof_ingredient">Alkolsüz Botanik / Modifikatör</string>
+
+    <string name="batch_header_title">Parti &amp; Buzluk Ölçekleyici</string>
+    <string name="label_servings">Porsiyon</string>
+    <string name="action_fit_750ml">750 ml\'ye Uyarla</string>
+    <string name="label_include_predilution">Şişe/buzluk partisi için ön seyreltme suyu ekle</string>
+    <string name="label_predilution_water">Ön Seyreltme Suyu</string>
+    <string name="freezer_silky">Buzlukta Güvenli (-18 °C ipeksi döküş)</string>
+    <string name="freezer_slushy">Sınırda Sulu Buz (-18 °C yoğunlaşabilir; 3 °C\'de soğutun)</string>
+    <string name="freezer_fridge_only">Yalnızca Buzdolabı (3 °C — -18 °C\'de tamamen donar)</string>
+    <string name="action_log_batch">Partiyi Kaydet</string>
+    <string name="action_share_card">Kartı Paylaş</string>
+    <string name="action_export_csv">CSV Dışa Aktar</string>
+    <string name="action_export_pdf">PDF Kitapçığı</string>
+    <string name="action_export_pdf_pro">PDF Kitapçığı (Pro)</string>
+
+    <string name="super_juice_title">Süper-Juice &amp; Verjus Asit Ayarlayıcı</string>
+    <string name="citrus_lime">Misket Limonu</string>
+    <string name="citrus_lemon">Limon</string>
+    <string name="citrus_grapefruit">Greyfurt</string>
+    <string name="citrus_verjus">Verjus Dokunuşu</string>
+    <string name="label_peel_grams">Kabuk / Baz Ağırlığı (g)</string>
+    <string name="label_target_ta">Hedef Titre Edilebilir Asit</string>
+
+    <string name="sheet_spec_book_title">Craft &amp; Alkolsüz Reçete Kitabı</string>
+    <string name="field_custom_spec_name">Yeni reçete başlığı</string>
+    <string name="sheet_thermo_title">Termodinamik Matris</string>
+    <string name="thermo_pre_vol">Ön Seyreltme Hacmi</string>
+    <string name="thermo_pre_abv">Ön Seyreltme ABV</string>
+    <string name="thermo_dilution_water">Buz Seyreltme Suyu</string>
+    <string name="thermo_post_abv">Sonrası Seyreltme ABV</string>
+    <string name="thermo_brix_acid">Brix - Asit Oranı</string>
+    <string name="thermo_serve_temp">Hedef Servis Sıcaklığı</string>
+    <string name="thermo_pour_cost">Tahmini Maliyet</string>
+    
+    <string name="rebalance_tart">Ekşi profil: +5 ml 1:1 şurup ekleyin veya karıştırma seyreltmesini biraz artırın.</string>
+    <string name="rebalance_sweet">Zengin profil: +5 ml narenciye/verjus ekleyin veya çalkalama seyreltmesini uzatın.</string>
+    <string name="rebalance_boozy" formatted="false">Alkol ağırlıklı karıştırılmış bölge: -4 °C civarında %24–26 seyreltme hedefleyin.</string>
+    <string name="rebalance_zero_proof">Alkolsüz botanik denge: canlandırıcı tartarik/sitrik asit dokunuşu.</string>
+    <string name="rebalance_balanced">Klasik tatlı-ekşi-seyreltme denge aralığında.</string>
+    <string name="rebalance_empty">Termodinamik dengeyi hesaplamak için malzemeler ekleyin.</string>
+
+    <string name="sheet_share_import_title">Paylaşım Sayfası Reçete İçe Aktarıcısı</string>
+    <string name="sheet_share_import_hint">Temiz bir şekilde içe aktarmak için kokteyl metnini (örn. 45 ml Cin) veya Coupesmith JSON\'ını yapıştırın.</string>
+    <string name="field_paste_spec">Kokteyl metni veya JSON reçete</string>
+    <string name="action_sample_spec">Örnek</string>
+    <string name="action_import_spec">Reçeteyi İçe Aktar</string>
+    <string name="action_share_active_spec">Aktif Reçete Kartını Paylaş</string>
+
+    <string name="sheet_pro_hub_title">Yapay Zeka Raf Tarayıcı &amp; Bulut Senkronizasyonu</string>
+    <string name="pro_status_unlocked">Pro Etkin — Gemini Yapay Zeka, Senkronizasyon &amp; PDF Kilidi Açıldı</string>
+    <string name="pro_status_locked">Pro Özellik — Test etmek için yükseltin veya önizlemeyi etkinleştirin</string>
+    <string name="field_shelf_hint">Raf şişesi ipucu (fotoğrafla isteğe bağlı)</string>
+    <string name="action_pick_photo">Fotoğraf Seç</string>
+    <string name="action_analyze_shelf">Rafı Analiz Et</string>
+    <string name="ai_specs_added">Eklenen Reçeteler: %1$s</string>
+    <string name="section_cloud_sync_title">Çoklu Cihaz Bar Senkronizasyonu</string>
+    <string name="cloud_sync_meta">Kiracı %1$s · Firestore Veritabanı %2$s</string>
+    <string name="action_google_signin">Google ile Oturum Aç</string>
+    <string name="action_sign_out">Oturumu Kapat</string>
+    <string name="action_sync_now">Şimdi Senkronize Et</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Gemini 2.5 Flash şişe rafı tarayıcısının, çoklu cihaz Firestore bar senkronizasyonunun, markalı PDF hazırlık kitapçıklarının ve sınırsız reçete versiyonlamasının kilidini açın.</string>
+    <string name="plan_monthly">Aylık Pro</string>
+    <string name="plan_yearly">Yıllık Pro</string>
+    <string name="plan_lifetime">Ömür Boyu Erişim</string>
+    <string name="plan_best_value" formatted="false">EN İYİ DEĞER · %48 TASARRUF</string>
+    <string name="action_restore_purchases">Satın Alımları Geri Yükle</string>
+    <string name="billing_pending">Google Play\'de onay bekleniyor.</string>
+    <string name="billing_verified">Coupesmith Pro kilidi açıldı.</string>
+    <string name="billing_restored">Aktif Google Play Pro satın alımı geri yüklendi.</string>
+    <string name="billing_nothing_to_restore">Bu hesapta daha önce yapılmış bir Pro satın alımı bulunamadı.</string>
+    <string name="billing_unavailable">Google Play Faturalandırma çevrimdışı kullanılamaz.</string>
+    <string name="billing_canceled">Satın alım iptal edildi.</string>
+    <string name="label_pro_preview_toggle">Çevrimdışı / QA Pro Önizlemesi</string>
+    <string name="desc_pro_preview_toggle">Çevrimdışıyken veya Google Play olmadan test ederken Pro iş akışlarını önizleyin.</string>
+
+    <string name="sheet_settings_title">Laboratuvar Ayarları</string>
+    <string name="setting_oz_units">İmperyal Birimleri Göster (oz)</string>
+    <string name="setting_oz_units_desc">Malzeme ve parti gösterimini ml ile fl oz arasında değiştirin.</string>
+    <string name="setting_dynamic_color">Material You Dinamik Renk</string>
+    <string name="setting_dynamic_color_desc">Editorial Ink paletini duvar kağıdı renkleriyle geçersiz kılın.</string>
+    <string name="privacy_footer_note" formatted="false">%100 çevrimdışı çalışabilen temel hesap makinesi. Reklam yok, takipçi yok. İsteğe bağlı bulut senkronizasyonu, izole edilmiş kiracı depolama alanı kullanır.</string>
+</resources>

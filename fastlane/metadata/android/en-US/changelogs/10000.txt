@@ -1,0 +1,6 @@
+Initial commercial release of Coupesmith v1.0.0:
+- Interactive Acid-Brix-Dilution Ternary Balance Plot & Coupe fill gauge
+- Offline craft & zero-proof spec library with Home-Bar Bottle Matcher
+- Batch & freezer-door dilution scaler + Super-Juice acid adjuster
+- Android Share Sheet spec importer & App Shortcuts
+- Optional Pro AI shelf photo scanner, cloud sync, and PDF menu export

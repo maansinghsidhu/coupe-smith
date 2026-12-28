@@ -1,0 +1,19 @@
+Zanaatkar kokteylleri ve alkolsüz botanik içecekleri hassas içecek fiziği ile dengeleyin — tamamen çevrimdışı, reklamsız ve zorunlu kayıt olmadan.
+
+Coupesmith; interaktif bir asit-brix-seyreltme denge grafiğini, anında ev-bar şişe eşleştiricisi ve parti ölçekleyici ile birleştirerek barmenler ve ev miksoloji tutkunları için tasarlanmıştır.
+
+TEMEL LABORATUVAR ÖZELLİKLERİ (%100 ÜCRETSİZ & ÇEVRİMDIŞI)
+• Asit · Brix · Seyreltme Denge Labı: Gerçek zamanlı ön seyreltme ABV, tekniğe göre tahmini buz erime seyreltmesi (Çalkalanmış, Karıştırılmış, Bardakta, Parti), son seyreltme ABV, titre edilebilir asit % ve Brix konsantrasyonu.
+• İnteraktif Üçlü Denge Grafiği: Animeli coupe sıvı dolum göstergesiyle eşleştirilmiş görsel tatlı/ekşi/alkol denge haritası.
+• Alkolsüz & Verjus Desteği: Klasik kokteyllerin yanı sıra özel %0.0 ABV botanik, şurup ve asit-brix modellemesi.
+• Ev-Bar Şişe Eşleştiricisi: Sahip olduğunuz alkollü içkileri, katkıları, narenciyeleri, şurupları ve alkolsüz şişeleri takip edin; 'Şimdi Yapılabilir' ve '1 Şişe Eksik' önerilerini görün.
+• Parti & Buzluk Ölçekleyici: Herhangi bir reçeteyi 4–200 porsiyona veya 750 ml şişeye tam ön seyreltme suyu ve -18 °C dondurucu akışkanlık kontrolüyle ölçeklendirin.
+• Süper-Juice Asit Ayarlayıcı: Misket limonu, limon, greyfurt ve verjus için tam sitrik, malik ve tartarik asit ağırlıklarını hesaplayın.
+• Android Paylaşım Sayfası & Kısayollar: Kokteyl metnini veya JSON'u doğrudan Coupesmith'e aktarın.
+
+COUPESMITH PRO (İSTEĞE BAĞLI YÜKSELTME)
+• Yapay Zeka Raf Tarayıcı: Gemini ile şişeleri tespit etmek ve dengeli reçeteler oluşturmak için raf fotoğrafı çekin veya seçin.
+• Çoklu Cihaz Bulut Senkronizasyonu: Bar envanterinizi cihazlar arasında senkronize etmek için isteğe bağlı Google ile Oturum Açma.
+• Markalı PDF Menü Kitapçıkları: Parti verimleri ve maliyetleriyle baskıya hazır hazırlık reçeteleri dışa aktarın.
+
+Önce gizlilik: Reklam yok, takipçi yok, hassas çalışma izni yok.

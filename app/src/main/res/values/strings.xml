@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">EDITORIAL MIXOLOGY LAB</string>
+    <string name="subtitle_pro_edition">PRO BAR &amp; THERMODYNAMICS LAB</string>
+
+    <string name="tab_spec_lab">Spec Lab</string>
+    <string name="tab_bar_matrix">Bar Matrix</string>
+    <string name="tab_batch_prep">Batch Prep</string>
+
+    <string name="shortcut_acid_brix_short">Acid-Brix Lab</string>
+    <string name="shortcut_acid_brix_long">Open Acid-Brix &amp; Dilution Lab</string>
+    <string name="shortcut_bar_matcher_short">Bar Matcher</string>
+    <string name="shortcut_bar_matcher_long">Open Home-Bar Bottle Matcher</string>
+    <string name="shortcut_batch_scaler_short">Batch Scaler</string>
+    <string name="shortcut_batch_scaler_long">Open Batch &amp; Super-Juice Scaler</string>
+
+    <string name="cd_open_spec_book">Open Spec Book</string>
+    <string name="cd_open_pro_hub">Open AI Shelf Scanner &amp; Sync</string>
+    <string name="cd_open_settings">Open Settings</string>
+    <string name="cd_import_spec">Import or Share Spec</string>
+    <string name="cd_decrease_ml">Decrease %1$s volume</string>
+    <string name="cd_increase_ml">Increase %1$s volume</string>
+    <string name="cd_decrease_servings">Decrease batch servings</string>
+    <string name="cd_increase_servings">Increase batch servings</string>
+    <string name="cd_bottle_in_stock">%1$s in stock</string>
+    <string name="cd_bottle_out_of_stock">%1$s out of stock</string>
+    <string name="cd_ternary_canvas">Ternary balance plot: %1$s, %2$.1f%% ABV, %3$.1f%% dilution</string>
+
+    <string name="loading_lab">Calibrating bar ledger…</string>
+    <string name="empty_spec_title">No cocktail specs loaded</string>
+    <string name="action_create_first_spec">Create First Spec</string>
+    <string name="action_switch_spec">Switch Spec</string>
+    <string name="action_matrix_detail">Inspector</string>
+    <string name="action_inspect_deck">Inspector Deck</string>
+    <string name="action_upgrade_pro">Unlock Pro</string>
+    <string name="action_add">Add</string>
+    <string name="action_new">New</string>
+    <string name="action_close">Close</string>
+
+    <string name="ternary_plot_title">Acid · Brix · Dilution Balance</string>
+    <string name="canvas_vertex_acid">ACID</string>
+    <string name="canvas_vertex_brix">BRIX</string>
+    <string name="canvas_vertex_dilution">DILUTION</string>
+    <string name="zone_balanced_crisp">Balanced &amp; Crisp</string>
+    <string name="zone_tart_sharp">Tart / Acid-Forward</string>
+    <string name="zone_sweet_rich">Sweet / Rich Brix</string>
+    <string name="zone_boozy_spirit">Spirit-Forward Stirred</string>
+    <string name="zone_zero_proof_crisp">Zero-Proof Botanical Crisp</string>
+    <string name="zone_empty">Empty Glass</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% ZERO-PROOF</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% ZP</string>
+
+    <string name="metric_dilution">Dilution</string>
+    <string name="metric_brix">Final Brix</string>
+    <string name="metric_acid">Titratable Acid</string>
+    <string name="metric_serve_vol">Serve Vol</string>
+
+    <string name="label_technique">Technique &amp; Ice Physics</string>
+    <string name="tech_shaken">Shaken</string>
+    <string name="tech_stirred">Stirred</string>
+    <string name="tech_built">Built</string>
+    <string name="tech_batched">Batched</string>
+    <string name="label_ice_wetness">Ice Melt Factor</string>
+
+    <string name="section_ingredients">Formula Ledger</string>
+    <string name="field_ingredient_name">Ingredient name</string>
+    <string name="field_ml">mL</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">Brix</string>
+    <string name="field_ta" formatted="false">Acid %</string>
+    <string name="action_save_ingredient">Save Ingredient</string>
+    <string name="action_save_version_pro">Save v%1$d (Pro)</string>
+    <string name="action_clone_spec">Clone Spec</string>
+    <string name="action_new_zero_proof">New Zero-Proof Spec</string>
+
+    <string name="bar_summary_title">%1$d bottles stocked · %2$d makeable now</string>
+    <string name="bar_summary_subtitle">Toggle bottles below or scan your backbar shelf.</string>
+    <string name="action_scan_shelf">Scan Shelf</string>
+    <string name="field_search_bar">Search cocktails or bottles</string>
+    <string name="filter_all_specs">All Specs</string>
+    <string name="filter_zero_proof_only">Zero-Proof Only</string>
+    <string name="action_add_bottle">Add Bottle</string>
+    <string name="field_bottle_name">Bottle name</string>
+    <string name="action_save_bottle">Save to Bar</string>
+    <string name="section_make_now">Make Now (%1$d)</string>
+    <string name="empty_make_now_title">No matching specs right now</string>
+    <string name="empty_make_now_body">Stock more bottles below or reset your active search filter.</string>
+    <string name="action_reset_filters">Reset Filters</string>
+    <string name="action_load_lab">Load in Lab</string>
+    <string name="section_one_bottle_away">1 Bottle Away</string>
+    <string name="unlock_bottle_title">Add %1$s (+%2$d drinks)</string>
+    <string name="action_stock_it">Stock It</string>
+    <string name="section_backbar_inventory">Backbar Inventory</string>
+    <string name="label_zero_proof_ingredient">Zero-Proof Botanical / Modifier</string>
+
+    <string name="batch_header_title">Batch &amp; Freezer-Door Scaler</string>
+    <string name="label_servings">Servings</string>
+    <string name="action_fit_750ml">Fit 750 mL</string>
+    <string name="label_include_predilution">Include pre-dilution water for bottled/freezer batch</string>
+    <string name="label_predilution_water">Pre-Dilution Water</string>
+    <string name="freezer_silky">Freezer-Door Safe (-18°C silky pour)</string>
+    <string name="freezer_slushy">Borderline Slush (-18°C may thicken; chill at 3°C)</string>
+    <string name="freezer_fridge_only">Fridge Only (3°C — freezes solid at -18°C)</string>
+    <string name="action_log_batch">Log Batch</string>
+    <string name="action_share_card">Share Card</string>
+    <string name="action_export_csv">Export CSV</string>
+    <string name="action_export_pdf">PDF Booklet</string>
+    <string name="action_export_pdf_pro">PDF Booklet (Pro)</string>
+
+    <string name="super_juice_title">Super-Juice &amp; Verjus Acid Adjuster</string>
+    <string name="citrus_lime">Lime</string>
+    <string name="citrus_lemon">Lemon</string>
+    <string name="citrus_grapefruit">Grapefruit</string>
+    <string name="citrus_verjus">Verjus Lift</string>
+    <string name="label_peel_grams">Peel / Base Weight (g)</string>
+    <string name="label_target_ta">Target Titratable Acid</string>
+
+    <string name="sheet_spec_book_title">Craft &amp; Zero-Proof Spec Book</string>
+    <string name="field_custom_spec_name">New spec title</string>
+    <string name="sheet_thermo_title">Thermodynamic Matrix</string>
+    <string name="thermo_pre_vol">Pre-Dilution Volume</string>
+    <string name="thermo_pre_abv">Pre-Dilution ABV</string>
+    <string name="thermo_dilution_water">Ice Dilution Water</string>
+    <string name="thermo_post_abv">Post-Dilution ABV</string>
+    <string name="thermo_brix_acid">Brix-to-Acid Ratio</string>
+    <string name="thermo_serve_temp">Target Serve Temp</string>
+    <string name="thermo_pour_cost">Estimated Pour Cost</string>
+
+    <string name="rebalance_tart">Tart profile: add +5 mL 1:1 syrup or increase stir dilution slightly.</string>
+    <string name="rebalance_sweet">Rich profile: add +5 mL citrus/verjus or lengthen shake dilution.</string>
+    <string name="rebalance_boozy" formatted="false">Spirit-forward stirred zone: target 24–26% dilution around -4°C.</string>
+    <string name="rebalance_zero_proof">Zero-proof botanical equilibrium: crisp tartaric/citric snap.</string>
+    <string name="rebalance_balanced">Within classic sweet-tart-dilution equilibrium pocket.</string>
+    <string name="rebalance_empty">Add ingredients to compute thermodynamic equilibrium.</string>
+
+    <string name="sheet_share_import_title">Share Sheet Spec Importer</string>
+    <string name="sheet_share_import_hint">Paste cocktail text (e.g. 45 ml Gin) or Coupesmith JSON to import cleanly.</string>
+    <string name="field_paste_spec">Cocktail text or JSON spec</string>
+    <string name="action_sample_spec">Sample</string>
+    <string name="action_import_spec">Import Spec</string>
+    <string name="action_share_active_spec">Share Active Spec Card</string>
+
+    <string name="sheet_pro_hub_title">AI Backbar Scanner &amp; Cloud Sync</string>
+    <string name="pro_status_unlocked">Pro Active — Gemini AI, Sync &amp; PDF Unlocked</string>
+    <string name="pro_status_locked">Pro Feature — Upgrade or enable Preview to test</string>
+    <string name="field_shelf_hint">Shelf bottle cue (optional with photo)</string>
+    <string name="action_pick_photo">Pick Photo</string>
+    <string name="action_analyze_shelf">Analyze Shelf</string>
+    <string name="ai_specs_added">Added Specs: %1$s</string>
+    <string name="section_cloud_sync_title">Multi-Device Bar Sync</string>
+    <string name="cloud_sync_meta">Tenant %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">Google Sign-In</string>
+    <string name="action_sign_out">Sign Out</string>
+    <string name="action_sync_now">Sync Now</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Unlock Gemini 2.5 Flash bottle-shelf scanning, multi-device Firestore bar sync, branded PDF prep booklets, and unlimited spec versioning.</string>
+    <string name="plan_monthly">Monthly Pro</string>
+    <string name="plan_yearly">Annual Pro</string>
+    <string name="plan_lifetime">Lifetime Unlock</string>
+    <string name="plan_best_value" formatted="false">BEST VALUE · SAVE 48%</string>
+    <string name="action_restore_purchases">Restore Purchases</string>
+    <string name="billing_pending">Purchase pending confirmation in Google Play.</string>
+    <string name="billing_verified">Coupesmith Pro unlocked.</string>
+    <string name="billing_restored">Restored active Google Play Pro purchase.</string>
+    <string name="billing_nothing_to_restore">No previous Pro purchase found on this account.</string>
+    <string name="billing_unavailable">Google Play Billing is unavailable offline.</string>
+    <string name="billing_canceled">Purchase canceled.</string>
+    <string name="label_pro_preview_toggle">Offline / QA Pro Preview</string>
+    <string name="desc_pro_preview_toggle">Preview Pro workflows locally when offline or testing without Google Play.</string>
+
+    <string name="sheet_settings_title">Lab Preferences</string>
+    <string name="setting_oz_units">Display Imperial (oz)</string>
+    <string name="setting_oz_units_desc">Switch ingredient &amp; batch readouts between mL and fl oz.</string>
+    <string name="setting_dynamic_color">Material You Dynamic Color</string>
+    <string name="setting_dynamic_color_desc">Override Editorial Ink palette with wallpaper colors.</string>
+    <string name="privacy_footer_note" formatted="false">100% offline-capable core calculator. Zero ads, zero trackers. Optional cloud sync uses isolated tenant storage.</string>
+</resources>

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">에디토리얼 믹솔로지 LAB</string>
+    <string name="subtitle_pro_edition">프로 바 ＆ 열역학 LAB</string>
+
+    <string name="tab_spec_lab">스펙 랩</string>
+    <string name="tab_bar_matrix">바 매트릭스</string>
+    <string name="tab_batch_prep">배치 프렙</string>
+
+    <string name="shortcut_acid_brix_short">산도-당도 랩</string>
+    <string name="shortcut_acid_brix_long">산도-당도 및 희석 랩 열기</string>
+    <string name="shortcut_bar_matcher_short">바 매처</string>
+    <string name="shortcut_bar_matcher_long">홈 바 보틀 매처 열기</string>
+    <string name="shortcut_batch_scaler_short">배치 스케일러</string>
+    <string name="shortcut_batch_scaler_long">배치 및 슈퍼 주스 스케일러 열기</string>
+
+    <string name="cd_open_spec_book">스펙 북 열기</string>
+    <string name="cd_open_pro_hub">AI 선반 스캐너 및 동기화 열기</string>
+    <string name="cd_open_settings">설정 열기</string>
+    <string name="cd_import_spec">스펙 가져오기 또는 공유</string>
+    <string name="cd_decrease_ml">%1$s 용량 줄이기</string>
+    <string name="cd_increase_ml">%1$s 용량 늘리기</string>
+    <string name="cd_decrease_servings">배치 인원 수 줄이기</string>
+    <string name="cd_increase_servings">배치 인원 수 늘리기</string>
+    <string name="cd_bottle_in_stock">%1$s 재고 있음</string>
+    <string name="cd_bottle_out_of_stock">%1$s 품절</string>
+    <string name="cd_ternary_canvas">삼원 균형 플롯: %1$s, ABV %2$.1f%%, 희석률 %3$.1f%%</string>
+
+    <string name="loading_lab">바 원장 보정 중…</string>
+    <string name="empty_spec_title">로드된 칵테일 스펙이 없습니다</string>
+    <string name="action_create_first_spec">첫 번째 스펙 생성</string>
+    <string name="action_switch_spec">스펙 전환</string>
+    <string name="action_matrix_detail">인스펙터</string>
+    <string name="action_inspect_deck">인스펙터 데크</string>
+    <string name="action_upgrade_pro">Pro 잠금 해제</string>
+    <string name="action_add">추가</string>
+    <string name="action_new">신규</string>
+    <string name="action_close">닫기</string>
+
+    <string name="ternary_plot_title">산도 · 당도 · 희석 균형</string>
+    <string name="canvas_vertex_acid">산도</string>
+    <string name="canvas_vertex_brix">당도</string>
+    <string name="canvas_vertex_dilution">희석</string>
+    <string name="zone_balanced_crisp">균형 및 상쾌함</string>
+    <string name="zone_tart_sharp">새콤함 / 산미 중심</string>
+    <string name="zone_sweet_rich">달콤함 / 진한 당도</string>
+    <string name="zone_boozy_spirit">증류주 중심 스어</string>
+    <string name="zone_zero_proof_crisp">논알콜 보태니컬 상쾌함</string>
+    <string name="zone_empty">빈 잔</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% 논알콜</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% ZP</string>
+
+    <string name="metric_dilution">희석률</string>
+    <string name="metric_brix">최종 당도</string>
+    <string name="metric_acid">적정 산도</string>
+    <string name="metric_serve_vol">제공 용량</string>
+
+    <string name="label_technique">기법 및 얼음 물리학</string>
+    <string name="tech_shaken">셰이큰</string>
+    <string name="tech_stirred">스티어드</string>
+    <string name="tech_built">빌트</string>
+    <string name="tech_batched">배치드</string>
+    <string name="label_ice_wetness">얼음 융해 계수</string>
+
+    <string name="section_ingredients">배합 원장</string>
+    <string name="field_ingredient_name">재료명</string>
+    <string name="field_ml">mL</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">당도</string>
+    <string name="field_ta" formatted="false">산도 %</string>
+    <string name="action_save_ingredient">재료 저장</string>
+    <string name="action_save_version_pro">v%1$d 저장 (Pro)</string>
+    <string name="action_clone_spec">스펙 복제</string>
+    <string name="action_new_zero_proof">신규 논알콜 스펙</string>
+
+    <string name="bar_summary_title">보유 보틀 %1$d개 · 즉시 제조 가능 %2$d잔</string>
+    <string name="bar_summary_subtitle">아래에서 보틀을 전환하거나 백바 선반을 스캔하세요.</string>
+    <string name="action_scan_shelf">선반 스캔</string>
+    <string name="field_search_bar">칵테일 또는 보틀 검색</string>
+    <string name="filter_all_specs">모든 스펙</string>
+    <string name="filter_zero_proof_only">논알콜 전용</string>
+    <string name="action_add_bottle">보틀 추가</string>
+    <string name="field_bottle_name">보틀 이름</string>
+    <string name="action_save_bottle">바에 저장</string>
+    <string name="section_make_now">지금 제조 가능 (%1$d)</string>
+    <string name="empty_make_now_title">일치하는 스펙이 없습니다</string>
+    <string name="empty_make_now_body">아래에서 보틀을 더 추가하거나 활성 검색 필터를 재설정하세요.</string>
+    <string name="action_reset_filters">필터 초기화</string>
+    <string name="action_load_lab">랩에서 로드</string>
+    <string name="section_one_bottle_away">1병 부족</string>
+    <string name="unlock_bottle_title">%1$s 추가 (+%2$d잔)</string>
+    <string name="action_stock_it">보유하기</string>
+    <string name="section_backbar_inventory">백바 재고</string>
+    <string name="label_zero_proof_ingredient">논알콜 보태니컬 / 모디파이어</string>
+
+    <string name="batch_header_title">배치 및 냉동실 도어 스케일러</string>
+    <string name="label_servings">인원 수</string>
+    <string name="action_fit_750ml">750 mL 맞춤</string>
+    <string name="label_include_predilution">보틀/냉동실 배치를 위한 사전 희석 물 포함</string>
+    <string name="label_predilution_water">사전 희석 물</string>
+    <string name="freezer_silky">냉동실 보관 가능 (-18°C 실키한 푸어링)</string>
+    <string name="freezer_slushy">약간 슬러시 상태 (-18°C에서 걸쭉해짐; 3°C에서 칠링)</string>
+    <string name="freezer_fridge_only">냉장 보관 전용 (3°C — -18°C에서 단단히 얼음)</string>
+    <string name="action_log_batch">배치 기록</string>
+    <string name="action_share_card">카드 공유</string>
+    <string name="action_export_csv">CSV 내보내기</string>
+    <string name="action_export_pdf">PDF 북릿</string>
+    <string name="action_export_pdf_pro">PDF 북릿 (Pro)</string>
+
+    <string name="super_juice_title">슈퍼 주스 및 베르주 산도 조절기</string>
+    <string name="citrus_lime">라임</string>
+    <string name="citrus_lemon">레몬</string>
+    <string name="citrus_grapefruit">자몽</string>
+    <string name="citrus_verjus">베르주 리프트</string>
+    <string name="label_peel_grams">필 / 베이스 중량 (g)</string>
+    <string name="label_target_ta">목표 적정 산도</string>
+
+    <string name="sheet_spec_book_title">크래프트 및 논알콜 스펙 북</string>
+    <string name="field_custom_spec_name">새 스펙 제목</string>
+    <string name="sheet_thermo_title">열역학 매트릭스</string>
+    <string name="thermo_pre_vol">사전 희석 용량</string>
+    <string name="thermo_pre_abv">사전 희석 ABV</string>
+    <string name="thermo_dilution_water">얼음 희석 물</string>
+    <string name="thermo_post_abv">사후 희석 ABV</string>
+    <string name="thermo_brix_acid">당도-산도 비율</string>
+    <string name="thermo_serve_temp">목표 제공 온도</string>
+    <string name="thermo_pour_cost">예상 원가 비율</string>
+
+    <string name="rebalance_tart">새콤한 프로필: 1:1 시럽 +5 mL 추가 또는 스티어 희석을 약간 늘리세요.</string>
+    <string name="rebalance_sweet">리치한 프로필: 감귤류/베르주 +5 mL 추가 또는 셰이크 희석을 늘리세요.</string>
+    <string name="rebalance_boozy" formatted="false">증류주 중심 스어 존: -4°C 부근에서 24–26% 희석 목표.</string>
+    <string name="rebalance_zero_proof">논알콜 보태니컬 평형: 상쾌한 주석산/구연산 스냅.</string>
+    <string name="rebalance_balanced">클래식한 당도-산도-희석 평형 포켓 내.</string>
+    <string name="rebalance_empty">열역학 평형을 계산하려면 재료를 추가하세요.</string>
+
+    <string name="sheet_share_import_title">공유 시트 스펙 임포터</string>
+    <string name="sheet_share_import_hint">칵테일 텍스트(예: 45 ml 진) 또는 Coupesmith JSON을 붙여넣어 깔끔하게 가져오세요.</string>
+    <string name="field_paste_spec">칵테일 텍스트 또는 JSON 스펙</string>
+    <string name="action_sample_spec">샘플</string>
+    <string name="action_import_spec">스펙 가져오기</string>
+    <string name="action_share_active_spec">활성 스펙 카드 공유</string>
+
+    <string name="sheet_pro_hub_title">AI 백바 선반 스캐너 및 클라우드 동기화</string>
+    <string name="pro_status_unlocked">Pro 활성화됨 — Gemini AI, 동기화 및 PDF 잠금 해제됨</string>
+    <string name="pro_status_locked">Pro 기능 — 업그레이드하거나 프리뷰를 활성화하여 테스트</string>
+    <string name="field_shelf_hint">선반 보틀 힌트 (사진 사용 시 선택 사항)</string>
+    <string name="action_pick_photo">사진 선택</string>
+    <string name="action_analyze_shelf">선반 분석</string>
+    <string name="ai_specs_added">추가된 스펙: %1$s</string>
+    <string name="section_cloud_sync_title">다기기 바 동기화</string>
+    <string name="cloud_sync_meta">테넌트 %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">Google 로그인</string>
+    <string name="action_sign_out">로그아웃</string>
+    <string name="action_sync_now">지금 동기화</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Gemini 2.5 Flash 보틀 선반 스캔, 다기기 Firestore 바 동기화, 브랜드화된 PDF 메뉴 북릿, 무제한 스펙 버저닝을 잠금 해제하세요.</string>
+    <string name="plan_monthly">월간 Pro</string>
+    <string name="plan_yearly">연간 Pro</string>
+    <string name="plan_lifetime">평생 소장 잠금 해제</string>
+    <string name="plan_best_value" formatted="false">베스트 가치 · 48% 할인</string>
+    <string name="action_restore_purchases">구매 복원</string>
+    <string name="billing_pending">Google Play 구매 확인 대기 중입니다.</string>
+    <string name="billing_verified">Coupesmith Pro가 잠금 해제되었습니다.</string>
+    <string name="billing_restored">활성 Google Play Pro 구매를 복원했습니다.</string>
+    <string name="billing_nothing_to_restore">이 계정에서 이전 Pro 구매 내역을 찾을 수 없습니다.</string>
+    <string name="billing_unavailable">오프라인 상태에서는 Google Play 결제를 사용할 수 없습니다.</string>
+    <string name="billing_canceled">구매가 취소되었습니다.</string>
+    <string name="label_pro_preview_toggle">오프라인 / QA Pro 프리뷰</string>
+    <string name="desc_pro_preview_toggle">오프라인 또는 Google Play 없이 테스트할 때 로컬에서 Pro 워크플로우를 미리 봅니다.</string>
+
+    <string name="sheet_settings_title">랩 환경설정</string>
+    <string name="setting_oz_units">임페리얼 단위(oz) 표시</string>
+    <string name="setting_oz_units_desc">재료 및 배치 수치를 mL와 fl oz 사이에서 전환합니다.</string>
+    <string name="setting_dynamic_color">머티리얼 유 다이내믹 컬러</string>
+    <string name="setting_dynamic_color_desc">에디토리얼 잉크 팔레트를 배경화면 색상으로 재정의합니다.</string>
+    <string name="privacy_footer_note" formatted="false">100% 오프라인 지원 코어 계산기. 광고 없음, 트래커 없음. 선택적 클라우드 동기화는 격리된 테넌트 스토리지 사용.</string>
+</resources>

@@ -1,0 +1,19 @@
+Equilibra cócteles artesanales y bebidas botánicas cero-alcohol con física de bebidas de precisión — 100% offline, sin anuncios y sin registro obligatorio.
+
+Coupesmith combina un gráfico interactivo de equilibrio Ácido-Brix-Dilución con un buscador instantáneo de botellas para bar en casa y un escalador de lotes creado para bartenders y mixólogos caseros.
+
+CARACTERÍSTICAS PRINCIPALES (100% GRATIS Y OFFLINE)
+• Lab de Equilibrio Ácido · Brix · Dilución: ABV previo a la dilución en tiempo real, dilución estimada por hielo según técnica (Agitado, Removido, Construido, En Lote), ABV posterior, % de ácido titulable y concentración Brix.
+• Gráfico Ternario Interactivo: Medidor visual de equilibrio dulce/ácido/alcohólico junto con un indicador animado de llenado de líquido en copa.
+• Paridad Cero-Alcohol y Verjus: Cálculos dedicados de equilibrio botánico, shrub y tartárico/cítrico al 0.0% ABV.
+• Buscador de Botellas: Realiza un seguimiento de licores, modificadores, cítricos, jarabes y botellas cero-alcohol para ver recetas preparables y sugerencias a 1 botella de distancia.
+• Escalador de Lotes y Congelador: Escala cualquier receta de 4 a 200 porciones o una botella de 750 mL con volumen exacto de agua de predilución y comprobaciones a -18°C.
+• Ajustador Ácido de Super-Jugo: Calcula pesos exactos de ácido cítrico, málico y tartárico para lima, limón, toronja y verjus fortificado.
+• Compartir y Accesos Directos: Comparte texto o JSON de cócteles directamente en Coupesmith, o exporta tarjetas de recetas y registros CSV.
+
+COUPESMITH PRO (ACTUALIZACIÓN OPCIONAL)
+• Escáner IA de Estantes: Toma o selecciona una foto de estante para detectar botellas y generar recetas alcohólicas y cero-alcohol mediante Gemini.
+• Sincronización Cloud Multi-Dispositivo: Inicio de sesión opcional con Google para sincronizar tu inventario y libro de recetas.
+• Folletos PDF de Menú: Exporta recetas impresas con rendimientos de lotes y costos de vertido.
+
+Privacidad ante todo: Sin anuncios, sin rastreadores, cero permisos sensibles.

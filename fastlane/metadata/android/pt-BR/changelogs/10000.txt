@@ -1,0 +1,6 @@
+Lançamento comercial inicial do Coupesmith v1.0.0:
+- Gráfico Ternário de Equilíbrio Ácido-Brix-Diluição e indicador de enchimento
+- Biblioteca de receitas offline com buscador de garrafas para bar em casa
+- Escalonador de diluição para lotes e freezer + ajustador de super-sucos
+- Importador de receitas por compartilhamento e atalhos do Android
+- Scanner Pro por IA, sincronização na nuvem e exportação em PDF opcionais

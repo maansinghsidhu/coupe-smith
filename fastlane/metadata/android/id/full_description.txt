@@ -1,0 +1,19 @@
+Seimbangkan koktail kerajinan dan minuman botanikal tanpa-alkohol dengan fisika minuman presisi — sepenuhnya offline tanpa iklan dan tanpa pendaftaran wajib.
+
+Coupesmith menggabungkan plot keseimbangan Asam-Brix-Pengenceran interaktif dengan pencocok botol bar rumahan instan dan penskala batch yang dibuat untuk bartender kerajinan dan mixologist rumahan.
+
+FITUR LAB UTAMA (100% GRATIS & OFFLINE)
+• Lab Keseimbangan Asam · Brix · Pengenceran: ABV prapengenceran waktu nyata, perkiraan pengenceran lelehan es berdasarkan teknik (Shaken, Stirred, Built, Batched), ABV pascapengenceran, % asam titrasi, dan konsentrasi Brix.
+• Plot Keseimbangan Ternari Interaktif: Pengukur ekuilibrium manis/tart/boozy visual yang dipasangkan dengan indikator pengisian cair coupe animasi.
+• Paritas Tanpa-Alkohol & Verjus: Perhitungan keseimbangan botanikal, shrub, dan asam tartarat/sitrat 0.0% ABV khusus.
+• Pencocok Botol Bar-Rumahan: Lacak spirit, pengubah, jeruk, sirup, dan botol NA yang dimiliki untuk melihat resep Buat Sekarang ditambah saran 1 Botol Lagi.
+• Penskala Batch & Pintu-Freezer: Skalakan resep apa pun ke 4–200 porsi atau botol 750 mL dengan volume air prapengenceran yang tepat dan pemeriksaan kelayakan tuang freezer -18°C.
+• Penyesuaian Asam Super-Juice: Hitung berat asam sitrat, malat, dan tartarat yang tepat untuk jeruk nipis, lemon, jeruk bali, dan verjus yang diperkuat.
+• Lembar Bagikan & Pintasan Android: Bagikan teks koktail atau JSON langsung ke Coupesmith, atau ekspor kartu resep bersih dan buku besar CSV.
+
+COUPESMITH PRO (PENINGKATAN OPSIONAL)
+• Pemindai Rak Bar Belakang AI: Ambil atau pilih foto rak untuk mendeteksi botol dan menghasilkan resep alkohol dan tanpa-alkohol seimbang melalui Gemini.
+• Sinkronisasi Cloud Multi-Perangkat: Masuk Google opsional untuk menyinkronkan inventaris bar dan buku resep kustom Anda di seluruh perangkat.
+• Buku Resep Menu PDF Bermerek: Ekspor spesifikasi persiapan siap-cetak dengan hasil batch dan biaya tuang.
+
+Prioritas privasi: Tanpa iklan, tanpa pelacak, tanpa izin runtime sensitif.

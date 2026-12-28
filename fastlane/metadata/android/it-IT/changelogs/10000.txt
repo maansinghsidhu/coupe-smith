@@ -1,0 +1,6 @@
+Prima versione commerciale di Coupesmith v1.0.0:
+- Grafico di equilibrio ternario Acido-Brix-Diluizione & indicatore coppa
+- Libreria ricette craft & analcoliche offline con Bar Matcher
+- Bilanciatore lotti & freezer + regolatore acido Super-Juice
+- Importatore ricette da condivisione Android & App Shortcuts
+- Scanner foto scaffale IA Pro opzionale, sync cloud ed export menu PDF

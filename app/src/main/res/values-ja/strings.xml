@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">編集ミソロジーラボ</string>
+    <string name="subtitle_pro_edition">プロバー ＆ 熱力学ラボ</string>
+
+    <string name="tab_spec_lab">スペック</string>
+    <string name="tab_bar_matrix">バー</string>
+    <string name="tab_batch_prep">バッチ</string>
+
+    <string name="shortcut_acid_brix_short">酸度・糖度ラボ</string>
+    <string name="shortcut_acid_brix_long">酸度・糖度 ＆ 希釈ラボを開く</string>
+    <string name="shortcut_bar_matcher_short">バーマッチャー</string>
+    <string name="shortcut_bar_matcher_long">ホームバーボトルマッチャーを開く</string>
+    <string name="shortcut_batch_scaler_short">バッチスケーラー</string>
+    <string name="shortcut_batch_scaler_long">バッチ ＆ スーパーシロップスケーラーを開く</string>
+
+    <string name="cd_open_spec_book">スペックブックを開く</string>
+    <string name="cd_open_pro_hub">AIシェルフスキャナー ＆ 同期を開く</string>
+    <string name="cd_open_settings">設定を開く</string>
+    <string name="cd_import_spec">スペックのインポート／共有</string>
+    <string name="cd_decrease_ml">%1$s の容量を減らす</string>
+    <string name="cd_increase_ml">%1$s の容量を増やす</string>
+    <string name="cd_decrease_servings">バッチサービング数を減らす</string>
+    <string name="cd_increase_servings">バッチサービング数を増やす</string>
+    <string name="cd_bottle_in_stock">%1$s 在庫あり</string>
+    <string name="cd_bottle_out_of_stock">%1$s 在庫切れ</string>
+    <string name="cd_ternary_canvas">三元バランスプロット: %1$s、ABV %2$.1f%%、希釈率 %3$.1f%%</string>
+
+    <string name="loading_lab">バー台帳を校正中…</string>
+    <string name="empty_spec_title">カクテルスペックが読み込まれていません</string>
+    <string name="action_create_first_spec">最初のスペックを作成</string>
+    <string name="action_switch_spec">スペックを切替</string>
+    <string name="action_matrix_detail">インスペクター</string>
+    <string name="action_inspect_deck">インスペクターデッキ</string>
+    <string name="action_upgrade_pro">Proにアップグレード</string>
+    <string name="action_add">追加</string>
+    <string name="action_new">新規</string>
+    <string name="action_close">閉じる</string>
+
+    <string name="ternary_plot_title">酸度 · 糖度 · 希釈バランス</string>
+    <string name="canvas_vertex_acid">酸度</string>
+    <string name="canvas_vertex_brix">糖度</string>
+    <string name="canvas_vertex_dilution">希釈</string>
+    <string name="zone_balanced_crisp">バランス ＆ クリスプ</string>
+    <string name="zone_tart_sharp">タルト ／ 酸味重視</string>
+    <string name="zone_sweet_rich">スイート ／ リッチ糖度</string>
+    <string name="zone_boozy_spirit">スピリッツ重視ステア</string>
+    <string name="zone_zero_proof_crisp">ノンアルコール ボタニカル</string>
+    <string name="zone_empty">空のグラス</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% ノンアルコール</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% ZP</string>
+
+    <string name="metric_dilution">希釈率</string>
+    <string name="metric_brix">最終糖度</string>
+    <string name="metric_acid">滴定酸度</string>
+    <string name="metric_serve_vol">提供容量</string>
+
+    <string name="label_technique">技法 ＆ 氷の物理特性</string>
+    <string name="tech_shaken">シェイク</string>
+    <string name="tech_stirred">ステア</string>
+    <string name="tech_built">ビルド</string>
+    <string name="tech_batched">バッチ</string>
+    <string name="label_ice_wetness">氷の融解係数</string>
+
+    <string name="section_ingredients">配合台帳</string>
+    <string name="field_ingredient_name">材料名</string>
+    <string name="field_ml">mL</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">糖度</string>
+    <string name="field_ta" formatted="false">酸度 %</string>
+    <string name="action_save_ingredient">材料を保存</string>
+    <string name="action_save_version_pro">v%1$d を保存 (Pro)</string>
+    <string name="action_clone_spec">スペックを複製</string>
+    <string name="action_new_zero_proof">ノンアルコール・スペックを新規作成</string>
+
+    <string name="bar_summary_title">保有ボトル %1$d本 · 作成可能 %2$d杯</string>
+    <string name="bar_summary_subtitle">下のボトルを切り替えるか、バックバー棚をスキャンしてください。</string>
+    <string name="action_scan_shelf">棚をスキャン</string>
+    <string name="field_search_bar">カクテルまたはボトルを検索</string>
+    <string name="filter_all_specs">すべてのスペック</string>
+    <string name="filter_zero_proof_only">ノンアルコールのみ</string>
+    <string name="action_add_bottle">ボトルを追加</string>
+    <string name="field_bottle_name">ボトル名</string>
+    <string name="action_save_bottle">バーに保存</string>
+    <string name="section_make_now">今すぐ作れる (%1$d)</string>
+    <string name="empty_make_now_title">一致するスペックがありません</string>
+    <string name="empty_make_now_body">下のボトルを追加するか、検索フィルターをリセットしてください。</string>
+    <string name="action_reset_filters">フィルターをリセット</string>
+    <string name="action_load_lab">ラボで読み込む</string>
+    <string name="section_one_bottle_away">あと1本で作れる</string>
+    <string name="unlock_bottle_title">%1$s を追加 (+%2$d 杯)</string>
+    <string name="action_stock_it">在庫に追加</string>
+    <string name="section_backbar_inventory">バックバー在庫</string>
+    <string name="label_zero_proof_ingredient">ノンアルコール ボタニカル ／ モディファイア</string>
+
+    <string name="batch_header_title">バッチ ＆ 冷凍庫ドア スケーラー</string>
+    <string name="label_servings">サービング数</string>
+    <string name="action_fit_750ml">750 mLに合わせる</string>
+    <string name="label_include_predilution">ボトル／冷凍庫バッチ用の事前希釈水を含める</string>
+    <string name="label_predilution_water">事前希釈水</string>
+    <string name="freezer_silky">冷凍庫保管可能 (-18°Cでシルキーな注ぎ心地)</string>
+    <string name="freezer_slushy">わずかにシャーベット状 (-18°Cでとろみ; 3°Cで冷却)</string>
+    <string name="freezer_fridge_only">冷蔵庫のみ (3°C — -18°Cでは凍結します)</string>
+    <string name="action_log_batch">バッチを記録</string>
+    <string name="action_share_card">カードを共有</string>
+    <string name="action_export_csv">CSVエクスポート</string>
+    <string name="action_export_pdf">PDFブックレット</string>
+    <string name="action_export_pdf_pro">PDFブックレット (Pro)</string>
+
+    <string name="super_juice_title">スーパーシロップ ＆ ヴェルジュ酸度調整</string>
+    <string name="citrus_lime">ライム</string>
+    <string name="citrus_lemon">レモン</string>
+    <string name="citrus_grapefruit">グレープフルーツ</string>
+    <string name="citrus_verjus">ヴェルジュ リフト</string>
+    <string name="label_peel_grams">ピール ／ ベース重量 (g)</string>
+    <string name="label_target_ta">目標滴定酸度</string>
+
+    <string name="sheet_spec_book_title">クラフト ＆ ノンアルコール スペックブック</string>
+    <string name="field_custom_spec_name">新しいスペック名</string>
+    <string name="sheet_thermo_title">熱力学マトリックス</string>
+    <string name="thermo_pre_vol">事前希釈容量</string>
+    <string name="thermo_pre_abv">事前希釈ABV</string>
+    <string name="thermo_dilution_water">氷の希釈水</string>
+    <string name="thermo_post_abv">事後希釈ABV</string>
+    <string name="thermo_brix_acid">糖度酸度比</string>
+    <string name="thermo_serve_temp">目標提供温度</string>
+    <string name="thermo_pour_cost">推定ポーストコスト</string>
+
+    <string name="rebalance_tart">タルト風味: 1:1シロップ +5 mL を追加するか、ステアの希釈を少し増やします。</string>
+    <string name="rebalance_sweet">リッチ風味: 柑橘／ヴェルジュ +5 mL を追加するか、シェイクの希釈を長くします。</string>
+    <string name="rebalance_boozy" formatted="false">スピリッツ重視ステアゾーン: -4°C前後で24–26%の希釈を目標にします。</string>
+    <string name="rebalance_zero_proof">ノンアルコール ボタニカル平衡: クリスプな酒石酸／クエン酸のキレ。</string>
+    <string name="rebalance_balanced">古典的な甘み・酸味・希釈の平衡ポケット内。</string>
+    <string name="rebalance_empty">熱力学平衡を計算するには材料を追加してください。</string>
+
+    <string name="sheet_share_import_title">シェアシート スペックインポーター</string>
+    <string name="sheet_share_import_hint">カクテルのテキスト (例: 45 ml ジン) または Coupesmith JSON を貼り付けてインポートします。</string>
+    <string name="field_paste_spec">カクテルテキストまたはJSONスペック</string>
+    <string name="action_sample_spec">サンプル</string>
+    <string name="action_import_spec">スペックをインポート</string>
+    <string name="action_share_active_spec">アクティブスペックカードを共有</string>
+
+    <string name="sheet_pro_hub_title">AIバックバースキャナー ＆ クラウド同期</string>
+    <string name="pro_status_unlocked">Pro有効 — Gemini AI、同期 ＆ PDFが解放されています</string>
+    <string name="pro_status_locked">Pro機能 — アップグレードまたはプレビューを有効にしてテスト</string>
+    <string name="field_shelf_hint">棚ボトルのヒント (写真がある場合は任意)</string>
+    <string name="action_pick_photo">写真を選択</string>
+    <string name="action_analyze_shelf">棚を分析</string>
+    <string name="ai_specs_added">追加されたスペック: %1$s</string>
+    <string name="section_cloud_sync_title">マルチデバイス バー同期</string>
+    <string name="cloud_sync_meta">テナント %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">Google サインイン</string>
+    <string name="action_sign_out">サインアウト</string>
+    <string name="action_sync_now">今すぐ同期</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Gemini 2.5 Flash ボトル棚スキャン、マルチデバイス Firestore バー同期、ブランド化された PDF メニューブックレット、無制限のスペックバージョニングを解放します。</string>
+    <string name="plan_monthly">月額 Pro</string>
+    <string name="plan_yearly">年間 Pro</string>
+    <string name="plan_lifetime">ライフタイム解放</string>
+    <string name="plan_best_value" formatted="false">ベストバリュー · 48%OFF</string>
+    <string name="action_restore_purchases">購入を復元</string>
+    <string name="billing_pending">Google Play での購入確認待ちです。</string>
+    <string name="billing_verified">Coupesmith Pro が解放されました。</string>
+    <string name="billing_restored">アクティブな Google Play Pro の購入を復元しました。</string>
+    <string name="billing_nothing_to_restore">このアカウントに以前の Pro 購入は見つかりませんでした。</string>
+    <string name="billing_unavailable">オフライン時は Google Play 課金を利用できません。</string>
+    <string name="billing_canceled">購入がキャンセルされました。</string>
+    <string name="label_pro_preview_toggle">オフライン ／ QA Proプレビュー</string>
+    <string name="desc_pro_preview_toggle">オフライン時や Google Play なしでのテスト時にローカルで Pro ワークフローをプレビューします。</string>
+
+    <string name="sheet_settings_title">ラボ環境設定</string>
+    <string name="setting_oz_units">ヤード・ポンド法 (oz) を表示</string>
+    <string name="setting_oz_units_desc">材料とバッチの読み取り値を mL と fl oz の間で切り替えます。</string>
+    <string name="setting_dynamic_color">マテリアルユー ダイナミックカラー</string>
+    <string name="setting_dynamic_color_desc">エディトリアルインクパレットを壁紙の色で上書きします。</string>
+    <string name="privacy_footer_note" formatted="false">100%オフライン対応のコアカリキュレーター。広告なし、トラッカーなし。オプションのクラウド同期には独立したテナントストレージを使用します。</string>
+</resources>

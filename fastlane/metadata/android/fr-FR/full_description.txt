@@ -1,0 +1,19 @@
+Équilibrez des cocktails artisanaux et des boissons botaniques sans alcool avec une physique des boissons de précision — 100% hors-ligne, sans publicité et sans inscription obligatoire.
+
+Coupesmith associe un graphique d'équilibre interactif Acide-Brix-Dilution à un sélecteur instantané de bouteilles de bar à la maison et à un masseur de lots conçu pour les barmen et mixologues amateurs.
+
+FONCTIONNALITÉS CLÉS (100% GRATUIT ET HORS-LIGNE)
+• Lab d'Équilibre Acide · Brix · Dilution : ABV pré-dilution en temps réel, dilution estimée par la glace selon la technique (Secoué, Remué, Construit, En lot), ABV post-dilution, % d'acide titrable et concentration Brix.
+• Graphique Ternaire Interactif : Jauge visuelle d'équilibre doux/acidulé/alcoolisé accompagnée d'un indicateur animé de remplissage de la coupe.
+• Parité Sans Alcool & Verjus : Calculs dédiés d'équilibre botanique, shrub et tartrique/citrique à 0,0% ABV.
+• Sélecteur de Bouteilles : Suivez les spiritueux, modificateurs, agrumes, sirops et bouteilles sans alcool pour afficher les recettes réalisables et suggestions à 1 bouteille près.
+• Masseur de Lots & Congélateur : Ajustez toute recette de 4 à 200 portions ou une bouteille de 750 mL avec le volume exact d'eau de prédilution et des contrôles à -18°C.
+• Ajusteur Acide Super-Jus : Calculez les poids exacts d'acide citrique, malique et tartrique pour le citron vert, jaune, pamplemousse et verjus.
+• Partage et Raccourcis : Partagez du texte ou JSON de cocktail directement dans Coupesmith, ou exportez des fiches de recettes et rapports CSV.
+
+COUPESMITH PRO (MISE À NIVEAU OPTIONNELLE)
+• Scanner d'Étagères par IA : Prenez ou sélectionnez une photo d'étagère pour détecter des bouteilles et générer des recettes alcoolisées et sans alcool via Gemini.
+• Synchronisation Cloud Multi-Appareil : Connexion Google optionnelle pour synchroniser votre inventaire et votre livre de recettes.
+• Livrets PDF de Menu : Exportez des fiches prêtes à imprimer avec rendements de lots et coûts de versement.
+
+La confidentialité avant tout : Sans publicité, sans traqueur, zéro permission sensible.

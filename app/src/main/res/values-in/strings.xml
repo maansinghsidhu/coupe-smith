@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Coupesmith</string>
+    <string name="subtitle_lab_edition">LABORATORIUM MIXOLOGI EDITORIAL</string>
+    <string name="subtitle_pro_edition">LABORATORIUM BAR PRO &amp; TERMODINAMIKA</string>
+
+    <string name="tab_spec_lab">Lab Resep</string>
+    <string name="tab_bar_matrix">Matriks Bar</string>
+    <string name="tab_batch_prep">Persiapan Batch</string>
+
+    <string name="shortcut_acid_brix_short">Lab Asam-Brix</string>
+    <string name="shortcut_acid_brix_long">Buka Lab Asam-Brix &amp; Pengenceran</string>
+    <string name="shortcut_bar_matcher_short">Pencocok Bar</string>
+    <string name="shortcut_bar_matcher_long">Buka Pencocok Botol Bar-Rumahan</string>
+    <string name="shortcut_batch_scaler_short">Penskala Batch</string>
+    <string name="shortcut_batch_scaler_long">Buka Penskala Batch &amp; Super-Juice</string>
+
+    <string name="cd_open_spec_book">Buka Buku Resep</string>
+    <string name="cd_open_pro_hub">Buka Pemindai Rak AI &amp; Sinkronisasi</string>
+    <string name="cd_open_settings">Buka Pengaturan</string>
+    <string name="cd_import_spec">Impor atau Bagikan Resep</string>
+    <string name="cd_decrease_ml">Kurangi volume %1$s</string>
+    <string name="cd_increase_ml">Tambah volume %1$s</string>
+    <string name="cd_decrease_servings">Kurangi porsi batch</string>
+    <string name="cd_increase_servings">Tambah porsi batch</string>
+    <string name="cd_bottle_in_stock">%1$s dalam stok</string>
+    <string name="cd_bottle_out_of_stock">%1$s stok habis</string>
+    <string name="cd_ternary_canvas">Plot keseimbangan ternari: %1$s, %2$.1f%% ABV, pengenceran %3$.1f%%</string>
+
+    <string name="loading_lab">Mengkalibrasi buku besar bar…</string>
+    <string name="empty_spec_title">Tidak ada resep koktail dimuat</string>
+    <string name="action_create_first_spec">Buat Resep Pertama</string>
+    <string name="action_switch_spec">Ganti Resep</string>
+    <string name="action_matrix_detail">Inspektur</string>
+    <string name="action_inspect_deck">Dek Inspektur</string>
+    <string name="action_upgrade_pro">Buka Pro</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_new">Baru</string>
+    <string name="action_close">Tutup</string>
+
+    <string name="ternary_plot_title">Keseimbangan Asam · Brix · Pengenceran</string>
+    <string name="canvas_vertex_acid">ASAM</string>
+    <string name="canvas_vertex_brix">BRIX</string>
+    <string name="canvas_vertex_dilution">PENGENCERAN</string>
+    <string name="zone_balanced_crisp">Seimbang &amp; Segar</string>
+    <string name="zone_tart_sharp">Tart / Dominan Asam</string>
+    <string name="zone_sweet_rich">Manis / Brix Kaya</string>
+    <string name="zone_boozy_spirit">Dominan Spirit Diaduk</string>
+    <string name="zone_zero_proof_crisp">Botanikal Tanpa-Alkohol Segar</string>
+    <string name="zone_empty">Gelas Kosong</string>
+    <string name="badge_zero_proof_abv" formatted="false">0.0% TANPA-ALKOHOL</string>
+    <string name="badge_zero_proof_short" formatted="false">0.0% TP</string>
+
+    <string name="metric_dilution">Pengenceran</string>
+    <string name="metric_brix">Brix Akhir</string>
+    <string name="metric_acid">Asam Titrasi</string>
+    <string name="metric_serve_vol">Vol Sajian</string>
+
+    <string name="label_technique">Teknik &amp; Fisika Es</string>
+    <string name="tech_shaken">Dikonjok (Shaken)</string>
+    <string name="tech_stirred">Diaduk (Stirred)</string>
+    <string name="tech_built">Dibangun (Built)</string>
+    <string name="tech_batched">Dibatch</string>
+    <string name="label_ice_wetness">Faktor Cair Es</string>
+
+    <string name="section_ingredients">Buku Besar Formula</string>
+    <string name="field_ingredient_name">Nama bahan</string>
+    <string name="field_ml">mL</string>
+    <string name="field_abv" formatted="false">ABV %</string>
+    <string name="field_brix">Brix</string>
+    <string name="field_ta" formatted="false">Asam %</string>
+    <string name="action_save_ingredient">Simpan Bahan</string>
+    <string name="action_save_version_pro">Simpan v%1$d (Pro)</string>
+    <string name="action_clone_spec">Klon Resep</string>
+    <string name="action_new_zero_proof">Resep Tanpa-Alkohol Baru</string>
+
+    <string name="bar_summary_title">%1$d botol di stok · %2$d dapat dibuat sekarang</string>
+    <string name="bar_summary_subtitle">Alihkan botol di bawah atau pindai rak bar belakang Anda.</string>
+    <string name="action_scan_shelf">Pindai Rak</string>
+    <string name="field_search_bar">Cari koktail atau botol</string>
+    <string name="filter_all_specs">Semua Resep</string>
+    <string name="filter_zero_proof_only">Hanya Tanpa-Alkohol</string>
+    <string name="action_add_bottle">Tambah Botol</string>
+    <string name="field_bottle_name">Nama botol</string>
+    <string name="action_save_bottle">Simpan ke Bar</string>
+    <string name="section_make_now">Buat Sekarang (%1$d)</string>
+    <string name="empty_make_now_title">Tidak ada resep yang cocok saat ini</string>
+    <string name="empty_make_now_body">Stok lebih banyak botol di bawah atau reset filter pencarian aktif Anda.</string>
+    <string name="action_reset_filters">Reset Filter</string>
+    <string name="action_load_lab">Muat di Lab</string>
+    <string name="section_one_bottle_away">1 Botol Lagi</string>
+    <string name="unlock_bottle_title">Tambah %1$s (+%2$d minuman)</string>
+    <string name="action_stock_it">Stok Ini</string>
+    <string name="section_backbar_inventory">Inventaris Bar Belakang</string>
+    <string name="label_zero_proof_ingredient">Botanikal Tanpa-Alkohol / Pengubah</string>
+
+    <string name="batch_header_title">Penskala Batch &amp; Pintu-Freezer</string>
+    <string name="label_servings">Porsi</string>
+    <string name="action_fit_750ml">Muat 750 mL</string>
+    <string name="label_include_predilution">Sertakan air prapengenceran untuk batch botol/freezer</string>
+    <string name="label_predilution_water">Air Prapengenceran</string>
+    <string name="freezer_silky">Aman Pintu-Freezer (-18°C tuangan lembut)</string>
+    <string name="freezer_slushy">Batas Slush (-18°C bisa mengental; dinginkan pada 3°C)</string>
+    <string name="freezer_fridge_only">Khusus Kulkas (3°C — membeku padat pada -18°C)</string>
+    <string name="action_log_batch">Catat Batch</string>
+    <string name="action_share_card">Bagikan Kartu</string>
+    <string name="action_export_csv">Ekspor CSV</string>
+    <string name="action_export_pdf">Buku Resep PDF</string>
+    <string name="action_export_pdf_pro">Buku Resep PDF (Pro)</string>
+
+    <string name="super_juice_title">Penyesuaian Asam Super-Juice &amp; Verjus</string>
+    <string name="citrus_lime">Jeruk Nipis</string>
+    <string name="citrus_lemon">Lemon</string>
+    <string name="citrus_grapefruit">Jeruk Bali</string>
+    <string name="citrus_verjus">Angkatan Verjus</string>
+    <string name="label_peel_grams">Kulit / Berat Dasar (g)</string>
+    <string name="label_target_ta">Target Asam Titrasi</string>
+
+    <string name="sheet_spec_book_title">Buku Resep Kerajinan &amp; Tanpa-Alkohol</string>
+    <string name="field_custom_spec_name">Judul resep baru</string>
+    <string name="sheet_thermo_title">Matriks Termodinamika</string>
+    <string name="thermo_pre_vol">Volume Prapengenceran</string>
+    <string name="thermo_pre_abv">ABV Prapengenceran</string>
+    <string name="thermo_dilution_water">Air Pengenceran Es</string>
+    <string name="thermo_post_abv">ABV Pascapergenceran</string>
+    <string name="thermo_brix_acid">Rasio Brix-ke-Asam</string>
+    <string name="thermo_serve_temp">Suhu Sajian Target</string>
+    <string name="thermo_pour_cost">Perkiraan Biaya Tuang</string>
+
+    <string name="rebalance_tart">Profil tart: tambahkan +5 mL sirup 1:1 atau tingkatkan sedikit pengenceran adukan.</string>
+    <string name="rebalance_sweet">Profil kaya: tambahkan +5 mL jeruk/verjus atau panjangkan pengenceran kocokan.</string>
+    <string name="rebalance_boozy" formatted="false">Zona aduk dominan spirit: targetkan pengenceran 24–26% sekitar -4°C.</string>
+    <string name="rebalance_zero_proof">Ekuilibrium botanikal tanpa-alkohol: letupan tartarat/sitrat yang segar.</string>
+    <string name="rebalance_balanced">Dalam kantong ekuilibrium manis-tart-pengenceran klasik.</string>
+    <string name="rebalance_empty">Tambahkan bahan untuk menghitung ekuilibrium termodinamika.</string>
+
+    <string name="sheet_share_import_title">Pengimpor Resep Lembar Bagikan</string>
+    <string name="sheet_share_import_hint">Tempel teks koktail (mis. 45 ml Gin) atau JSON Coupesmith untuk mengimpor dengan bersih.</string>
+    <string name="field_paste_spec">Teks koktail atau resep JSON</string>
+    <string name="action_sample_spec">Contoh</string>
+    <string name="action_import_spec">Impor Resep</string>
+    <string name="action_share_active_spec">Bagikan Kartu Resep Aktif</string>
+
+    <string name="sheet_pro_hub_title">Pemindai Rak Bar AI &amp; Sinkronisasi Cloud</string>
+    <string name="pro_status_unlocked">Pro Aktif — Gemini AI, Sinkronisasi &amp; PDF Terbuka</string>
+    <string name="pro_status_locked">Fitur Pro — Tingkatkan atau aktifkan Pratinjau untuk menguji</string>
+    <string name="field_shelf_hint">Isyarat botol rak (opsional dengan foto)</string>
+    <string name="action_pick_photo">Pilih Foto</string>
+    <string name="action_analyze_shelf">Analisis Rak</string>
+    <string name="ai_specs_added">Resep Ditambahkan: %1$s</string>
+    <string name="section_cloud_sync_title">Sinkronisasi Bar Multi-Perangkat</string>
+    <string name="cloud_sync_meta">Penyewa %1$s · Firestore DB %2$s</string>
+    <string name="action_google_signin">Masuk Google</string>
+    <string name="action_sign_out">Keluar</string>
+    <string name="action_sync_now">Sinkronkan Sekarang</string>
+
+    <string name="paywall_title">Coupesmith Pro</string>
+    <string name="paywall_subtitle">Buka pemindaian rak-botol Gemini 2.5 Flash, sinkronisasi bar Firestore multi-perangkat, buku resep menu PDF bermerek, dan versi resep tanpa batas.</string>
+    <string name="plan_monthly">Pro Bulanan</string>
+    <string name="plan_yearly">Pro Tahunan</string>
+    <string name="plan_lifetime">Buka Seumur Hidup</string>
+    <string name="plan_best_value" formatted="false">NILAI TERBAIK · HEMAT 48%</string>
+    <string name="action_restore_purchases">Pulihkan Pembelian</string>
+    <string name="billing_pending">Pembelian tertunda konfirmasi di Google Play.</string>
+    <string name="billing_verified">Coupesmith Pro terbuka.</string>
+    <string name="billing_restored">Pembelian Pro Google Play aktif dipulihkan.</string>
+    <string name="billing_nothing_to_restore">Tidak ada pembelian Pro sebelumnya yang ditemukan di akun ini.</string>
+    <string name="billing_unavailable">Penagihan Google Play tidak tersedia secara offline.</string>
+    <string name="billing_canceled">Pembelian dibatalkan.</string>
+    <string name="label_pro_preview_toggle">Pratinjau Pro Offline / QA</string>
+    <string name="desc_pro_preview_toggle">Pratinjau alur kerja Pro secara lokal saat offline atau menguji tanpa Google Play.</string>
+
+    <string name="sheet_settings_title">Preferensi Lab</string>
+    <string name="setting_oz_units">Tampilkan Imperial (oz)</string>
+    <string name="setting_oz_units_desc">Alihkan pembacaan bahan &amp; batch antara mL dan fl oz.</string>
+    <string name="setting_dynamic_color">Warna Dinamis Material You</string>
+    <string name="setting_dynamic_color_desc">Timpa palet Tinta Editorial dengan warna wallpaper.</string>
+    <string name="privacy_footer_note" formatted="false">Kalkulator inti siap-offline 100%. Tanpa iklan, tanpa pelacak. Sinkronisasi cloud opsional menggunakan penyimpanan penyewa terisolasi.</string>
+</resources>
