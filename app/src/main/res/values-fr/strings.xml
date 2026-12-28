@@ -143,10 +143,10 @@
 
     <string name="sheet_pro_hub_title">Scanner de Bar IA &amp; Synchro Cloud</string>
     <string name="pro_status_unlocked">Pro Actif — IA Gemini, Synchro &amp; PDF Débloqués</string>
-    <string name="pro_status_locked">Fonctionnalité Pro — Mettez à niveau ou activez l'Aperçu pour tester</string>
-    <string name="field_shelf_hint">Indice de bouteille sur l'étagère (optionnel avec photo)</string>
+    <string name="pro_status_locked">Fonctionnalité Pro — Mettez à niveau ou activez l\'Aperçu pour tester</string>
+    <string name="field_shelf_hint">Indice de bouteille sur l\'étagère (optionnel avec photo)</string>
     <string name="action_pick_photo">Choisir une Photo</string>
-    <string name="action_analyze_shelf">Analyser l'Étagère</string>
+    <string name="action_analyze_shelf">Analyser l\'Étagère</string>
     <string name="ai_specs_added">Recettes Ajoutées : %1$s</string>
     <string name="section_cloud_sync_title">Synchronisation de Bar Multi-Appareil</string>
     <string name="cloud_sync_meta">Locataire %1$s · Firestore DB %2$s</string>
@@ -172,8 +172,8 @@
 
     <string name="sheet_settings_title">Préférences de Laboratoire</string>
     <string name="setting_oz_units">Afficher le Système Impérial (oz)</string>
-    <string name="setting_oz_units_desc">Basculer les lectures d'ingrédients et de lots entre mL et fl oz.</string>
+    <string name="setting_oz_units_desc">Basculer les lectures d\'ingrédients et de lots entre mL et fl oz.</string>
     <string name="setting_dynamic_color">Couleur Dynamique Material You</string>
-    <string name="setting_dynamic_color_desc">Remplacer la palette Editorial Ink par les couleurs du fond d'écran.</string>
+    <string name="setting_dynamic_color_desc">Remplacer la palette Editorial Ink par les couleurs du fond d\'écran.</string>
     <string name="privacy_footer_note" formatted="false">Calculateur central 100% hors-ligne. Zéro publicité, zéro traqueur. La synchronisation cloud optionnelle utilise un stockage isolé.</string>
 </resources>
