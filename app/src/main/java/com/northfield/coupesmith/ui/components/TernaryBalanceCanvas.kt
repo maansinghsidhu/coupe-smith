@@ -273,18 +273,18 @@ fun TernaryBalanceCanvas(
 
                 // Vertex labels positioned cleanly with measured text bounds
                 drawText(
-                    textResult = acidMeasure,
+                    textLayoutResult = acidMeasure,
                     topLeft = Offset((vTop.x - acidMeasure.size.width / 2f).coerceAtLeast(2f), 2.dp.toPx()),
                 )
                 drawText(
-                    textResult = brixMeasure,
+                    textLayoutResult = brixMeasure,
                     topLeft = Offset(
                         2.dp.toPx(),
                         (size.height - brixMeasure.size.height - 2.dp.toPx()).coerceAtLeast(0f),
                     ),
                 )
                 drawText(
-                    textResult = dilMeasure,
+                    textLayoutResult = dilMeasure,
                     topLeft = Offset(
                         (vRight.x - dilMeasure.size.width).coerceAtLeast(leftWidth * 0.48f),
                         (size.height - dilMeasure.size.height - 2.dp.toPx()).coerceAtLeast(0f),
