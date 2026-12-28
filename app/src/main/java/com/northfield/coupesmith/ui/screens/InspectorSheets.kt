@@ -159,16 +159,6 @@ fun CoupesmithInspectorSheet(
     }
 }
 
-private fun onPurchasePlanIfNeeded(
-    activity: Activity?,
-    onSetProPreview: (Boolean) -> Unit,
-    isPro: Boolean,
-) {
-    if (!isPro && activity == null) {
-        onSetProPreview(true)
-    }
-}
-
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun SpecBookSheetContent(

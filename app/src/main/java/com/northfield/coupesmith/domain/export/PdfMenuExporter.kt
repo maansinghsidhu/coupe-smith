@@ -21,6 +21,28 @@ object PdfMenuExporter {
     private const val PAGE_HEIGHT = 842
     private const val MARGIN = 40f
 
+    private class BookletPaints {
+        val title = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#181A1C")
+            textSize = 20f
+            typeface = Typeface.create(Typeface.SERIF, Typeface.BOLD)
+        }
+        val sub = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#9E3B33")
+            textSize = 11f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+        }
+        val body = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#2A2A2A")
+            textSize = 10f
+            typeface = Typeface.create(Typeface.MONOSPACE, Typeface.NORMAL)
+        }
+        val rule = Paint().apply {
+            color = Color.parseColor("#CFC6B8")
+            strokeWidth = 1f
+        }
+    }
+
     suspend fun exportMenuBooklet(
         context: Context,
         specs: List<CocktailSpec>,
@@ -31,30 +53,13 @@ object PdfMenuExporter {
 
         val document = PdfDocument()
         try {
-            val titlePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-                color = Color.parseColor("#181A1C")
-                textSize = 20f
-                typeface = Typeface.create(Typeface.SERIF, Typeface.BOLD)
-            }
-            val subPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-                color = Color.parseColor("#9E3B33")
-                textSize = 11f
-                typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
-            }
-            val bodyPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-                color = Color.parseColor("#2A2A2A")
-                textSize = 10f
-                typeface = Typeface.create(Typeface.MONOSPACE, Typeface.NORMAL)
-            }
-            val rulePaint = Paint().apply {
-                color = Color.parseColor("#CFC6B8")
-                strokeWidth = 1f
-            }
-
+            val paints = BookletPaints()
             var pageNumber = 1
-            var page = document.startPage(PdfDocument.PageInfo.Builder(PAGE_WIDTH, PAGE_HEIGHT, pageNumber).create())
+            var page = document.startPage(
+                PdfDocument.PageInfo.Builder(PAGE_WIDTH, PAGE_HEIGHT, pageNumber).create(),
+            )
             var canvas: Canvas = page.canvas
-            var y = drawHeader(canvas, titlePaint, subPaint, rulePaint, batchServings, pageNumber)
+            var y = drawHeader(canvas, paints, batchServings, pageNumber)
 
             specs.take(36).forEach { spec ->
                 val thermo = CocktailThermodynamicsEngine.analyze(spec)
@@ -67,15 +72,10 @@ object PdfMenuExporter {
                         PdfDocument.PageInfo.Builder(PAGE_WIDTH, PAGE_HEIGHT, pageNumber).create(),
                     )
                     canvas = page.canvas
-                    y = drawHeader(canvas, titlePaint, subPaint, rulePaint, batchServings, pageNumber)
+                    y = drawHeader(canvas, paints, batchServings, pageNumber)
                 }
 
-                canvas.drawText(
-                    "${spec.name} [${spec.styleTag}]",
-                    MARGIN,
-                    y,
-                    subPaint,
-                )
+                canvas.drawText("${spec.name} [${spec.styleTag}]", MARGIN, y, paints.sub)
                 y += 14f
                 canvas.drawText(
                     String.format(
@@ -91,7 +91,7 @@ object PdfMenuExporter {
                     ),
                     MARGIN,
                     y,
-                    bodyPaint,
+                    paints.body,
                 )
                 y += 13f
                 batch.lines.forEach { line ->
@@ -99,7 +99,7 @@ object PdfMenuExporter {
                         String.format(Locale.US, "  • %.0f mL %s", line.batchMl, line.name),
                         MARGIN,
                         y,
-                        bodyPaint,
+                        paints.body,
                     )
                     y += 12f
                 }
@@ -108,18 +108,16 @@ object PdfMenuExporter {
                         String.format(Locale.US, "  • %.0f mL Pre-Dilution Water", batch.preDilutionWaterMl),
                         MARGIN,
                         y,
-                        bodyPaint,
+                        paints.body,
                     )
                     y += 12f
                 }
-                canvas.drawLine(MARGIN, y + 4f, PAGE_WIDTH - MARGIN, y + 4f, rulePaint)
+                canvas.drawLine(MARGIN, y + 4f, PAGE_WIDTH - MARGIN, y + 4f, paints.rule)
                 y += 16f
             }
 
             document.finishPage(page)
-            FileOutputStream(outFile).use { stream ->
-                document.writeTo(stream)
-            }
+            FileOutputStream(outFile).use { stream -> document.writeTo(stream) }
         } finally {
             document.close()
         }
@@ -128,20 +126,18 @@ object PdfMenuExporter {
 
     private fun drawHeader(
         canvas: Canvas,
-        titlePaint: Paint,
-        subPaint: Paint,
-        rulePaint: Paint,
+        paints: BookletPaints,
         batchServings: Int,
         pageNumber: Int,
     ): Float {
-        canvas.drawText("COUPESMITH — BAR MENU & PREP BOOKLET", MARGIN, 48f, titlePaint)
+        canvas.drawText("COUPESMITH — BAR MENU & PREP BOOKLET", MARGIN, 48f, paints.title)
         canvas.drawText(
             "Batch Prep Yield: ${batchServings}x Servings | Page $pageNumber",
             MARGIN,
             66f,
-            subPaint,
+            paints.sub,
         )
-        canvas.drawLine(MARGIN, 74f, PAGE_WIDTH - MARGIN, 74f, rulePaint)
+        canvas.drawLine(MARGIN, 74f, PAGE_WIDTH - MARGIN, 74f, paints.rule)
         return 94f
     }
 }

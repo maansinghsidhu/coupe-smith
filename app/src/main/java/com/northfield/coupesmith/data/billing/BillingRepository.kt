@@ -121,9 +121,7 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
             connectAndRefresh()
             return
         }
-        scope.launch {
-            reconcilePurchases(notifyIfEmpty = true)
-        }
+        scope.launch { reconcilePurchases(notifyIfEmpty = true) }
     }
 
     fun clearNotice() {
@@ -131,41 +129,43 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
     }
 
     fun launchPurchase(activity: Activity, plan: ProPlan): Boolean {
-        val details = productDetailsById[plan.productId]
-        if (!billingClient.isReady || details == null) {
+        val flowParams = buildBillingFlowParams(plan)
+        if (flowParams == null) {
             _snapshot.update { it.copy(notice = BillingNotice.STORE_UNAVAILABLE) }
-            connectAndRefresh()
+            if (!billingClient.isReady) connectAndRefresh()
             return false
         }
-        val productParamsBuilder = BillingFlowParams.ProductDetailsParams.newBuilder()
-            .setProductDetails(details)
-        if (plan.isSubscription) {
-            val offerToken = details.subscriptionOfferDetails?.firstOrNull()?.offerToken
-            if (offerToken.isNullOrBlank()) {
-                _snapshot.update { it.copy(notice = BillingNotice.STORE_UNAVAILABLE) }
-                return false
-            }
-            productParamsBuilder.setOfferToken(offerToken)
-        }
-        val flowParams = BillingFlowParams.newBuilder()
-            .setProductDetailsParamsList(listOf(productParamsBuilder.build()))
-            .build()
         val result = billingClient.launchBillingFlow(activity, flowParams)
         return result.responseCode == BillingClient.BillingResponseCode.OK
+    }
+
+    private fun buildBillingFlowParams(plan: ProPlan): BillingFlowParams? {
+        val details = productDetailsById[plan.productId]
+        if (!billingClient.isReady || details == null) return null
+        val offerToken = if (plan.isSubscription) {
+            details.subscriptionOfferDetails?.firstOrNull()?.offerToken
+        } else {
+            null
+        }
+        if (plan.isSubscription && offerToken.isNullOrBlank()) return null
+
+        val builder = BillingFlowParams.ProductDetailsParams.newBuilder().setProductDetails(details)
+        if (!offerToken.isNullOrBlank()) {
+            builder.setOfferToken(offerToken)
+        }
+        return BillingFlowParams.newBuilder()
+            .setProductDetailsParamsList(listOf(builder.build()))
+            .build()
     }
 
     override fun onPurchasesUpdated(result: BillingResult, purchases: List<Purchase>?) {
         when (result.responseCode) {
             BillingClient.BillingResponseCode.OK -> {
-                scope.launch {
-                    handlePurchases(purchases.orEmpty(), notifyVerified = true)
-                }
+                scope.launch { handlePurchases(purchases.orEmpty(), notifyVerified = true) }
             }
-
             BillingClient.BillingResponseCode.USER_CANCELED -> {
                 _snapshot.update { it.copy(notice = BillingNotice.USER_CANCELED) }
             }
-
             else -> {
                 _snapshot.update { it.copy(notice = BillingNotice.STORE_UNAVAILABLE) }
             }
@@ -199,9 +199,7 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
                     ?.pricingPhaseList
                     ?.firstOrNull()
                     ?.formattedPrice
-                if (!price.isNullOrBlank()) {
-                    updatedPrices[details.productId] = price
-                }
+                if (!price.isNullOrBlank()) updatedPrices[details.productId] = price
             }
         }
         if (inAppList.isNotEmpty()) {
@@ -211,9 +209,7 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
             inAppRes.productDetailsList.orEmpty().forEach { details ->
                 productDetailsById[details.productId] = details
                 val price = details.oneTimePurchaseOfferDetails?.formattedPrice
-                if (!price.isNullOrBlank()) {
-                    updatedPrices[details.productId] = price
-                }
+                if (!price.isNullOrBlank()) updatedPrices[details.productId] = price
             }
         }
         _snapshot.update { it.copy(priceByProductId = updatedPrices) }
@@ -240,29 +236,14 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
 
         purchases.forEach { purchase ->
             val matchedProducts = purchase.products.filter { it in validIds }
-            if (matchedProducts.isEmpty()) return@forEach
-
-            when (purchase.purchaseState) {
-                Purchase.PurchaseState.PURCHASED -> {
-                    if (!purchase.isAcknowledged) {
-                        val ackResult = billingClient.acknowledgePurchase(
-                            AcknowledgePurchaseParams.newBuilder()
-                                .setPurchaseToken(purchase.purchaseToken)
-                                .build(),
-                        )
-                        if (ackResult.responseCode == BillingClient.BillingResponseCode.OK) {
-                            activeIds.addAll(matchedProducts)
-                        }
-                    } else {
-                        activeIds.addAll(matchedProducts)
+            if (matchedProducts.isNotEmpty()) {
+                when (purchase.purchaseState) {
+                    Purchase.PurchaseState.PURCHASED -> {
+                        if (ensureAcknowledged(purchase)) activeIds.addAll(matchedProducts)
                     }
+                    Purchase.PurchaseState.PENDING -> anyPending = true
+                    else -> Unit
                 }
-
-                Purchase.PurchaseState.PENDING -> {
-                    anyPending = true
-                }
-
-                else -> Unit
             }
         }
 
@@ -281,6 +262,16 @@ class BillingRepository(context: Context) : PurchasesUpdatedListener {
                 notice = nextNotice,
             )
         }
+    }
+
+    private suspend fun ensureAcknowledged(purchase: Purchase): Boolean {
+        if (purchase.isAcknowledged) return true
+        val ackResult = billingClient.acknowledgePurchase(
+            AcknowledgePurchaseParams.newBuilder()
+                .setPurchaseToken(purchase.purchaseToken)
+                .build(),
+        )
+        return ackResult.responseCode == BillingClient.BillingResponseCode.OK
     }
 
     fun endConnection() {

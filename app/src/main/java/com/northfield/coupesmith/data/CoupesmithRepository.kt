@@ -67,24 +67,7 @@ class CoupesmithRepository(context: Context) {
         dao.deleteSpec(specId)
     }
 
-    suspend fun logBatchPrep(
-        id: String,
-        specId: String,
-        specName: String,
-        servings: Int,
-        totalBatchMl: Double,
-        preDilutionWaterMl: Double,
-    ) = withContext(Dispatchers.IO) {
-        dao.upsertBatchPrep(
-            BatchPrepEntity(
-                id = id,
-                specId = specId,
-                specName = specName,
-                servings = servings,
-                totalBatchMl = totalBatchMl,
-                preDilutionWaterMl = preDilutionWaterMl,
-                createdAtEpochMs = System.currentTimeMillis(),
-            ),
-        )
+    suspend fun logBatchPrep(prep: BatchPrepEntity) = withContext(Dispatchers.IO) {
+        dao.upsertBatchPrep(prep)
     }
 }

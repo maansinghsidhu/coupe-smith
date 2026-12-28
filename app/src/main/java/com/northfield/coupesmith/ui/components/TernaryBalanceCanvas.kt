@@ -445,10 +445,14 @@ private fun barycentric(p: Offset, a: Offset, b: Offset, c: Offset): Triple<Floa
     val l1 = ((b.y - c.y) * (p.x - c.x) + (c.x - b.x) * (p.y - c.y)) / det
     val l2 = ((c.y - a.y) * (p.x - c.x) + (a.x - c.x) * (p.y - c.y)) / det
     val l3 = 1f - l1 - l2
-    if (l1 < -0.1f || l2 < -0.1f || l3 < -0.1f) return null
-    val c1 = l1.coerceIn(0.05f, 0.90f)
-    val c2 = l2.coerceIn(0.05f, 0.90f)
-    val c3 = l3.coerceIn(0.05f, 0.90f)
-    val s = c1 + c2 + c3
-    return Triple(c1 / s, c2 / s, c3 / s)
+    val inside = l1 >= -0.1f && l2 >= -0.1f && l3 >= -0.1f
+    return if (!inside) {
+        null
+    } else {
+        val c1 = l1.coerceIn(0.05f, 0.90f)
+        val c2 = l2.coerceIn(0.05f, 0.90f)
+        val c3 = l3.coerceIn(0.05f, 0.90f)
+        val s = c1 + c2 + c3
+        Triple(c1 / s, c2 / s, c3 / s)
+    }
 }

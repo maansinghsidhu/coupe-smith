@@ -115,9 +115,7 @@ class ShelfScannerRepository(private val context: Context) {
             } else {
                 model.generateContent(prompt)
             }
-
-            val rawJson = response.text.orEmpty().trim()
-            parseAiPayload(rawJson, ScanSourceMode.GEMINI_LIVE)
+            parseAiPayload(response.text.orEmpty().trim(), ScanSourceMode.GEMINI_LIVE)
         }.getOrNull()
 
         liveAttempt ?: offlineDeterministicScan(shelfHintText)
@@ -130,64 +128,11 @@ class ShelfScannerRepository(private val context: Context) {
             .removeSuffix("```")
             .trim()
         val payload = runCatching { json.decodeFromString<AiShelfScanPayload>(cleaned) }.getOrNull()
-            ?: return null
-        if (payload.bottles.isEmpty() && payload.suggestedSpecs.isEmpty()) return null
+        val hasContent = payload != null && (payload.bottles.isNotEmpty() || payload.suggestedSpecs.isNotEmpty())
+        if (!hasContent || payload == null) return null
 
-        val bottles = payload.bottles.take(24).map { dto ->
-            val cat = runCatching { IngredientCategory.valueOf(dto.category) }
-                .getOrDefault(IngredientCategory.SPIRIT)
-            BarBottle(
-                id = "ai_${BarMatcherEngine.canonicalKey(dto.name)}_${UUID.randomUUID().toString().take(6)}",
-                ingredientKey = BarMatcherEngine.canonicalKey(dto.name),
-                name = dto.name.take(80),
-                category = cat,
-                abvPercent = dto.abvPercent.coerceIn(0.0, 100.0),
-                brix = dto.brix.coerceIn(0.0, 85.0),
-                titratableAcidPercent = dto.titratableAcidPercent.coerceIn(0.0, 15.0),
-                isZeroProof = dto.abvPercent < 0.5,
-                inStock = true,
-            )
-        }
-
-        val specs = payload.suggestedSpecs.take(6).mapNotNull { dto ->
-            if (dto.ingredients.isEmpty()) return@mapNotNull null
-            val tech = runCatching { ShakeTechnique.valueOf(dto.technique) }
-                .getOrDefault(ShakeTechnique.SHAKEN)
-            val ings = dto.ingredients.take(12).map { ing ->
-                IngredientInput(
-                    id = UUID.randomUUID().toString(),
-                    ingredientKey = BarMatcherEngine.canonicalKey(ing.name),
-                    name = ing.name.take(80),
-                    category = if (ing.abvPercent >= 18.0) {
-                        IngredientCategory.SPIRIT
-                    } else if (ing.titratableAcidPercent >= 1.0) {
-                        IngredientCategory.CITRUS_ACID
-                    } else if (ing.brix >= 20.0) {
-                        IngredientCategory.SYRUP_SUGAR
-                    } else {
-                        IngredientCategory.VERJUS_ZERO_PROOF
-                    },
-                    volumeMl = ing.volumeMl.coerceIn(1.0, 250.0),
-                    abvPercent = ing.abvPercent.coerceIn(0.0, 100.0),
-                    brix = ing.brix.coerceIn(0.0, 85.0),
-                    titratableAcidPercent = ing.titratableAcidPercent.coerceIn(0.0, 15.0),
-                    acidProfile = if (ing.titratableAcidPercent > 0.5) AcidProfile.CITRIC else AcidProfile.NONE,
-                )
-            }
-            CocktailSpec(
-                id = "ai_spec_${UUID.randomUUID().toString().take(8)}",
-                name = dto.name.take(80),
-                styleTag = dto.styleTag.take(40),
-                technique = tech,
-                glassware = if (tech == ShakeTechnique.BUILT_ON_ROCKS) "Highball" else "Coupe",
-                notes = dto.notes.take(240),
-                isZeroProof = dto.isZeroProof || ings.all { it.abvPercent < 0.5 },
-                isCustom = true,
-                ingredients = ings,
-                updatedAtEpochMs = System.currentTimeMillis(),
-            )
-        }
-
+        val bottles = payload.bottles.take(24).map { mapDetectedBottle(it) }
+        val specs = payload.suggestedSpecs.take(6).mapNotNull { mapSuggestedSpec(it) }
         return ShelfScanResult(
             bottles = bottles,
             suggestedSpecs = specs,
@@ -196,106 +141,214 @@ class ShelfScannerRepository(private val context: Context) {
         )
     }
 
-    private fun offlineDeterministicScan(hint: String): ShelfScanResult {
-        val sampleBottles = listOf(
-            BarBottle(
-                id = "scan_rye",
-                ingredientKey = "rye_whiskey",
-                name = "100-Proof Rye Whiskey",
-                category = IngredientCategory.SPIRIT,
-                abvPercent = 50.0,
-                inStock = true,
-            ),
-            BarBottle(
-                id = "scan_nonino",
-                ingredientKey = "amaro_nonino",
-                name = "Amaro Nonino",
-                category = IngredientCategory.LIQUEUR,
-                abvPercent = 35.0,
-                brix = 24.0,
-                inStock = true,
-            ),
-            BarBottle(
-                id = "scan_na_aperitif",
-                ingredientKey = "zero_proof_aperitif",
-                name = "Zero-Proof Bitter Aperitif",
-                category = IngredientCategory.VERJUS_ZERO_PROOF,
-                abvPercent = 0.0,
-                brix = 18.0,
-                titratableAcidPercent = 0.4,
-                isZeroProof = true,
-                inStock = true,
-            ),
-        )
-        val specs = listOf(
-            CocktailSpec(
-                id = "ai_preview_aperitivo_${UUID.randomUUID().toString().take(6)}",
-                name = "Alpine Rye Sour",
-                styleTag = "AI Shelf Spec",
-                technique = ShakeTechnique.SHAKEN,
-                glassware = "Coupe",
-                notes = if (hint.isNotBlank()) {
-                    "Generated from shelf cue: ${hint.take(60)}"
-                } else {
-                    "Balanced alpine amaro sour computed for 100-proof rye & lemon."
-                },
-                isZeroProof = false,
-                isCustom = true,
-                ingredients = listOf(
-                    IngredientInput(
-                        "ai1", "rye_whiskey", "100-Proof Rye Whiskey",
-                        IngredientCategory.SPIRIT, 45.0, 50.0, 0.0, 0.0,
-                    ),
-                    IngredientInput(
-                        "ai2", "amaro_nonino", "Amaro Nonino",
-                        IngredientCategory.LIQUEUR, 22.5, 35.0, 24.0, 0.0,
-                    ),
-                    IngredientInput(
-                        "ai3", "lemon_juice", "Fresh Lemon Juice",
-                        IngredientCategory.CITRUS_ACID, 22.5, 0.0, 8.0, 5.8, AcidProfile.CITRIC,
-                    ),
-                    IngredientInput(
-                        "ai4", "simple_syrup", "1:1 Simple Syrup",
-                        IngredientCategory.SYRUP_SUGAR, 7.5, 0.0, 50.0, 0.0,
-                    ),
-                ),
-                updatedAtEpochMs = System.currentTimeMillis(),
-            ),
-            CocktailSpec(
-                id = "ai_preview_zp_${UUID.randomUUID().toString().take(6)}",
-                name = "Bitter Orchard Zero-Proof",
-                styleTag = "Zero-Proof AI Spec",
-                technique = ShakeTechnique.SHAKEN,
-                glassware = "Coupe",
-                notes = "Zero-proof botanical bitter sour balanced with verjus and lemon.",
-                isZeroProof = true,
-                isCustom = true,
-                ingredients = listOf(
-                    IngredientInput(
-                        "zp1", "zero_proof_aperitif", "Zero-Proof Bitter Aperitif",
-                        IngredientCategory.VERJUS_ZERO_PROOF, 45.0, 0.0, 18.0, 0.4,
-                    ),
-                    IngredientInput(
-                        "zp2", "verjus_blanc", "Verjus Blanc",
-                        IngredientCategory.VERJUS_ZERO_PROOF, 25.0, 0.0, 7.5, 1.4, AcidProfile.TARTARIC,
-                    ),
-                    IngredientInput(
-                        "zp3", "lemon_juice", "Fresh Lemon Juice",
-                        IngredientCategory.CITRUS_ACID, 15.0, 0.0, 8.0, 5.8, AcidProfile.CITRIC,
-                    ),
-                    IngredientInput(
-                        "zp4", "simple_syrup", "1:1 Simple Syrup",
-                        IngredientCategory.SYRUP_SUGAR, 10.0, 0.0, 50.0, 0.0,
-                    ),
-                ),
-                updatedAtEpochMs = System.currentTimeMillis(),
-            ),
-        )
-        return ShelfScanResult(
-            bottles = sampleBottles,
-            suggestedSpecs = specs,
-            sourceMode = ScanSourceMode.OFFLINE_PREVIEW,
-            summaryNote = "Offline shelf preview: detected 3 bottles & balanced 2 custom specs.",
+    private fun mapDetectedBottle(dto: AiDetectedBottleDto): BarBottle {
+        val cat = runCatching { IngredientCategory.valueOf(dto.category) }.getOrDefault(IngredientCategory.SPIRIT)
+        return BarBottle(
+            id = "ai_${BarMatcherEngine.canonicalKey(dto.name)}_${UUID.randomUUID().toString().take(6)}",
+            ingredientKey = BarMatcherEngine.canonicalKey(dto.name),
+            name = dto.name.take(80),
+            category = cat,
+            abvPercent = dto.abvPercent.coerceIn(0.0, 100.0),
+            brix = dto.brix.coerceIn(0.0, 85.0),
+            titratableAcidPercent = dto.titratableAcidPercent.coerceIn(0.0, 15.0),
+            isZeroProof = dto.abvPercent < 0.5,
+            inStock = true,
         )
     }
+
+    private fun mapSuggestedSpec(dto: AiSuggestedSpecDto): CocktailSpec? {
+        if (dto.ingredients.isEmpty()) return null
+        val tech = runCatching { ShakeTechnique.valueOf(dto.technique) }.getOrDefault(ShakeTechnique.SHAKEN)
+        val ings = dto.ingredients.take(12).map { ing ->
+            IngredientInput(
+                id = UUID.randomUUID().toString(),
+                ingredientKey = BarMatcherEngine.canonicalKey(ing.name),
+                name = ing.name.take(80),
+                category = inferAiCategory(ing),
+                volumeMl = ing.volumeMl.coerceIn(1.0, 250.0),
+                abvPercent = ing.abvPercent.coerceIn(0.0, 100.0),
+                brix = ing.brix.coerceIn(0.0, 85.0),
+                titratableAcidPercent = ing.titratableAcidPercent.coerceIn(0.0, 15.0),
+                acidProfile = if (ing.titratableAcidPercent > 0.5) AcidProfile.CITRIC else AcidProfile.NONE,
+            )
+        }
+        return CocktailSpec(
+            id = "ai_spec_${UUID.randomUUID().toString().take(8)}",
+            name = dto.name.take(80),
+            styleTag = dto.styleTag.take(40),
+            technique = tech,
+            glassware = if (tech == ShakeTechnique.BUILT_ON_ROCKS) "Highball" else "Coupe",
+            notes = dto.notes.take(240),
+            isZeroProof = dto.isZeroProof || ings.all { it.abvPercent < 0.5 },
+            isCustom = true,
+            ingredients = ings,
+            updatedAtEpochMs = System.currentTimeMillis(),
+        )
+    }
+
+    private fun inferAiCategory(ing: AiIngredientDto): IngredientCategory = when {
+        ing.abvPercent >= 18.0 -> IngredientCategory.SPIRIT
+        ing.titratableAcidPercent >= 1.0 -> IngredientCategory.CITRUS_ACID
+        ing.brix >= 20.0 -> IngredientCategory.SYRUP_SUGAR
+        else -> IngredientCategory.VERJUS_ZERO_PROOF
+    }
+
+    private fun offlineDeterministicScan(hint: String): ShelfScanResult {
+        val bottles = previewScanBottles()
+        val specs = previewScanSpecs(hint)
+        val countNote = "Offline shelf preview: detected ${bottles.size} bottles & balanced ${specs.size} custom specs."
+        return ShelfScanResult(
+            bottles = bottles,
+            suggestedSpecs = specs,
+            sourceMode = ScanSourceMode.OFFLINE_PREVIEW,
+            summaryNote = countNote,
+        )
+    }
+
+    private fun previewScanBottles(): List<BarBottle> = listOf(
+        BarBottle(
+            "scan_rye",
+            "rye_whiskey",
+            "100-Proof Rye Whiskey",
+            IngredientCategory.SPIRIT,
+            50.0,
+            inStock = true,
+        ),
+        BarBottle(
+            "scan_nonino",
+            "amaro_nonino",
+            "Amaro Nonino",
+            IngredientCategory.LIQUEUR,
+            35.0,
+            24.0,
+            inStock = true,
+        ),
+        BarBottle(
+            id = "scan_na_aperitif",
+            ingredientKey = "zero_proof_aperitif",
+            name = "Zero-Proof Bitter Aperitif",
+            category = IngredientCategory.VERJUS_ZERO_PROOF,
+            abvPercent = 0.0,
+            brix = 18.0,
+            titratableAcidPercent = 0.4,
+            isZeroProof = true,
+            inStock = true,
+        ),
+    )
+
+    private fun previewScanSpecs(hint: String): List<CocktailSpec> = listOf(
+        CocktailSpec(
+            id = "ai_preview_aperitivo_${UUID.randomUUID().toString().take(6)}",
+            name = "Alpine Rye Sour",
+            styleTag = "AI Shelf Spec",
+            technique = ShakeTechnique.SHAKEN,
+            glassware = "Coupe",
+            notes = if (hint.isNotBlank()) {
+                "Generated from shelf cue: ${hint.take(60)}"
+            } else {
+                "Balanced alpine amaro sour computed for 100-proof rye & lemon."
+            },
+            isZeroProof = false,
+            isCustom = true,
+            ingredients = listOf(
+                IngredientInput(
+                    "ai1",
+                    "rye_whiskey",
+                    "100-Proof Rye Whiskey",
+                    IngredientCategory.SPIRIT,
+                    45.0,
+                    50.0,
+                    0.0,
+                    0.0,
+                ),
+                IngredientInput(
+                    "ai2",
+                    "amaro_nonino",
+                    "Amaro Nonino",
+                    IngredientCategory.LIQUEUR,
+                    22.5,
+                    35.0,
+                    24.0,
+                    0.0,
+                ),
+                IngredientInput(
+                    "ai3",
+                    "lemon_juice",
+                    "Fresh Lemon Juice",
+                    IngredientCategory.CITRUS_ACID,
+                    22.5,
+                    0.0,
+                    8.0,
+                    5.8,
+                    AcidProfile.CITRIC,
+                ),
+                IngredientInput(
+                    "ai4",
+                    "simple_syrup",
+                    "1:1 Simple Syrup",
+                    IngredientCategory.SYRUP_SUGAR,
+                    7.5,
+                    0.0,
+                    50.0,
+                    0.0,
+                ),
+            ),
+            updatedAtEpochMs = System.currentTimeMillis(),
+        ),
+        CocktailSpec(
+            id = "ai_preview_zp_${UUID.randomUUID().toString().take(6)}",
+            name = "Bitter Orchard Zero-Proof",
+            styleTag = "Zero-Proof AI Spec",
+            technique = ShakeTechnique.SHAKEN,
+            glassware = "Coupe",
+            notes = "Zero-proof botanical bitter sour balanced with verjus and lemon.",
+            isZeroProof = true,
+            isCustom = true,
+            ingredients = listOf(
+                IngredientInput(
+                    "zp1",
+                    "zero_proof_aperitif",
+                    "Zero-Proof Bitter Aperitif",
+                    IngredientCategory.VERJUS_ZERO_PROOF,
+                    45.0,
+                    0.0,
+                    18.0,
+                    0.4,
+                ),
+                IngredientInput(
+                    "zp2",
+                    "verjus_blanc",
+                    "Verjus Blanc",
+                    IngredientCategory.VERJUS_ZERO_PROOF,
+                    25.0,
+                    0.0,
+                    7.5,
+                    1.4,
+                    AcidProfile.TARTARIC,
+                ),
+                IngredientInput(
+                    "zp3",
+                    "lemon_juice",
+                    "Fresh Lemon Juice",
+                    IngredientCategory.CITRUS_ACID,
+                    15.0,
+                    0.0,
+                    8.0,
+                    5.8,
+                    AcidProfile.CITRIC,
+                ),
+                IngredientInput(
+                    "zp4",
+                    "simple_syrup",
+                    "1:1 Simple Syrup",
+                    IngredientCategory.SYRUP_SUGAR,
+                    10.0,
+                    0.0,
+                    50.0,
+                    0.0,
+                ),
+            ),
+            updatedAtEpochMs = System.currentTimeMillis(),
+        ),
+    )
 }

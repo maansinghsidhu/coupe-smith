@@ -11,6 +11,7 @@ import com.northfield.coupesmith.data.ai.ShelfScannerRepository
 import com.northfield.coupesmith.data.billing.BillingRepository
 import com.northfield.coupesmith.data.billing.BillingSnapshot
 import com.northfield.coupesmith.data.billing.ProPlan
+import com.northfield.coupesmith.data.local.BatchPrepEntity
 import com.northfield.coupesmith.data.prefs.UserPreferences
 import com.northfield.coupesmith.data.prefs.UserPreferencesRepository
 import com.northfield.coupesmith.data.sync.CloudAccountState
@@ -484,12 +485,15 @@ class CoupesmithViewModel(application: Application) : AndroidViewModel(applicati
         val batch = _uiState.value.batchResult ?: return
         viewModelScope.launch {
             repository.logBatchPrep(
-                id = UUID.randomUUID().toString(),
-                specId = spec.id,
-                specName = spec.name,
-                servings = batch.servings,
-                totalBatchMl = batch.totalBatchVolumeMl,
-                preDilutionWaterMl = batch.preDilutionWaterMl,
+                BatchPrepEntity(
+                    id = UUID.randomUUID().toString(),
+                    specId = spec.id,
+                    specName = spec.name,
+                    servings = batch.servings,
+                    totalBatchMl = batch.totalBatchVolumeMl,
+                    preDilutionWaterMl = batch.preDilutionWaterMl,
+                    createdAtEpochMs = System.currentTimeMillis(),
+                ),
             )
             _uiState.update { it.copy(statusBanner = "Logged ${batch.servings}x batch prep for ${spec.name}") }
         }

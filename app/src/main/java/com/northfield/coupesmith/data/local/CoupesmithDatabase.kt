@@ -1,16 +1,16 @@
 package com.northfield.coupesmith.data.local
 
+import androidx.room.Dao
 import androidx.room.Database
+import androidx.room.Embedded
 import androidx.room.Entity
 import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
-import androidx.room.RoomDatabase
-import androidx.room.Transaction
-import androidx.room.Dao
-import androidx.room.Embedded
 import androidx.room.Query
 import androidx.room.Relation
+import androidx.room.RoomDatabase
+import androidx.room.Transaction
 import androidx.room.Upsert
 import com.northfield.coupesmith.domain.model.AcidProfile
 import com.northfield.coupesmith.domain.model.BarBottle
